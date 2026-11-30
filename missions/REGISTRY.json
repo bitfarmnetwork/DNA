@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "organization": "MUSK VISION-FALCON01 / Bitfarm DNA",
-  "default_mission": "FALCON-M002-skill-eval-harness",
+  "default_mission": "FALCON-COMMERCE-M001",
   "missions": [
     {
       "id": "FALCON-M001-status-console",
@@ -18,6 +18,14 @@
       "assigned_role": "fullstack-builder",
       "domains": ["tooling", "architecture"],
       "path": "missions/FALCON-M002-skill-eval-harness"
+    },
+    {
+      "id": "FALCON-COMMERCE-M001",
+      "title": "FalconX Commerce — All-Cloudflare Educational Children's PDF Book Platform (Malaysia)",
+      "status": "READY_FOR_REVIEW",
+      "assigned_role": "fullstack-builder",
+      "domains": ["architecture", "ui", "security", "testing", "tooling"],
+      "path": "missions/FALCON-COMMERCE-M001"
     }
   ]
 }

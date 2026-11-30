@@ -1,0 +1,47 @@
+#:schema node_modules/wrangler/config-schema.json
+name = "falconx-commerce"
+main = "worker/index.ts"
+compatibility_date = "2025-02-14"
+workers_dev = true
+
+# Same-origin Vite SPA served via Cloudflare Workers Static Assets (Free Tier: 20,000 files, 25 MiB/file)
+# Migrate to a custom domain in Phase 3 solely by adding `routes = [{ pattern = "shop.example.my", custom_domain = true }]`
+[assets]
+directory = "./dist/client"
+binding = "ASSETS"
+not_found_handling = "single-page-application"
+run_worker_first = ["/api/*", "/r2-public/*"]
+
+# Cloudflare D1 SQLite Database (Free Tier: 5 GB storage, 5M reads/day, 100k writes/day)
+[[d1_databases]]
+binding = "DB"
+database_name = "falcon-ecommerce-db"
+database_id = "00000000-0000-0000-0000-000000000000" # Replace with `wrangler d1 create falcon-ecommerce-db` output
+migrations_dir = "migrations"
+
+# Private Cloudflare R2 Bucket for Paid PDFs, Backups, and Curated Public Previews (Free Tier: 10 GB, $0 egress)
+[[r2_buckets]]
+binding = "BUCKET"
+bucket_name = "falcon-ecommerce-assets"
+
+# Scheduled Operations (Free Tier: up to 5 Cron Triggers per account)
+# Hourly: expire overdue unpaid orders, flag stale proof submissions, clean expired sessions & orphaned uploads
+# Daily 01:00 UTC (09:00 MYT): pending-order merchant digest & weekly Sunday private backup snapshot
+[triggers]
+crons = ["0 * * * *", "0 1 * * *"]
+
+[vars]
+ENVIRONMENT = "production"
+PUBLIC_TURNSTILE_SITE_KEY = "1x00000000000000000000AA"
+PUBLIC_DEFAULT_LOCALE = "bm"
+CF_ACCESS_TEAM_DOMAIN = ""
+CF_ACCESS_AUD = ""
+ADMIN_ALLOWED_EMAILS = ""
+
+# Sensitive credentials MUST NEVER be placed in [vars] or committed to Git.
+# Configure via `wrangler secret put <NAME>`:
+#   - ORDER_TOKEN_PEPPER      (32+ byte random secret for order token derivation & cookie signing)
+#   - ADMIN_SESSION_SECRET    (32+ byte random secret for admin session HMAC signing)
+#   - ADMIN_PASSPHRASE_SHA256 (SHA-256 hex of owner admin passphrase for fallback login when Access is unset)
+#   - TURNSTILE_SECRET_KEY    (Cloudflare Turnstile secret key)
+#   - TELEGRAM_BOT_TOKEN      (Telegram Bot API token for merchant alerts)

@@ -1,0 +1,37 @@
+{
+  "name": "@bitfarmnetwork/falcon-ecommerce",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "FalconX Commerce — All-Cloudflare Educational Children's PDF Book Platform (Malaysia, RM0 Operating Target)",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "dev": "node --experimental-sqlite --import tsx scripts/local-server.ts",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc --noEmit && vite build",
+    "preview:worker": "npm run build && node --experimental-sqlite --import tsx scripts/local-server.ts",
+    "package:deliverables": "node --experimental-sqlite --import tsx scripts/package-deliverables.ts",
+    "test": "node --experimental-sqlite --import tsx --test tests/acceptance.test.ts",
+    "db:migrate:local": "wrangler d1 migrations apply falcon-ecommerce-db --local",
+    "db:migrate:remote": "wrangler d1 migrations apply falcon-ecommerce-db --remote",
+    "db:seed:local": "wrangler d1 execute falcon-ecommerce-db --local --file=./seeds/demo-seed.sql",
+    "deploy": "npm run build && wrangler deploy"
+  },
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20250214.0",
+    "@types/node": "^22.13.4",
+    "@types/react": "^19.0.10",
+    "@types/react-dom": "^19.0.4",
+    "@vitejs/plugin-react": "^4.3.4",
+    "tsx": "^4.19.3",
+    "typescript": "^5.7.3",
+    "vite": "^6.2.0",
+    "wrangler": "^3.114.0"
+  }
+}
