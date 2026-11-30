@@ -1,0 +1,20 @@
+{
+  "name": "@bitfarmnetwork/dna",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Shared multi-agent, multi-model skill library, design intelligence, and collaborative knowledge hub.",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "skills:sync": "node scripts/sync-skills.mjs",
+    "skills:sync:copy": "node scripts/sync-skills.mjs --copy",
+    "skills:verify": "node scripts/verify-dna.mjs",
+    "skills:list": "npx --yes skills list",
+    "skills:check": "npx --yes skills check",
+    "skills:update": "npx --yes skills update -p -y && npx --yes impeccable update && node scripts/sync-skills.mjs",
+    "skills:install-sources": "npx --yes skills add Leonxlnx/taste-skill@design-taste-frontend -a universal -y && npx --yes skills add emilkowalski/skills --skill '*' -a universal -y && npx --yes skills add anthropics/skills@frontend-design -a universal -y && npx --yes impeccable install -y --providers=claude,codex,cursor,gemini,github,opencode,grok --scope=project && npx --yes skills add nextlevelbuilder/ui-ux-pro-max-skill@ui-ux-pro-max -a universal -y && npx --yes skills add emilkowalski/skills@animate -a universal -y && node scripts/sync-skills.mjs",
+    "design:detect": "npx --yes impeccable detect"
+  }
+}

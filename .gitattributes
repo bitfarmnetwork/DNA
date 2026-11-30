@@ -1,0 +1,41 @@
+# Normalize text files to LF across Linux, macOS, and Windows so SHA-256
+# hashes in skills-lock.json and POSIX launcher scripts stay deterministic.
+* text=auto eol=lf
+
+*.md text eol=lf
+*.mdc text eol=lf
+*.json text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.toml text eol=lf
+*.js text eol=lf
+*.mjs text eol=lf
+*.cjs text eol=lf
+*.ts text eol=lf
+*.tsx text eol=lf
+*.jsx text eol=lf
+*.py text eol=lf
+*.sh text eol=lf
+*.css text eol=lf
+*.html text eol=lf
+*.csv text eol=lf
+*.txt text eol=lf
+
+*.cmd text eol=crlf
+*.bat text eol=crlf
+
+# Binary assets
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.gif binary
+*.ico binary
+*.avif binary
+*.woff binary
+*.woff2 binary
+*.ttf binary
+*.otf binary
+*.pdf binary
+*.mp4 binary
+*.webm binary

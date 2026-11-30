@@ -1,0 +1,5 @@
+# Automatically load universal multi-agent context and shared design rules in Aider
+read:
+  - AGENTS.md
+  - PRODUCT.md
+  - DESIGN.md
