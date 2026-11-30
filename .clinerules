@@ -1,0 +1,6 @@
+# Cline & Roo Code Shared Instructions (`bitfarmnetwork/DNA`)
+
+1. Read `AGENTS.md` at the repository root for the universal multi-agent operating manual and 24-skill routing table.
+2. Before building or changing UI, read `DESIGN.md` and `PRODUCT.md`.
+3. All 24 shared skills are available in `.agents/skills/`, `.roo/skills/`, and `skills/` (full index in `skills/CATALOG.md`). Always read the matching `SKILL.md` in full before implementing UI, design systems, animations, or mobile features, and validate UI files with `npx impeccable detect <path>`.
+4. Store shared specs, architecture decisions, reusable patterns, and session handoffs in `shared/`, design tokens in `design-system/`, and project builds in `projects/`.
