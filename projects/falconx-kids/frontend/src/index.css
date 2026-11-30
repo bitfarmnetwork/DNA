@@ -1,0 +1,127 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/baloo-2';
+@import '@fontsource-variable/nunito';
+
+@theme {
+  --font-display: 'Baloo 2 Variable', 'Baloo 2', ui-rounded, system-ui, sans-serif;
+  --font-body: 'Nunito Variable', 'Nunito', ui-rounded, system-ui, sans-serif;
+
+  --color-plum-950: #241a3d;
+  --color-plum-900: #31276b;
+  --color-plum-800: #3d3175;
+  --color-plum-700: #4a3c86;
+  --color-plum-600: #5b4c9e;
+
+  --color-teal-500: #12b5a5;
+  --color-teal-600: #0d9b8e;
+
+  --color-mango-400: #ffc53d;
+  --color-mango-500: #ffb020;
+  --color-mango-600: #e79c0a;
+
+  --color-flame-500: #ff7a1a;
+  --color-flame-600: #f2630a;
+
+  --color-blush-400: #ff8fb2;
+  --color-blush-500: #f76b9b;
+
+  --color-cream-50: #fff6e9;
+  --color-cream-100: #ffeddb;
+  --color-cream-200: #fbe3cd;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply font-body bg-cream-50 text-plum-900 antialiased;
+}
+
+::selection {
+  background: #ffc53d;
+  color: #241a3d;
+}
+
+/* Chunky rounded focus rings everywhere */
+:focus-visible {
+  outline: 3px solid #ffb020;
+  outline-offset: 2px;
+  border-radius: 8px;
+}
+
+@layer components {
+  .font-display {
+    font-family: var(--font-display);
+  }
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-flame-500 px-6 py-3 font-display text-lg font-bold text-white shadow-[0_6px_0_0_#c2410c] transition-all active:translate-y-[3px] active:shadow-[0_3px_0_0_#c2410c] disabled:cursor-not-allowed disabled:opacity-60;
+  }
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-teal-500 px-6 py-3 font-display text-lg font-bold text-white shadow-[0_6px_0_0_#0f766e] transition-all active:translate-y-[3px] active:shadow-[0_3px_0_0_#0f766e] disabled:cursor-not-allowed disabled:opacity-60;
+  }
+  .btn-outline {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border-3 border-plum-900 bg-white px-6 py-3 font-display text-lg font-bold text-plum-900 transition-all hover:bg-cream-100 active:translate-y-[2px];
+  }
+  .chip {
+    @apply inline-flex items-center gap-1 rounded-full px-3 py-1 text-xs font-bold;
+  }
+  .card {
+    @apply rounded-3xl border-2 border-cream-200 bg-white shadow-[0_10px_30px_-12px_rgba(36,26,61,0.18)];
+  }
+  .input {
+    @apply w-full rounded-2xl border-2 border-cream-200 bg-white px-4 py-3 text-plum-900 placeholder:text-plum-900/40 focus:border-mango-500 focus:outline-none;
+  }
+  .label {
+    @apply mb-1.5 block font-display font-bold text-plum-900;
+  }
+}
+
+/* ---------- playful keyframes ---------- */
+@keyframes floaty {
+  0%, 100% { transform: translateY(0) rotate(-2deg); }
+  50% { transform: translateY(-10px) rotate(2deg); }
+}
+@keyframes floaty-slow {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+@keyframes wiggle {
+  0%, 100% { transform: rotate(-3deg); }
+  50% { transform: rotate(3deg); }
+}
+@keyframes bob {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+@keyframes pop-in {
+  0% { transform: scale(0.85); opacity: 0; }
+  100% { transform: scale(1); opacity: 1; }
+}
+@keyframes drift {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(14px); }
+}
+
+.anim-floaty { animation: floaty 5s ease-in-out infinite; }
+.anim-floaty-slow { animation: floaty-slow 7s ease-in-out infinite; }
+.anim-wiggle { animation: wiggle 2.4s ease-in-out infinite; }
+.anim-bob { animation: bob 3s ease-in-out infinite; }
+.anim-pop { animation: pop-in 0.35s cubic-bezier(0.34, 1.56, 0.64, 1) both; }
+
+@media (prefers-reduced-motion: reduce) {
+  .anim-floaty, .anim-floaty-slow, .anim-wiggle, .anim-bob, .anim-pop {
+    animation: none !important;
+  }
+  html { scroll-behavior: auto; }
+}
+
+/* thin decorative dotted math-paper background */
+.dot-grid {
+  background-image: radial-gradient(rgba(36, 26, 61, 0.08) 1.5px, transparent 1.5px);
+  background-size: 22px 22px;
+}
+.dot-grid-light {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.14) 1.5px, transparent 1.5px);
+  background-size: 24px 24px;
+}

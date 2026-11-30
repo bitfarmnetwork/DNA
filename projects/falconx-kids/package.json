@@ -1,0 +1,32 @@
+{
+  "name": "falconx-kids",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+    "dev:web": "npm run dev -w frontend",
+    "dev:api": "wrangler dev --ip 0.0.0.0 --port 8787",
+    "build:web": "npm run build -w frontend",
+    "build": "npm run build:web",
+    "preview": "npm run build:web && wrangler dev --ip 0.0.0.0 --port 8787",
+    "typecheck": "npm run typecheck -w frontend && npm run typecheck -w backend",
+    "db:migrate:local": "wrangler d1 execute DB --local --file=backend/migrations/0001_init.sql",
+    "gen:pdfs": "node scripts/generate-demo-pdfs.mjs",
+    "seed:demo": "node scripts/seed-demo.mjs",
+    "demo:upload": "node scripts/demo-upload.mjs",
+    "e2e": "node scripts/e2e-test.mjs",
+    "deploy": "npm run build:web && wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0",
+    "concurrently": "^9.0.0",
+    "pdf-lib": "^1.17.1"
+  }
+}

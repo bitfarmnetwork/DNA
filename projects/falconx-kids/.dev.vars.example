@@ -1,0 +1,16 @@
+# FalconX Kids — local development secrets (copy to .dev.vars and adjust)
+# Production: set these with `wrangler secret put <NAME>` instead.
+
+# Admin panel credentials (REQUIRED in production)
+ADMIN_USERNAME=falconx-admin
+# Generate with: node scripts/hash-password.mjs <password>
+# Local dev fallback: if unset, password "changeme" is accepted — NEVER do this in production.
+ADMIN_PASSWORD_HASH=
+
+# Telegram merchant notifications (optional; unset = logged only, checkout still works)
+TELEGRAM_BOT_TOKEN=
+TELEGRAM_CHAT_ID=
+
+# Cloudflare Turnstile secret (optional; unset = verification skipped)
+# Use the demo sitekey 0x4AAAAAAADnPIDROzhrhOdI in the frontend for local testing.
+TURNSTILE_SECRET_KEY=
