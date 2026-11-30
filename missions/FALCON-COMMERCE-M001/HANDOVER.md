@@ -6,7 +6,7 @@
 
 ## Current State
 
-Full-stack implementation, automated verification (#1–#39 `PASS`; #40 `NOT TESTED` pending owner live RM1 Touch 'n Go transaction), 5-gate FALCON validation, knowledge harvesting (`memory/inbox/`), and verified Google Drive package delivery (`1FlmbW8-c9jJs6dZXXJ9IZ_sjx88ftmxK`) completed for **FalconX Commerce** (`projects/falcon-ecommerce/`).
+Full-stack implementation, automated verification (#1–#39 `PASS`; #40 `NOT TESTED` pending owner live RM1 Touch 'n Go transaction), 5-gate FALCON validation, knowledge harvesting (`memory/inbox/`), GitHub PR #3 (`https://github.com/bitfarmnetwork/DNA/pull/3`), and Google Drive subfolder provisioning (`01-Final-Product` .. `07-Handover` inside `1FlmbW8-c9jJs6dZXXJ9IZ_sjx88ftmxK`) completed for **FalconX Commerce** (`projects/falcon-ecommerce/`). File uploads to those 7 Drive subfolders hit Merge's temporary `file_transfer_failed` rate limit and are staged in `projects/falcon-ecommerce/.local-deliverables/` (`MANIFEST.json` + 19 SHA-256 verified files) for immediate upload retry after >=15s.
 
 ## Verified Deliverables
 
