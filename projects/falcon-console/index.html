@@ -1,0 +1,1385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FALCON-01 — Universal Agent Orientation &amp; Telemetry Console</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --color-bg: #eef2f5;
+      --color-surface: #ffffff;
+      --color-surface-subtle: #e2e8ee;
+      --color-border: #cbd5df;
+      --color-border-strong: #9fb0c1;
+      --color-ink: #10202e;
+      --color-ink-muted: #435668;
+      --color-accent: #134e4a;
+      --color-accent-hover: #0f3d3a;
+      --color-on-accent: #f4fbf9;
+      --color-ok-bg: #e3f5ec;
+      --color-ok-ink: #14532d;
+      --color-warn-bg: #fef3c7;
+      --color-warn-ink: #78350f;
+      --color-danger-bg: #fee2e2;
+      --color-danger-ink: #7f1d1d;
+
+      --font-sans: 'Archivo', 'Segoe UI', sans-serif;
+      --font-mono: 'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace;
+
+      --text-xs: 0.75rem;
+      --text-sm: 0.875rem;
+      --text-base: 1rem;
+      --text-lg: 1.1875rem;
+      --text-xl: 1.5rem;
+      --text-2xl: 2rem;
+
+      --space-1: 0.25rem;
+      --space-2: 0.5rem;
+      --space-3: 0.75rem;
+      --space-4: 1rem;
+      --space-5: 1.5rem;
+      --space-6: 2rem;
+      --space-8: 3rem;
+
+      --radius-sm: 0.375rem;
+      --radius-md: 0.5rem;
+      --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      font-size: 16px;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      background-color: var(--color-bg);
+      color: var(--color-ink);
+      font-family: var(--font-sans);
+      font-size: var(--text-base);
+      line-height: 1.55;
+      -webkit-tap-highlight-color: transparent;
+      overflow-x: hidden;
+    }
+
+    code, pre, .mono {
+      font-family: var(--font-mono);
+      font-variant-numeric: tabular-nums;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--color-accent);
+      outline-offset: 2px;
+    }
+
+    .shell {
+      max-width: 76rem;
+      margin: 0 auto;
+      padding: var(--space-5) var(--space-4) var(--space-8);
+    }
+
+    @media (min-width: 48rem) {
+      .shell {
+        padding: var(--space-6) var(--space-6) var(--space-8);
+      }
+    }
+
+    /* Masthead */
+    .masthead {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: var(--space-4);
+      padding-bottom: var(--space-5);
+      border-bottom: 1px solid var(--color-border);
+    }
+
+    .masthead-copy {
+      max-width: 46rem;
+      min-width: 0;
+    }
+
+    .masthead-id {
+      margin: 0 0 var(--space-1);
+      font-family: var(--font-mono);
+      font-size: var(--text-sm);
+      color: var(--color-ink-muted);
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(1.5rem, 2.6vw, var(--text-2xl));
+      line-height: 1.2;
+      letter-spacing: -0.025em;
+      font-weight: 700;
+      overflow-wrap: anywhere;
+    }
+
+    .masthead-lede {
+      margin: var(--space-2) 0 0;
+      color: var(--color-ink-muted);
+      max-width: 66ch;
+    }
+
+    .masthead-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-2);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-2);
+      min-height: 2.75rem;
+      padding: 0.5rem 0.95rem;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--color-border-strong);
+      background-color: var(--color-surface);
+      color: var(--color-ink);
+      font-family: var(--font-sans);
+      font-size: var(--text-sm);
+      font-weight: 600;
+      cursor: pointer;
+      user-select: none;
+      transition: transform 160ms var(--ease-out), opacity 160ms var(--ease-out);
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn[aria-pressed="true"] {
+      background-color: var(--color-accent);
+      border-color: var(--color-accent);
+      color: var(--color-on-accent);
+    }
+
+    @media (hover: hover) and (pointer: fine) {
+      .btn:hover {
+        opacity: 0.9;
+      }
+    }
+
+    /* Telemetry Strip (hairline grid, not nested cards) */
+    .telemetry-strip {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      background-color: var(--color-surface);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-md);
+      margin-top: var(--space-5);
+      overflow: hidden;
+    }
+
+    @media (min-width: 52rem) {
+      .telemetry-strip {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+      }
+    }
+
+    .metric-cell {
+      padding: var(--space-4) var(--space-5);
+      border-bottom: 1px solid var(--color-border);
+      border-right: 1px solid var(--color-border);
+      min-width: 0;
+    }
+
+    .metric-label {
+      margin: 0;
+      font-size: var(--text-sm);
+      color: var(--color-ink-muted);
+    }
+
+    .metric-value {
+      margin: var(--space-1) 0 0;
+      font-family: var(--font-mono);
+      font-size: var(--text-xl);
+      font-weight: 600;
+      line-height: 1.2;
+      font-variant-numeric: tabular-nums;
+      overflow-wrap: anywhere;
+    }
+
+    .metric-detail {
+      margin: var(--space-1) 0 0;
+      font-size: var(--text-xs);
+      color: var(--color-ink-muted);
+      overflow-wrap: anywhere;
+    }
+
+    /* Primary Section Tabs */
+    .tab-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-2);
+      margin-top: var(--space-6);
+      padding-bottom: var(--space-3);
+      border-bottom: 1px solid var(--color-border);
+    }
+
+    .tab-btn {
+      min-height: 2.75rem;
+      padding: 0.5rem 1rem;
+      border-radius: var(--radius-sm);
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--color-ink-muted);
+      font-family: var(--font-sans);
+      font-size: var(--text-sm);
+      font-weight: 600;
+      cursor: pointer;
+      transition: transform 160ms var(--ease-out), opacity 160ms var(--ease-out);
+    }
+
+    .tab-btn[aria-selected="true"] {
+      background-color: var(--color-accent);
+      color: var(--color-on-accent);
+    }
+
+    @media (hover: hover) and (pointer: fine) {
+      .tab-btn:not([aria-selected="true"]):hover {
+        background-color: var(--color-surface-subtle);
+        color: var(--color-ink);
+      }
+    }
+
+    /* Content Panels */
+    .panel {
+      margin-top: var(--space-5);
+      animation: panel-enter 160ms var(--ease-out);
+    }
+
+    .panel[hidden] {
+      display: none;
+    }
+
+    @keyframes panel-enter {
+      from {
+        opacity: 0;
+        transform: translateY(4px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .section-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: var(--space-3);
+      margin-bottom: var(--space-4);
+    }
+
+    h2 {
+      margin: 0;
+      font-size: var(--text-xl);
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+    }
+
+    h3 {
+      margin: 0;
+      font-size: var(--text-lg);
+      line-height: 1.35;
+      overflow-wrap: anywhere;
+    }
+
+    .section-sub {
+      margin: 0;
+      font-size: var(--text-sm);
+      color: var(--color-ink-muted);
+      max-width: 68ch;
+    }
+
+    /* Two-column Master/Detail for Missions */
+    .split-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: var(--space-5);
+      align-items: start;
+    }
+
+    @media (min-width: 58rem) {
+      .split-layout {
+        grid-template-columns: minmax(18rem, 24rem) minmax(0, 1fr);
+      }
+    }
+
+    .list-sheet, .detail-sheet, .table-sheet {
+      background-color: var(--color-surface);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+    }
+
+    .mission-option {
+      display: block;
+      width: 100%;
+      text-align: left;
+      padding: var(--space-4);
+      min-height: 3.25rem;
+      border: 0;
+      border-bottom: 1px solid var(--color-border);
+      background-color: var(--color-surface);
+      color: var(--color-ink);
+      font-family: var(--font-sans);
+      cursor: pointer;
+      transition: opacity 150ms var(--ease-out);
+    }
+
+    .mission-option:last-child {
+      border-bottom: 0;
+    }
+
+    .mission-option[aria-current="true"] {
+      background-color: var(--color-surface-subtle);
+    }
+
+    @media (hover: hover) and (pointer: fine) {
+      .mission-option:hover {
+        background-color: var(--color-surface-subtle);
+      }
+    }
+
+    .mission-option-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-2);
+      margin-bottom: var(--space-1);
+    }
+
+    .mission-option-title {
+      margin: 0;
+      font-size: var(--text-base);
+      font-weight: 600;
+      overflow-wrap: anywhere;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 0.15rem 0.55rem;
+      border-radius: var(--radius-sm);
+      font-family: var(--font-mono);
+      font-size: var(--text-xs);
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .badge-ok {
+      background-color: var(--color-ok-bg);
+      color: var(--color-ok-ink);
+    }
+
+    .badge-warn {
+      background-color: var(--color-warn-bg);
+      color: var(--color-warn-ink);
+    }
+
+    .badge-danger {
+      background-color: var(--color-danger-bg);
+      color: var(--color-danger-ink);
+    }
+
+    .badge-neutral {
+      background-color: var(--color-surface-subtle);
+      color: var(--color-ink);
+    }
+
+    .detail-sheet {
+      padding: var(--space-5);
+      min-width: 0;
+    }
+
+    .detail-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-2) var(--space-4);
+      margin-top: var(--space-3);
+      padding-bottom: var(--space-4);
+      border-bottom: 1px solid var(--color-border);
+      font-size: var(--text-sm);
+      color: var(--color-ink-muted);
+    }
+
+    .detail-block {
+      margin-top: var(--space-4);
+    }
+
+    .detail-block-title {
+      margin: 0 0 var(--space-2);
+      font-size: var(--text-sm);
+      font-weight: 700;
+      color: var(--color-ink);
+    }
+
+    .detail-prose {
+      margin: 0;
+      max-width: 70ch;
+      color: var(--color-ink);
+      white-space: pre-line;
+      overflow-wrap: anywhere;
+    }
+
+    .code-list {
+      margin: 0;
+      padding-left: 1.25rem;
+    }
+
+    .code-list li {
+      margin-bottom: var(--space-1);
+      font-family: var(--font-mono);
+      font-size: var(--text-sm);
+      overflow-wrap: anywhere;
+    }
+
+    .cmd-box {
+      margin: var(--space-2) 0 0;
+      padding: var(--space-3) var(--space-4);
+      background-color: var(--color-surface-subtle);
+      border-radius: var(--radius-sm);
+      font-family: var(--font-mono);
+      font-size: var(--text-sm);
+      overflow-x: auto;
+    }
+
+    /* Filter Toolbar */
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-3);
+      margin-bottom: var(--space-4);
+      align-items: center;
+    }
+
+    .search-input, .select-input {
+      min-height: 2.75rem;
+      padding: 0.5rem 0.85rem;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--color-border-strong);
+      background-color: var(--color-surface);
+      color: var(--color-ink);
+      font-family: var(--font-sans);
+      font-size: var(--text-base);
+    }
+
+    .search-input {
+      flex: 1 1 16rem;
+      min-width: 0;
+    }
+
+    /* Clean Structural Rows (replaces card-grid slop) */
+    .row-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .row-item {
+      padding: var(--space-4) var(--space-5);
+      border-bottom: 1px solid var(--color-border);
+      min-width: 0;
+    }
+
+    .row-item:last-child {
+      border-bottom: 0;
+    }
+
+    .row-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: var(--space-2);
+    }
+
+    .row-desc {
+      margin: var(--space-2) 0 0;
+      color: var(--color-ink-muted);
+      max-width: 72ch;
+      overflow-wrap: anywhere;
+    }
+
+    .row-path {
+      margin: var(--space-2) 0 0;
+      font-family: var(--font-mono);
+      font-size: var(--text-xs);
+      color: var(--color-ink-muted);
+      overflow-wrap: anywhere;
+    }
+
+    .empty-state {
+      padding: var(--space-6);
+      color: var(--color-ink-muted);
+    }
+
+    .footer {
+      margin-top: var(--space-8);
+      padding-top: var(--space-4);
+      border-top: 1px solid var(--color-border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: var(--space-3);
+      font-size: var(--text-sm);
+      color: var(--color-ink-muted);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <header class="masthead">
+      <div class="masthead-copy">
+        <p class="masthead-id" id="org-label">MUSK VISION-FALCON01 / Bitfarm DNA</p>
+        <h1>Universal Agent Orientation &amp; Telemetry Console</h1>
+        <p class="masthead-lede">
+          Live repository state across mission packets, L4–L1 organizational roles, 24 shared multi-model skills, and two-stage quarantined institutional memory.
+        </p>
+      </div>
+      <div class="masthead-actions">
+        <button type="button" class="btn" id="stress-toggle" aria-pressed="false">
+          Data mode: Live repository
+        </button>
+      </div>
+    </header>
+
+    <section aria-label="System telemetry summary" class="telemetry-strip">
+      <div class="metric-cell">
+        <p class="metric-label">Canonical skills</p>
+        <p class="metric-value" id="metric-skills">24</p>
+        <p class="metric-detail" id="metric-harnesses">Bridged across 23 agent harnesses</p>
+      </div>
+      <div class="metric-cell">
+        <p class="metric-label">Mission packets</p>
+        <p class="metric-value" id="metric-missions">2</p>
+        <p class="metric-detail" id="metric-missions-sub">Isolated in missions/&lt;ID&gt;/</p>
+      </div>
+      <div class="metric-cell">
+        <p class="metric-label">Approved memory</p>
+        <p class="metric-value" id="metric-approved">2</p>
+        <p class="metric-detail">Evidence-verified in memory/approved/</p>
+      </div>
+      <div class="metric-cell">
+        <p class="metric-label">Quarantined inbox</p>
+        <p class="metric-value" id="metric-inbox">1</p>
+        <p class="metric-detail">Held in memory/inbox/ pending gate</p>
+      </div>
+    </section>
+
+    <nav class="tab-bar" role="tablist" aria-label="Console views">
+      <button type="button" class="tab-btn" role="tab" id="tab-missions" aria-controls="panel-missions" aria-selected="true">
+        Missions &amp; Continuity
+      </button>
+      <button type="button" class="tab-btn" role="tab" id="tab-skills" aria-controls="panel-skills" aria-selected="false">
+        Shared Skills (24)
+      </button>
+      <button type="button" class="tab-btn" role="tab" id="tab-roles" aria-controls="panel-roles" aria-selected="false">
+        Hierarchy &amp; Roles
+      </button>
+      <button type="button" class="tab-btn" role="tab" id="tab-memory" aria-controls="panel-memory" aria-selected="false">
+        Institutional Memory
+      </button>
+    </nav>
+
+    <main>
+      <section class="panel" id="panel-missions" role="tabpanel" aria-labelledby="tab-missions">
+        <div class="section-header">
+          <div>
+            <h2>Mission Packets &amp; Zero-Context Continuity</h2>
+            <p class="section-sub">Select any mission packet to inspect its assigned role, deliverable contract, validation gates, and handover checkpoint.</p>
+          </div>
+        </div>
+        <div class="split-layout">
+          <div class="list-sheet" id="mission-list" role="list" aria-label="Registered missions"></div>
+          <article class="detail-sheet" id="mission-detail" aria-live="polite"></article>
+        </div>
+      </section>
+
+      <section class="panel" id="panel-skills" role="tabpanel" aria-labelledby="tab-skills" hidden>
+        <div class="section-header">
+          <div>
+            <h2>Canonical Shared Skill Registry</h2>
+            <p class="section-sub">Single source of truth in <code class="mono">.agents/skills/</code> symlinked across Claude, Codex, Cursor, Gemini, Copilot, Windsurf, Grok, Qwen, Kimi, and 14+ harnesses.</p>
+          </div>
+        </div>
+        <div class="toolbar">
+          <label for="skill-search" class="mono" style="font-size: var(--text-sm);">Filter:</label>
+          <input type="search" id="skill-search" class="search-input" placeholder="Search by skill name, trigger, or source...">
+          <select id="skill-source" class="select-input" aria-label="Filter by upstream source">
+            <option value="all">All sources</option>
+          </select>
+        </div>
+        <div class="table-sheet">
+          <ul class="row-list" id="skill-list"></ul>
+        </div>
+      </section>
+
+      <section class="panel" id="panel-roles" role="tabpanel" aria-labelledby="tab-roles" hidden>
+        <div class="section-header">
+          <div>
+            <h2>L4 → L1 Hierarchy &amp; Specialist Role Profiles</h2>
+            <p class="section-sub">Defined in <code class="mono">protocol/ORG.md</code> and <code class="mono">protocol/roles/*.md</code> with explicit governance tiers and default skill packs.</p>
+          </div>
+        </div>
+        <div class="table-sheet">
+          <ul class="row-list" id="role-list"></ul>
+        </div>
+      </section>
+
+      <section class="panel" id="panel-memory" role="tabpanel" aria-labelledby="tab-memory" hidden>
+        <div class="section-header">
+          <div>
+            <h2>Two-Stage Quarantined Institutional Memory</h2>
+            <p class="section-sub">Candidate insights stay quarantined in <code class="mono">memory/inbox/</code> until validated and promoted via <code class="mono">node scripts/falcon.mjs harvest:promote</code>.</p>
+          </div>
+        </div>
+        <div class="table-sheet">
+          <ul class="row-list" id="memory-list"></ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>Boot command: <code class="mono">node scripts/falcon.mjs orient</code></span>
+      <span>Gate command: <code class="mono">node scripts/falcon.mjs validate</code></span>
+    </footer>
+  </div>
+
+  <script id="falcon-inline-snapshot" type="application/json">
+{
+  "schema_version": 1,
+  "organization": "MUSK VISION-FALCON01 / Bitfarm DNA",
+  "default_mission": "FALCON-M002-skill-eval-harness",
+  "counts": {
+    "skills": 24,
+    "harness_bridges": 23,
+    "roles": 5,
+    "missions_total": 2,
+    "missions_completed": 1,
+    "memory_approved": 3,
+    "memory_inbox": 1
+  },
+  "missions": [
+    {
+      "id": "FALCON-M001-status-console",
+      "title": "Build FALCON-01 Mission, Skill & Memory Telemetry Console",
+      "status": "COMPLETED",
+      "assigned_role": "ui-design-engineer",
+      "supervisor": "architect",
+      "approver": "L4-Human-Principal",
+      "governance_tier": "T2",
+      "domains": [
+        "ui",
+        "architecture",
+        "tooling"
+      ],
+      "skills": [
+        "frontend-design",
+        "ui-ux-pro-max",
+        "emil-design-eng",
+        "animate",
+        "mobile-native",
+        "break-ui",
+        "impeccable"
+      ],
+      "deliverables": [
+        "projects/falcon-console/README.md",
+        "projects/falcon-console/build-snapshot.mjs",
+        "projects/falcon-console/falcon-snapshot.json",
+        "projects/falcon-console/index.html",
+        "projects/falcon-console/console.test.mjs",
+        "design-system/falcon-console/MASTER.md"
+      ],
+      "validation_commands": [
+        "node projects/falcon-console/build-snapshot.mjs --check",
+        "node projects/falcon-console/console.test.mjs",
+        "npx --yes impeccable detect projects/falcon-console/index.html"
+      ],
+      "current_state": "Mission `FALCON-M001-status-console` is 100% implemented and verified against all five acceptance gates in `protocol/VALIDATION.md`.",
+      "next_instructions": "1. No further implementation is needed for `FALCON-M001`. Whenever skills, roles, missions, or memory entries change in the repo, run `node projects/falcon-console/build-snapshot.mjs` to refresh `falcon-snapshot.json` and `index.html`.\n2. Re-verify anytime via `node scripts/falcon.mjs validate --mission FALCON-M001-status-console`."
+    },
+    {
+      "id": "FALCON-M002-skill-eval-harness",
+      "title": "Build Automated Skill Routing & Trigger Accuracy Benchmark",
+      "status": "IN_PROGRESS",
+      "assigned_role": "fullstack-builder",
+      "supervisor": "architect",
+      "approver": "L4-Human-Principal",
+      "governance_tier": "T2",
+      "domains": [
+        "tooling",
+        "architecture"
+      ],
+      "skills": [
+        "ask-emil",
+        "ui-ux-pro-max",
+        "impeccable"
+      ],
+      "deliverables": [
+        "projects/skill-eval-harness/README.md",
+        "projects/skill-eval-harness/prompts.json"
+      ],
+      "validation_commands": [
+        "node scripts/verify-dna.mjs"
+      ],
+      "current_state": "Phase 1 scaffolding (`projects/skill-eval-harness/README.md` and starter `prompts.json` schema) is seeded and verified. Phase 2 (`score.mjs` routing evaluator + expanding `prompts.json` to all 24 skills) is queued for the next `fullstack-builder` agent session.",
+      "next_instructions": "1. Run `node scripts/falcon.mjs orient --mission FALCON-M002-skill-eval-harness` to load full context.\n2. Expand `projects/skill-eval-harness/prompts.json` from 6 cases to 24+ cases (at least 1 per canonical skill in `.agents/skills/`).\n3. Implement `projects/skill-eval-harness/score.mjs`, add it to `deliverables:` and `validation_commands:` in `missions/FALCON-M002-skill-eval-harness/MISSION.md`, and run `node scripts/falcon.mjs validate --mission FALCON-M002-skill-eval-harness`."
+    }
+  ],
+  "roles": [
+    {
+      "role": "architect",
+      "title": "Lead System & Frontend Architect",
+      "level": "L3",
+      "governance_tier": "T3",
+      "reports_to": "L4 Human Principal",
+      "default_skills": [
+        "frontend-design",
+        "ui-ux-pro-max",
+        "ask-emil",
+        "improve-animations"
+      ],
+      "charter": "You translate high-level human goals into unambiguous, self-contained mission packets (`missions/<ID>/MISSION.md`), system boundaries, design systems (`design-system/<slug>/MASTER.md`), and architectural decision records (`memory/approved/architecture/`)."
+    },
+    {
+      "role": "fullstack-builder",
+      "title": "Full-Stack Product & Tooling Engineer",
+      "level": "L2",
+      "governance_tier": "T2",
+      "reports_to": "L3 Lead Architect / L4 Human Principal",
+      "default_skills": [
+        "pick-ui-library",
+        "frontend-design",
+        "emil-design-eng",
+        "break-ui",
+        "impeccable"
+      ],
+      "charter": "You turn `missions/<ID>/MISSION.md` specifications into working, tested, production-ready software inside `projects/<project-slug>/`. You prioritize shipped, verified artifacts over status reports."
+    },
+    {
+      "role": "knowledge-curator",
+      "title": "Institutional Memory & Skill Curator",
+      "level": "L1",
+      "governance_tier": "T3",
+      "reports_to": "L3 Lead Architect / L4 Human Principal",
+      "default_skills": [
+        "learn-taste",
+        "ask-emil"
+      ],
+      "charter": "You safeguard institutional memory (`memory/approved/`, `DESIGN.md`, and `.agents/skills/`) against hallucination, duplication, and context bloat (`protocol/HARVEST.md`)."
+    },
+    {
+      "role": "qa-validator",
+      "title": "Quality Assurance, Accessibility & Governance Validator",
+      "level": "L1",
+      "governance_tier": "T1",
+      "reports_to": "L3 Lead Architect / L4 Human Principal",
+      "default_skills": [
+        "impeccable",
+        "break-ui",
+        "review-animations",
+        "animation-performance",
+        "mobile-native"
+      ],
+      "charter": "You are the objective acceptance gate (`protocol/VALIDATION.md`). Default to skepticism: approval is earned strictly by passing executable checks, worst-case edge-case scenarios, and anti-slop audits."
+    },
+    {
+      "role": "ui-design-engineer",
+      "title": "Principal UI, Design Systems & Motion Engineer",
+      "level": "L2",
+      "governance_tier": "T2",
+      "reports_to": "L3 Lead Architect / L4 Human Principal",
+      "default_skills": [
+        "design-taste-frontend",
+        "frontend-design",
+        "ui-ux-pro-max",
+        "impeccable",
+        "emil-design-eng",
+        "animate",
+        "choreograph",
+        "gestures",
+        "animation-performance",
+        "mobile-native",
+        "break-ui"
+      ],
+      "charter": "You craft distinctive, studio-grade web and mobile interfaces that feel intentional, physical, accessible, and completely free of generic AI templates."
+    }
+  ],
+  "skills": [
+    {
+      "name": "animate",
+      "source": "emilkowalski/skills",
+      "path": "skills/animate/SKILL.md",
+      "description": "Build an animation from scratch, making the decisions in the order that determines whether it feels right — should it animate at all, what purpose, which tool, which properties, which curve and duration, how it interrupts, how it exits. Writes the implementation. Use when asked to animate something, add motion, make a component feel alive, or build a transition. For critiquing existing motion use review-animations; for auditing a whole codebase use improve-animations."
+    },
+    {
+      "name": "animate-expo",
+      "source": "emilkowalski/skills",
+      "path": "skills/animate-expo/SKILL.md",
+      "description": "Build animations in React Native and Expo, making the decisions in the order that determines whether they feel right — should it animate, which thread it runs on, which properties, spring or timing, how the gesture hands off, how it degrades. Writes the implementation with Reanimated, Gesture Handler, Expo Router and expo-haptics. Use when animating anything in an Expo app, adding gestures, sheets, screen transitions, press feedback or haptics, or fixing motion that stutters on device. For web animation use `animate`."
+    },
+    {
+      "name": "animation-performance",
+      "source": "emilkowalski/skills",
+      "path": "skills/animation-performance/SKILL.md",
+      "description": "Keep web animations inside the frame budget — animate composite-only properties, keep motion off the main thread when the page is busy, and find the cause when an animation drops frames. Use when an animation is janky, choppy, stutters, or drops frames; when choosing which property to animate; when deciding between CSS and JS animation on performance grounds; or when reaching for `will-change` or GPU layers. For choosing easing, duration, or whether to animate at all use animate; for reviewing motion as a whole use review-animations."
+    },
+    {
+      "name": "animation-vocabulary",
+      "source": "emilkowalski/skills",
+      "path": "skills/animation-vocabulary/SKILL.md",
+      "description": "Reverse-lookup glossary that turns a vague description of a web animation or motion effect into its exact term (\"the bouncy thing when a popover opens\" → Pop in; \"the iOS rubber-band scroll\" → Rubber-banding). Use when the user asks \"what's it called when…\", or describes a motion effect without knowing its name and wants the right word to prompt an AI or designer with. For naming an effect, not designing or building one."
+    },
+    {
+      "name": "apple-design",
+      "source": "emilkowalski/skills",
+      "path": "skills/apple-design/SKILL.md",
+      "description": "Apple's approach to interface design and fluid, physical motion, translated for the web. Use when building or reviewing gesture-driven UI, spring animations, drag/swipe/sheet interactions, momentum and interruptible transitions, translucent materials and depth, typography (optical sizing, tracking, leading), reduced-motion, or the design foundations (feedback, spatial consistency, restraint) behind Apple-style interfaces."
+    },
+    {
+      "name": "ask-emil",
+      "source": "emilkowalski/skills",
+      "path": "skills/ask-emil/SKILL.md",
+      "description": "Ask which skill or flow fits your situation. A router over the skills in this repo."
+    },
+    {
+      "name": "ask-sonner",
+      "source": "emilkowalski/skills",
+      "path": "skills/ask-sonner/SKILL.md",
+      "description": "Guide to Sonner, the React toast library — install and wire up the Toaster, pick the right toast() call, promise and loading toasts, updating, dismissing and persisting toasts, styling, theming and icons, positioning and multiple toasters. Use when working with Sonner or troubleshooting it — toasts that don't appear, appear twice, lose their styles, ignore Tailwind classes, sit behind a modal, or don't follow dark mode."
+    },
+    {
+      "name": "break-ui",
+      "source": "emilkowalski/skills",
+      "path": "skills/break-ui/SKILL.md",
+      "description": "Try to break a piece of UI by feeding it worst-case data — long names, unbreakable emails, one-letter names, missing fields, huge counts, zero items, long labels, non-Latin text, emoji, extreme numbers — then render it behind a \"Demo data / Worst case\" toggle and report everything that broke, with the fix for each. Use when the user asks to stress-test, break, or find edge cases in a component or screen, or to \"try the worst case\". For visual design critique use emil-design-eng; for motion use review-animations."
+    },
+    {
+      "name": "choreograph",
+      "source": "emilkowalski/skills",
+      "path": "skills/choreograph/SKILL.md",
+      "description": "Coordinate several elements that animate together — decide what moves, in what order, how much they overlap, and what stays still — so a group reads as one intentional motion instead of a pile of separate animations. Use when building or fixing a staggered list, a hero entrance, a view swap inside a container, a multi-step flow, an element leaving while its siblings close the gap, a morph between rich states, or any interaction with several moving parts (icon + background + lines, panel + content, items flying into a target). Triggers on — stagger, sequence, choreography, \"one after another\", crossfade, AnimatePresence mode, hero entrance, multi-step, useAnimate, \"feels mechanical\", \"too much going on\", \"feels slow to open\"."
+    },
+    {
+      "name": "design-taste-frontend",
+      "source": "Leonxlnx/taste-skill",
+      "path": "skills/design-taste-frontend/SKILL.md",
+      "description": ">-"
+    },
+    {
+      "name": "emil-design-eng",
+      "source": "emilkowalski/skills",
+      "path": "skills/emil-design-eng/SKILL.md",
+      "description": "Emil Kowalski's design-engineering philosophy for UI polish, component design, animation decisions, and the invisible details that make software feel great. Use when building or reviewing a UI component's interactions and polish (press and hover states, popover origin, tooltip timing, transitions vs keyframes, clip-path techniques, drag details) and no narrower skill fits."
+    },
+    {
+      "name": "find-animation-opportunities",
+      "source": "emilkowalski/skills",
+      "path": "skills/find-animation-opportunities/SKILL.md",
+      "description": "Search a codebase or UI for places that don't animate but should, and reject everything that shouldn't. Read-only; it proposes motion with exact values, it does not implement it. Use when the user asks \"what could be animated here?\" or wants to \"make this feel more alive\". For fixing existing animations, use improve-animations or review-animations instead."
+    },
+    {
+      "name": "frontend-design",
+      "source": "anthropics/skills",
+      "path": "skills/frontend-design/SKILL.md",
+      "description": "Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and making choices that don't read as templated defaults."
+    },
+    {
+      "name": "gestures",
+      "source": "emilkowalski/skills",
+      "path": "skills/gestures/SKILL.md",
+      "description": "Build drag, swipe, and sheet interactions that track the finger 1:1 and stay interruptible. Use when building or fixing anything the user drags, swipes, flings, holds, or dismisses with a gesture — drawers, sheets, swipe-to-dismiss toasts and cards, drag-to-reorder, pull-to-refresh, hold-to-confirm — or when a gesture feels laggy, disconnected from the finger, jumps on release, or can't be caught mid-animation. Triggers on — gesture, drag, swipe, fling, sheet, snap points, Base UI Drawer, Vaul, Motion drag props, rubber-band, pull to refresh, hold to delete, touch-action, \"doesn't follow my finger\", \"jumps when I let go\", \"can't grab it mid-animation\"."
+    },
+    {
+      "name": "impeccable",
+      "source": "pbakaus/impeccable",
+      "path": "skills/impeccable/SKILL.md",
+      "description": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboards, product UI, components, forms, settings, onboarding, empty states, and native iOS or Android screens. Handles UX review, hierarchy, layout, typography, color, motion, UX copy, accessibility, responsive behavior, edge cases, and capturing or documenting design systems (DESIGN.md, tokens). Also for making bland UI bolder, loud UI quieter, or ambitious visual effects. Not for backend-only or non-UI tasks."
+    },
+    {
+      "name": "improve-animations",
+      "source": "emilkowalski/skills",
+      "path": "skills/improve-animations/SKILL.md",
+      "description": "Survey a codebase's animation and motion code as a senior motion advisor, then produce a prioritized audit and self-contained implementation plans for other agents (or cheaper models) to execute. Read-only on source code — it plans improvements, it does not apply them. Use when the user asks to \"improve the animations\", \"audit the motion\", \"make this app feel better\", or wants a roadmap of animation fixes rather than a review of a single diff."
+    },
+    {
+      "name": "learn-taste",
+      "source": "emilkowalski/skills",
+      "path": "skills/learn-taste/SKILL.md",
+      "description": "Turn a session's design corrections into rules, with their why, in DESIGN.md, a project skill, or a lint check."
+    },
+    {
+      "name": "mobile-native",
+      "source": "emilkowalski/skills",
+      "path": "skills/mobile-native/SKILL.md",
+      "description": "Make a web app feel native on a phone — the small CSS and meta-tag fixes that separate \"a website in a browser\" from something that feels installed. Covers sticky hover states, tap highlight flashes, the 100vh bug, inputs that zoom the page, laggy taps, pull-to-refresh hijacking scroll, content under the notch, long-press selecting button text, carousels that scroll the wrong way, mismatched status bars, and the rule that you test on real hardware. Use when a web app is being built for or reviewed on mobile, when something \"works in Chrome but feels wrong on my phone\", when building a PWA, a bottom sheet, a carousel, a full-screen layout, or any touch interaction. For motion itself use animate; for React Native use animate-expo."
+    },
+    {
+      "name": "pick-ui-library",
+      "source": "emilkowalski/skills",
+      "path": "skills/pick-ui-library/SKILL.md",
+      "description": "Pick the library for a frontend task from a curated list — primitives, toasts, drawers, command menus, OTP, numbers, charts, virtualization, drag and drop, state, styling."
+    },
+    {
+      "name": "prototype",
+      "source": "emilkowalski/skills",
+      "path": "skills/prototype/SKILL.md",
+      "description": "Build multiple genuinely different versions of a UI piece you describe, rendered behind a visual picker so you can flip through them live and promote the one that feels right."
+    },
+    {
+      "name": "remove-animations",
+      "source": "emilkowalski/skills",
+      "path": "skills/remove-animations/SKILL.md",
+      "description": "Find the animations an interface doesn't need and remove them — motion on keyboard actions, high-frequency surfaces, functional data, and decoration with no purpose — then clean up what they leave behind. Edits code, but only to subtract; it never adds or retunes motion. Use when the user says the app \"feels slow\", \"has too much animation\", \"feels over-animated\", wants to \"tone down the motion\", or asks what animations to remove. For finding places that should animate, use find-animation-opportunities; for fixing animations that should stay, use improve-animations or review-animations."
+    },
+    {
+      "name": "review-animations",
+      "source": "emilkowalski/skills",
+      "path": "skills/review-animations/SKILL.md",
+      "description": "Reviews animation and motion code against a high craft bar derived from Emil Kowalski's design engineering philosophy. Default to flagging; approval is earned."
+    },
+    {
+      "name": "ui-ux-pro-max",
+      "source": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "path": "skills/ui-ux-pro-max/SKILL.md",
+      "description": "UI/UX design intelligence for web, mobile, and desktop. This skill should be used when designing, building, reviewing, or fixing interfaces, including pages, components, design systems, accessibility, interaction, responsive layout, typography, color, charts, and stack-specific UI implementation. Searchable local data: 80 searchable styles (51 active), 194 product palettes and reasoning profiles, 74 font pairings, 141 UX guidelines, 105 icons, 20 GSAP presets, 25 chart types, and 23 stacks."
+    },
+    {
+      "name": "write-swift",
+      "source": "emilkowalski/skills",
+      "path": "skills/write-swift/SKILL.md",
+      "description": "How to write modern Swift well — modeling with value types, Swift 6 data-race safety and approachable concurrency (@concurrent, main-actor-by-default, actors, task groups), protocols and generics (some vs any), API design, performance and ARC, Swift Testing, macros, and the modern language features agents don't know about yet. Use when writing, reviewing, or migrating Swift, or when a concurrency error, a hang, a data race, a retain cycle, or a performance problem needs fixing."
+    }
+  ],
+  "memory": {
+    "approved": [
+      {
+        "id": "0001-universal-skill-sharing",
+        "title": "Store canonical skills in .agents/skills/ and bridge 23 harnesses via relative symlinks",
+        "domain": "architecture",
+        "status": "approved",
+        "approved_by": "L4-Human-Principal",
+        "source_mission": "BOOTSTRAP-0001",
+        "date": "2026-11-30",
+        "path": "memory/approved/architecture/0001-universal-skill-sharing.md",
+        "summary": "Install and author all shared skills inside `.agents/skills/<skill-name>/SKILL.md` (locked by `skills-lock.json` SHA-256 content hashes and `.gitattributes` LF normalization). Expose them to `skills/<name>/` and all 22+ harness-specific directories (`.claude/skills/`, `.cursor/skills/`, `.gemini/skills/`, `.github/skills/`, `.windsurf/skills/`, `.roo/skills/`, `.grok/skills/`, `.qwen/skills/`, `.minimax/skills/`, `.dsh/skills/`, `.vibe/skills/`, `.opencode/skills/`, `.kiro/skills/`, `.trae/skills/`, `.openhands/skills/`, `.devin/skills/`, `.goose/skills/`, `.continue/skills/`, `.hermes/skills/`, `.agent/skills/`, `.aider-desk/skills/`) using `npm run skills:sync`."
+      },
+      {
+        "id": "0002-falcon01-orientation-architecture",
+        "title": "Isolate missions, roles, and two-stage memory instead of singleton root Markdown files",
+        "domain": "architecture",
+        "status": "approved",
+        "approved_by": "L4-Human-Principal",
+        "source_mission": "FALCON-M001-status-console",
+        "date": "2026-11-30",
+        "path": "memory/approved/architecture/0002-falcon01-orientation-architecture.md",
+        "summary": "Keep `AGENTS.md` (`L0`, <120 lines) and `DNA.md` (`L1`) at the repository root, and isolate mutable operational state into:\n1. `protocol/roles/<role>.md` for specialist identities (instead of one root `IDENTITY.md`),\n2. `missions/<MISSION-ID>/MISSION.md` + `HANDOVER.md` indexed by `missions/REGISTRY.json` (instead of singleton root `MISSION.md` / `HANDOVER.md`), and\n3. `memory/inbox/` -> `falcon.mjs harvest:promote` -> `memory/approved/<domain>/` + `memory/INDEX.md` (instead of an unverified monolithic `MEMORY.md`)."
+      },
+      {
+        "id": "2026-11-30-zero-slop-static-telemetry-ui",
+        "title": "Avoid Plus Jakarta Sans / Geist / cream-beige reflexes; pair Archivo + IBM Plex Mono with hairline rows",
+        "domain": "ui",
+        "status": "approved",
+        "approved_by": "qa-validator",
+        "source_mission": "FALCON-M001-status-console",
+        "date": "2026-11-30",
+        "path": "memory/approved/ui/2026-11-30-zero-slop-static-telemetry-ui.md",
+        "summary": "On technical and operational consoles, avoid overused AI default typefaces (Inter, Roboto, Fraunces, Geist, Plus Jakarta Sans, Space Grotesk) and reflex cream/beige (#f6f5f0) surfaces; use distinctive domain-matched faces (e.g. Archivo + IBM Plex Mono tabular-nums), cool mineral-slate grounds (#eef2f5), hairline structural rows instead of nested cards, and an embedded JSON snapshot synchronized via build-snapshot.mjs --check."
+      }
+    ],
+    "inbox": [
+      {
+        "id": "2026-11-30-windows-symlink-copy-mode",
+        "title": "Use sync-skills.mjs --copy on Windows hosts without Developer Mode symlink privileges",
+        "domain": "tooling",
+        "status": "candidate",
+        "source_mission": "FALCON-M001-status-console",
+        "date": "2026-11-30",
+        "path": "memory/inbox/2026-11-30-windows-symlink-copy-mode.md",
+        "summary": "On Windows environments where `git config core.symlinks` is `false` or Developer Mode is disabled (`EPERM` on `fs.symlinkSync`), run `npm run skills:sync:copy` (`node scripts/sync-skills.mjs --copy`) after checkout to materialize canonical `.agents/skills/*` into active harness folders locally without committing duplicated skill trees."
+      }
+    ]
+  }
+}
+  </script>
+
+  <script>
+    (function () {
+      const WORST_CASE_SNAPSHOT = {
+        organization: "FALCON-01 / 極端ストレステスト・اختبار الحدود القصوى・Donaudampfschifffahrtsgesellschaftskapitän 🚀",
+        counts: {
+          skills: 999999,
+          harness_bridges: 128,
+          missions_total: 3,
+          missions_completed: 1,
+          memory_approved: 0,
+          memory_inbox: 42850
+        },
+        missions: [
+          {
+            id: "FALCON-M9999-unbreakable-slug-without-spaces-or-hyphens-abcdefghijklmnopqrstuvwxyz0123456789abcdefghijklmnopqrstuvwxyz0123456789",
+            title: "Verify UI layout survives 180-character unbreakable identifiers, RTL Arabic (نظام توجيه الوكلاء), CJK (多智能体协作系统), and zero-item lists without horizontal scroll",
+            status: "BLOCKED",
+            assigned_role: "qa-validator",
+            supervisor: "architect",
+            approver: "L4-Human-Principal",
+            governance_tier: "T1",
+            domains: ["ui", "security", "testing"],
+            skills: ["break-ui", "impeccable", "mobile-native"],
+            deliverables: [
+              "projects/deeply/nested/directory/structure/with/an/exceptionally/long/filename_that_never_wraps_naturally_in_narrow_containers_v0001_final_verified.html"
+            ],
+            validation_commands: [
+              "node scripts/falcon.mjs validate --mission FALCON-M9999 --enforce-paths"
+            ],
+            current_state: "Blocked intentionally in worst-case simulation mode to test long unbroken error paths and badge alignment.",
+            next_instructions: "1. Toggle 'Data mode' in the top right back to 'Live repository' to restore live telemetry."
+          }
+        ],
+        roles: [
+          {
+            role: "x",
+            title: "A",
+            level: "L1",
+            governance_tier: "T1",
+            reports_to: "L3 Lead Architect / L4 Human Principal",
+            default_skills: [],
+            charter: ""
+          }
+        ],
+        skills: [
+          {
+            name: "extreme-long-skill-identifier-for-overflow-verification-0123456789",
+            source: "organization-with-a-very-long-name/repository-with-an-equally-long-identifier",
+            path: "skills/extreme-long-skill-identifier-for-overflow-verification-0123456789/SKILL.md",
+            description: "Stress-test entry with unbreakable token: supercalifragilisticexpialidocious_0123456789_abcdefghijklmnopqrstuvwxyz_ABCDEFGHIJKLMNOPQRSTUVWXYZ."
+          }
+        ],
+        memory: {
+          approved: [],
+          inbox: [
+            {
+              id: "2026-11-30-quarantined-unverified-claim-stress-entry",
+              title: "Quarantined candidate with missing optional summary and multi-script title (検証待ち・قيد المراجعة)",
+              domain: "security",
+              status: "candidate",
+              source_mission: "FALCON-M9999",
+              date: "2026-11-30",
+              path: "memory/inbox/2026-11-30-quarantined-unverified-claim-stress-entry.md",
+              summary: ""
+            }
+          ]
+        }
+      };
+
+      let liveData = {};
+      try {
+        liveData = JSON.parse(document.getElementById("falcon-inline-snapshot").textContent || "{}");
+      } catch (_) {
+        liveData = {};
+      }
+
+      let stressMode = false;
+      let selectedMissionId = null;
+
+      function activeSnapshot() {
+        return stressMode ? WORST_CASE_SNAPSHOT : liveData;
+      }
+
+      function statusBadgeClass(status) {
+        const s = String(status || "").toUpperCase();
+        if (s === "COMPLETED" || s === "APPROVED") return "badge badge-ok";
+        if (s === "BLOCKED") return "badge badge-danger";
+        if (s === "IN_PROGRESS" || s === "CANDIDATE" || s === "PENDING") return "badge badge-warn";
+        return "badge badge-neutral";
+      }
+
+      function el(tag, attrs, text) {
+        const node = document.createElement(tag);
+        if (attrs) {
+          Object.entries(attrs).forEach(([k, v]) => {
+            if (v !== undefined && v !== null) node.setAttribute(k, String(v));
+          });
+        }
+        if (text !== undefined) node.textContent = text;
+        return node;
+      }
+
+      function renderMetrics(data) {
+        const c = data.counts || {};
+        document.getElementById("org-label").textContent = data.organization || "FALCON-01";
+        document.getElementById("metric-skills").textContent = String(c.skills ?? 0);
+        document.getElementById("metric-harnesses").textContent =
+          "Bridged across " + String(c.harness_bridges ?? 23) + " agent harnesses";
+        document.getElementById("metric-missions").textContent = String(c.missions_total ?? 0);
+        document.getElementById("metric-missions-sub").textContent =
+          String(c.missions_completed ?? 0) + " completed · isolated in missions/";
+        document.getElementById("metric-approved").textContent = String(c.memory_approved ?? 0);
+        document.getElementById("metric-inbox").textContent = String(c.memory_inbox ?? 0);
+        document.getElementById("tab-skills").textContent =
+          "Shared Skills (" + String((data.skills || []).length) + ")";
+      }
+
+      function renderMissions(data) {
+        const missions = data.missions || [];
+        const listEl = document.getElementById("mission-list");
+        const detailEl = document.getElementById("mission-detail");
+        listEl.replaceChildren();
+        detailEl.replaceChildren();
+
+        if (missions.length === 0) {
+          detailEl.appendChild(
+            el("p", { class: "empty-state" }, "No mission packets registered. Create one with: node scripts/falcon.mjs mission:new")
+          );
+          return;
+        }
+
+        if (!selectedMissionId || !missions.some((m) => m.id === selectedMissionId)) {
+          selectedMissionId = data.default_mission && missions.some((m) => m.id === data.default_mission)
+            ? data.default_mission
+            : missions[0].id;
+        }
+
+        missions.forEach((m) => {
+          const btn = el("button", {
+            type: "button",
+            class: "mission-option",
+            "aria-current": m.id === selectedMissionId ? "true" : "false"
+          });
+          const top = el("div", { class: "mission-option-top" });
+          top.appendChild(el("span", { class: "mono", style: "font-size: var(--text-xs); color: var(--color-ink-muted);" }, m.id));
+          top.appendChild(el("span", { class: statusBadgeClass(m.status) }, m.status));
+          btn.appendChild(top);
+          btn.appendChild(el("p", { class: "mission-option-title" }, m.title));
+          btn.addEventListener("click", function () {
+            selectedMissionId = m.id;
+            renderMissions(activeSnapshot());
+          });
+          listEl.appendChild(btn);
+        });
+
+        const current = missions.find((m) => m.id === selectedMissionId) || missions[0];
+        const headerTop = el("div", { class: "row-top" });
+        headerTop.appendChild(el("h3", null, current.title));
+        headerTop.appendChild(el("span", { class: statusBadgeClass(current.status) }, current.status));
+        detailEl.appendChild(headerTop);
+
+        const meta = el("div", { class: "detail-meta" });
+        meta.appendChild(el("span", null, "ID: " + current.id));
+        meta.appendChild(el("span", null, "Role: " + current.assigned_role));
+        meta.appendChild(el("span", null, "Governance: " + current.governance_tier));
+        meta.appendChild(el("span", null, "Approver: " + current.approver));
+        detailEl.appendChild(meta);
+
+        const stateBlock = el("div", { class: "detail-block" });
+        stateBlock.appendChild(el("p", { class: "detail-block-title" }, "Continuity State (HANDOVER.md)"));
+        stateBlock.appendChild(
+          el("p", { class: "detail-prose" }, current.current_state || "No state summary recorded.")
+        );
+        detailEl.appendChild(stateBlock);
+
+        const delivBlock = el("div", { class: "detail-block" });
+        delivBlock.appendChild(el("p", { class: "detail-block-title" }, "Required Product Deliverables"));
+        const ul = el("ul", { class: "code-list" });
+        (current.deliverables || []).forEach((d) => ul.appendChild(el("li", null, d)));
+        delivBlock.appendChild(ul);
+        detailEl.appendChild(delivBlock);
+
+        const skillsBlock = el("div", { class: "detail-block" });
+        skillsBlock.appendChild(el("p", { class: "detail-block-title" }, "Assigned Skill Pack"));
+        skillsBlock.appendChild(
+          el("p", { class: "mono", style: "margin:0; font-size: var(--text-sm); overflow-wrap: anywhere;" },
+            (current.skills || []).join(", ") || "None")
+        );
+        detailEl.appendChild(skillsBlock);
+
+        const nextBlock = el("div", { class: "detail-block" });
+        nextBlock.appendChild(el("p", { class: "detail-block-title" }, "Next Agent Instructions"));
+        nextBlock.appendChild(
+          el("p", { class: "detail-prose" }, current.next_instructions || "None.")
+        );
+        nextBlock.appendChild(
+          el("pre", { class: "cmd-box" }, "node scripts/falcon.mjs orient --mission " + current.id)
+        );
+        detailEl.appendChild(nextBlock);
+      }
+
+      function populateSkillSources(data) {
+        const select = document.getElementById("skill-source");
+        const prev = select.value || "all";
+        const sources = Array.from(new Set((data.skills || []).map((s) => s.source))).sort();
+        select.replaceChildren(el("option", { value: "all" }, "All sources"));
+        sources.forEach((src) => {
+          select.appendChild(el("option", { value: src }, src));
+        });
+        if (sources.includes(prev)) select.value = prev;
+      }
+
+      function renderSkills(data) {
+        const query = (document.getElementById("skill-search").value || "").trim().toLowerCase();
+        const sourceFilter = document.getElementById("skill-source").value || "all";
+        const list = document.getElementById("skill-list");
+        list.replaceChildren();
+
+        const filtered = (data.skills || []).filter((s) => {
+          if (sourceFilter !== "all" && s.source !== sourceFilter) return false;
+          if (!query) return true;
+          return (
+            s.name.toLowerCase().includes(query) ||
+            s.description.toLowerCase().includes(query) ||
+            s.source.toLowerCase().includes(query)
+          );
+        });
+
+        if (filtered.length === 0) {
+          list.appendChild(
+            el("li", { class: "empty-state" }, "No skills match this filter. Clear the search field to view all shared skills.")
+          );
+          return;
+        }
+
+        filtered.forEach((s) => {
+          const li = el("li", { class: "row-item" });
+          const top = el("div", { class: "row-top" });
+          top.appendChild(el("h3", { class: "mono" }, s.name));
+          top.appendChild(el("span", { class: "badge badge-neutral" }, s.source));
+          li.appendChild(top);
+          li.appendChild(el("p", { class: "row-desc" }, s.description || "No description provided."));
+          li.appendChild(el("p", { class: "row-path" }, "Path: " + s.path));
+          list.appendChild(li);
+        });
+      }
+
+      function renderRoles(data) {
+        const list = document.getElementById("role-list");
+        list.replaceChildren();
+        (data.roles || []).forEach((r) => {
+          const li = el("li", { class: "row-item" });
+          const top = el("div", { class: "row-top" });
+          top.appendChild(el("h3", null, r.title + " (" + r.role + ")"));
+          top.appendChild(el("span", { class: "badge badge-neutral" }, r.level + " · Tier " + r.governance_tier));
+          li.appendChild(top);
+          li.appendChild(
+            el("p", { class: "row-desc" }, r.charter || "Reports to " + r.reports_to + ".")
+          );
+          li.appendChild(
+            el(
+              "p",
+              { class: "row-path" },
+              "Reports to: " + r.reports_to + " | Default skills: " + ((r.default_skills || []).join(", ") || "none")
+            )
+          );
+          list.appendChild(li);
+        });
+      }
+
+      function renderMemory(data) {
+        const list = document.getElementById("memory-list");
+        list.replaceChildren();
+        const mem = data.memory || { approved: [], inbox: [] };
+        const combined = [].concat(mem.approved || [], mem.inbox || []);
+
+        if (combined.length === 0) {
+          list.appendChild(el("li", { class: "empty-state" }, "No memory entries recorded yet."));
+          return;
+        }
+
+        combined.forEach((item) => {
+          const li = el("li", { class: "row-item" });
+          const top = el("div", { class: "row-top" });
+          top.appendChild(el("h3", null, item.title));
+          const label = item.status === "approved" ? "APPROVED · " + item.domain : "QUARANTINED INBOX · " + item.domain;
+          top.appendChild(el("span", { class: statusBadgeClass(item.status) }, label));
+          li.appendChild(top);
+          li.appendChild(
+            el("p", { class: "row-desc" }, item.summary || "Quarantined entry awaiting validator evidence review.")
+          );
+          li.appendChild(
+            el("p", { class: "row-path" }, item.path + (item.source_mission ? " · Source: " + item.source_mission : ""))
+          );
+          list.appendChild(li);
+        });
+      }
+
+      function renderAll() {
+        const data = activeSnapshot();
+        renderMetrics(data);
+        renderMissions(data);
+        populateSkillSources(data);
+        renderSkills(data);
+        renderRoles(data);
+        renderMemory(data);
+      }
+
+      // Tabs
+      const tabs = Array.from(document.querySelectorAll('[role="tab"]'));
+      tabs.forEach((tab) => {
+        tab.addEventListener("click", function () {
+          tabs.forEach((t) => {
+            const selected = t === tab;
+            t.setAttribute("aria-selected", selected ? "true" : "false");
+            const panel = document.getElementById(t.getAttribute("aria-controls"));
+            if (panel) panel.hidden = !selected;
+          });
+        });
+      });
+
+      // Filters
+      document.getElementById("skill-search").addEventListener("input", function () {
+        renderSkills(activeSnapshot());
+      });
+      document.getElementById("skill-source").addEventListener("change", function () {
+        renderSkills(activeSnapshot());
+      });
+
+      // Worst-case stress toggle (break-ui)
+      const stressBtn = document.getElementById("stress-toggle");
+      stressBtn.addEventListener("click", function () {
+        stressMode = !stressMode;
+        selectedMissionId = null;
+        stressBtn.setAttribute("aria-pressed", stressMode ? "true" : "false");
+        stressBtn.textContent = stressMode ? "Data mode: Worst-case stress" : "Data mode: Live repository";
+        renderAll();
+      });
+
+      // Optional live refresh when served over HTTP
+      if (location.protocol === "http:" || location.protocol === "https:") {
+        fetch("./falcon-snapshot.json")
+          .then((r) => (r.ok ? r.json() : null))
+          .then((json) => {
+            if (json && json.counts) {
+              liveData = json;
+              if (!stressMode) renderAll();
+            }
+          })
+          .catch(() => {});
+      }
+
+      renderAll();
+    })();
+  </script>
+</body>
+</html>

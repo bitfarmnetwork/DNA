@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "organization": "MUSK VISION-FALCON01 / Bitfarm DNA",
+  "default_mission": "FALCON-M002-skill-eval-harness",
+  "missions": [
+    {
+      "id": "FALCON-M001-status-console",
+      "title": "Build FALCON-01 Mission, Skill & Memory Telemetry Console",
+      "status": "COMPLETED",
+      "assigned_role": "ui-design-engineer",
+      "domains": ["ui", "architecture", "tooling"],
+      "path": "missions/FALCON-M001-status-console"
+    },
+    {
+      "id": "FALCON-M002-skill-eval-harness",
+      "title": "Build Automated Skill Routing & Trigger Accuracy Benchmark",
+      "status": "IN_PROGRESS",
+      "assigned_role": "fullstack-builder",
+      "domains": ["tooling", "architecture"],
+      "path": "missions/FALCON-M002-skill-eval-harness"
+    }
+  ]
+}

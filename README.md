@@ -1,137 +1,100 @@
-# DNA (`bitfarmnetwork/DNA`)
+# DNA — Universal AI Agent Orientation System (`FALCON-01`)
 
-**DNA** is Bitfarm Network's shared multi-agent, multi-model repository for **agent skills**, **anti-slop frontend & UI/UX craft**, **motion engineering**, and **collaborative project memory**.
+**DNA** (`MUSK VISION-FALCON01`) is a reusable, model-agnostic, platform-independent **initialization, orientation, skill-sharing, governance, and institutional memory system** for AI coding agents working across projects, repositories, models, and platforms.
 
-Every AI model and coding agent working inside this repository shares the exact same **24 installed skills**, **design rules**, **design systems**, and **shared engineering knowledge** — with zero vendor lock-in and zero multi-megabyte file duplication.
+Any newly introduced AI agent — whether running Claude, GPT/Codex, Gemini, Grok, Qwen, Kimi, DeepSeek, MiniMax, Mistral, or Llama inside Claude Code, Codex CLI, Cursor, Windsurf, GitHub Copilot, Gemini CLI, Antigravity, Cline, Roo Code, OpenCode, Kiro, Trae, Devin, Goose, Aider, or Arena.ai Agent Mode — automatically discovers its responsibilities, inherits vetted knowledge, loads relevant skills, executes missions, validates real deliverables, and hands off work with **zero reliance on prior conversation history**.
 
 ---
 
-## Installed Skill Suites (24 Skills)
+## 1. Quickstart (Cold-Start Agent or Human Operator)
 
-Installed from the 6 upstream sources and locked deterministically via [`skills-lock.json`](skills-lock.json):
+```bash
+# 1. Generate the 10-point Orientation Brief for the active mission (<100ms)
+npm run falcon:orient
+# Or inspect a specific mission / role / JSON brief:
+node scripts/falcon.mjs orient --mission FALCON-M001-status-console --role ui-design-engineer
 
-| # | Installer Command | Installed Skills |
+# 2. View organization-wide status (skills, roles, missions, approved vs. quarantined memory)
+npm run falcon:status
+
+# 3. Run the 5-Gate Acceptance Validator on a mission ("Products Over Reports")
+node scripts/falcon.mjs validate --mission FALCON-M001-status-console
+
+# 4. Run full repository, protocol, symlink, and product test suites
+npm test
+
+# 5. Bootstrap FALCON-01 into ANY other repository
+node scripts/falcon.mjs init /path/to/another-repo --org "My Org" --link-skills
+```
+
+---
+
+## 2. Architectural Improvements Over Flat Singleton Markdown Files
+
+| Proposed Flat Concept | Weakness Under Real Multi-Agent Scale | Implemented FALCON-01 Architecture |
 |---|---|---|
-| 1 | `npx skills add Leonxlnx/taste-skill@design-taste-frontend` | **`design-taste-frontend`** — `tasteskill` anti-slop website craft (`figma.com` / `x.ai` bar, page-kind dealers, licensed photography, browser finish gate) |
-| 2 | `npx skills add emilkowalski/skills` | **`animate`**, **`animate-expo`**, **`animation-performance`**, **`animation-vocabulary`**, **`apple-design`**, **`ask-emil`**, **`ask-sonner`**, **`break-ui`**, **`choreograph`**, **`emil-design-eng`**, **`find-animation-opportunities`**, **`gestures`**, **`improve-animations`**, **`learn-taste`**, **`mobile-native`**, **`pick-ui-library`**, **`prototype`**, **`remove-animations`**, **`review-animations`**, **`write-swift`** |
-| 3 | `npx skills add anthropics/skills@frontend-design` | **`frontend-design`** — Studio-grade visual direction, subject-grounded identity, intentional typography, and clear UX writing |
-| 4 | `npx impeccable install` | **`impeccable`** — 24 design steering/critique/audit/polish commands + 62-rule deterministic anti-slop CLI detector (`npx impeccable detect`) + harness subagents & hooks |
-| 5 | `npx skills add nextlevelbuilder/ui-ux-pro-max-skill@ui-ux-pro-max` | **`ui-ux-pro-max`** — Local searchable UI/UX database (80 styles, 194 palettes, 74 font pairings, 141 UX/WCAG guidelines, 105 icons, 20 GSAP presets, 25 charts, 23 stacks, DTCG/CSS token generator) |
-| 6 | `npx skills add emilkowalski/skills@animate` | **`animate`** — Web animation architecture & implementation workflow (explicitly verified & pinned) |
-
-See [`skills/CATALOG.md`](skills/CATALOG.md) for the complete trigger guide and bundled script reference for all 24 skills.
+| `AGENTS.md` + `BOOTSTRAP.md` | 12 root files force ~15,000 tokens of sequential reads before task execution begins. | **3-Tier Progressive Disclosure**: compact `L0` [`AGENTS.md`](AGENTS.md) (<100 lines) + 1-command `falcon.mjs orient` brief + pure-Markdown fallback in [`protocol/BOOTSTRAP.md`](protocol/BOOTSTRAP.md). |
+| Singleton `IDENTITY.md` + `HIERARCHY.md` | An organization has multiple specialist roles, not one static agent; parallel branches overwrite a singleton `IDENTITY.md`. | Unified [`protocol/ORG.md`](protocol/ORG.md) (`L4` Human -> `L3` Architect -> `L2` Builders -> `L1` QA/Curator) + 5 role profiles in [`protocol/roles/`](protocol/roles/). |
+| Singleton `MISSION.md` + `HANDOVER.md` | Concurrent agents on separate branches suffer guaranteed Git merge collisions overwriting one `MISSION.md` / `HANDOVER.md`. | **Isolated Mission Packets** in `missions/<MISSION-ID>/MISSION.md` + `HANDOVER.md`, indexed by [`missions/REGISTRY.json`](missions/REGISTRY.json). |
+| Monolithic `MEMORY.md` | Unverified appends poison future agents with hallucinations, collide in Git, and bloat context windows linearly. | **Two-Stage Quarantined Memory**: agents file candidates in `memory/inbox/`; `falcon.mjs harvest:promote` enforces schema + executable `evidence_command` before moving to `memory/approved/<domain>/` and rebuilding [`memory/INDEX.md`](memory/INDEX.md). |
+| Prose-only `GOVERNANCE.md` + `VALIDATION.md` | Models rationalize skipping prose checklists or write status reports without shipping working code. | [`protocol/GOVERNANCE.md`](protocol/GOVERNANCE.md) + [`protocol/VALIDATION.md`](protocol/VALIDATION.md) enforced by `falcon.mjs validate` (checks real files on disk, runs tests, scans secrets/paths, runs `impeccable detect`, verifies `HANDOVER.md`). |
+| `SKILL.md` per capability | Duplicating rich skills across 20+ agent harnesses bloats Git past 800 MB. | Single canonical store in `.agents/skills/` (24 skills, SHA-256 locked in [`skills-lock.json`](skills-lock.json)) bridged via 522 relative symlinks across **23 agent harness directories** (`npm run skills:sync`). |
 
 ---
 
-## Repository Folder Tree
+## 3. Repository Structure
 
 ```text
 DNA/
-├── AGENTS.md                        # Universal operating manual & skill router for all models
-├── CLAUDE.md                        # Anthropic Claude / Claude Code entrypoint
-├── GEMINI.md                        # Google Gemini CLI & Antigravity entrypoint
-├── PRODUCT.md                       # Shared product context, audience, & platform defaults
-├── DESIGN.md                        # Shared design rules & learned taste ledger (/learn-taste)
-├── package.json                     # Sync, verification, & detector scripts
-├── skills-lock.json                 # SHA-256 content-hashed lockfile for installed skills
-├── .gitattributes                   # LF normalization for cross-OS hash & script stability
-├── .gitignore                       # Ignores ephemeral runtime caches & platform binaries
+├── AGENTS.md                        # [L0] Universal entry point (auto-loaded across harnesses)
+├── DNA.md                           # [L1] 7 Foundational Axioms & Inherited Knowledge Map
+├── PRODUCT.md                       # [L1] Shared product context
+├── DESIGN.md                        # [L1] Shared visual craft & learned taste rules (/learn-taste)
+├── CLAUDE.md / GEMINI.md            # Model-specific shims + harness rules (.cursor, .github, etc.)
+├── skills-lock.json                 # SHA-256 content-hashed lockfile for external skills
 │
-├── .agents/
-│   └── skills/                      # CANONICAL SKILL STORE (single source of truth, 24 skills)
+├── protocol/                        # Orientation, Hierarchy, Governance, QA & Harvesting Specs
+│   ├── BOOTSTRAP.md                 # CLI + pure-Markdown cold-start procedure
+│   ├── ORG.md                       # L4->L1 hierarchy, supervision & escalation triggers
+│   ├── GOVERNANCE.md                # T1/T2/T3 permission tiers, allowed_paths & protected_paths
+│   ├── VALIDATION.md                # 5 mandatory acceptance gates ("Products Over Reports")
+│   ├── HARVEST.md                   # Quarantine-first knowledge promotion workflow
+│   └── roles/                       # Specialist agent identities (architect, fullstack-builder,
+│                                    # ui-design-engineer, qa-validator, knowledge-curator)
 │
-├── skills/                          # Top-level human & generic-agent skill directory
-│   ├── CATALOG.md                   # Searchable index & trigger table of all 24 skills
-│   ├── _template/SKILL.template.md  # Template for authoring new custom team skills
-│   └── <24 relative symlinks>       # Direct links to ../.agents/skills/*
+├── missions/                        # Isolated, conflict-free mission & handover packets
+│   ├── REGISTRY.json                # Active & historical mission queue
+│   ├── _template/                   # MISSION.template.md & HANDOVER.template.md
+│   ├── FALCON-M001-status-console/  # Demonstrated COMPLETED mission (shipped telemetry UI)
+│   └── FALCON-M002-skill-eval-harness/ # Demonstrated IN_PROGRESS mission (ready for pickup)
 │
-├── shared/                          # MULTI-AGENT COLLABORATIVE KNOWLEDGE HUB
-│   ├── README.md                    # Conflict-free multi-agent collaboration rules
-│   ├── context/                     # Stable domain knowledge & repo architecture
-│   ├── decisions/                   # Numbered Architecture & Design Decision Records (ADRs)
-│   ├── specs/                       # Feature briefs, PRDs, & implementation plans
-│   ├── handoffs/                    # Cross-session / cross-branch agent handoff logs
-│   ├── patterns/                    # Reusable code, component, & motion recipes
-│   └── research/                    # Technical spikes, benchmarks, & UX teardowns
+├── memory/                          # Two-stage validated institutional knowledge
+│   ├── INDEX.md                     # Auto-generated domain catalog of APPROVED entries only
+│   ├── inbox/                       # Quarantined candidate discoveries awaiting validation
+│   └── approved/                    # Evidence-verified knowledge (architecture/, ui/, ...)
 │
-├── design-system/                   # Persisted UI/UX Master + Page Override specs & tokens
-│   ├── README.md
-│   └── dna-default/MASTER.md
+├── .agents/skills/                  # Canonical store of all 24 installed skills
+├── skills/                          # Top-level symlinks + CATALOG.md + _template/
+├── design-system/                   # Master + page-override design systems & tokens
 │
-├── projects/                        # Shared workspace for apps, sites, & deliverables
-│   └── README.md
+├── projects/                        # Workspace for actual shipped deliverables
+│   ├── falcon-console/              # Shipped telemetry & orientation console (FALCON-M001)
+│   └── skill-eval-harness/          # Phase 1 benchmark dataset (FALCON-M002)
 │
-├── scripts/
-│   ├── sync-skills.mjs              # Bridges .agents/skills/* across 22+ agent folders
-│   └── verify-dna.mjs               # Validates skills, frontmatter, lockfile, & symlinks
-│
-├── .impeccable/                     # Shared Impeccable configuration & surface briefs
-│   ├── config.json
-│   └── surfaces/
-│
-└── [Multi-Model / Multi-Harness Native Bridges]
-    ├── .claude/                     # Claude Code (skills/, agents/, settings.json)
-    ├── .codex/                      # OpenAI Codex (hooks.json + reads .agents/skills/)
-    ├── .cursor/                     # Cursor (skills/, rules/dna-shared.mdc, agents/, hooks.json)
-    ├── .gemini/ & .agent/           # Gemini CLI & Google Antigravity (skills/, settings.json)
-    ├── .github/                     # GitHub Copilot (copilot-instructions.md, skills/, agents/, hooks/)
-    ├── .opencode/                   # OpenCode (skills/, commands/impeccable.md)
-    ├── .windsurf/ & .windsurfrules  # Windsurf
-    ├── .roo/ & .clinerules          # Cline & Roo Code
-    ├── .grok/                       # xAI Grok Build (skills/, hooks/)
-    ├── .qwen/                       # Qwen Code
-    ├── .minimax/                    # MiniMax Code
-    ├── .dsh/                        # DeepSeek Harness
-    ├── .vibe/                       # Mistral Vibe
-    ├── .kiro/ · .trae/ · .openhands/ · .devin/ · .goose/ · .continue/ · .hermes/
-    └── .aider.conf.yml & .aider-desk/
+└── scripts/
+    ├── falcon.mjs                   # Orientation, mission, validation, harvest & init CLI
+    ├── falcon.test.mjs              # End-to-end automated protocol tests
+    ├── sync-skills.mjs              # Cross-harness symlink/copy bridge (23 agent locations)
+    └── verify-dna.mjs               # Structural, frontmatter, lockfile & symlink verifier
 ```
 
 ---
 
-## Universal Model Compatibility
+## 4. Installed Shared Skill Library (24 Skills Across 23 Harnesses)
 
-How any model or agent reads and applies skills in this repository:
-
-| Model / Agent Family | Native Skill Discovery Path | Automatic Root Instruction Entrypoint |
-|---|---|---|
-| **Claude / Claude Code** | `.claude/skills/*` | `CLAUDE.md` -> `AGENTS.md` |
-| **OpenAI GPT / Codex CLI** | `.agents/skills/*` | `AGENTS.md` |
-| **Google Gemini CLI / Antigravity** | `.gemini/skills/*`, `.agent/skills/*`, `.agents/skills/*` | `GEMINI.md` -> `AGENTS.md` |
-| **Cursor** (Claude, GPT, Gemini, Grok, Composer) | `.cursor/skills/*`, `.agents/skills/*` | `.cursor/rules/dna-shared.mdc` + `AGENTS.md` |
-| **GitHub Copilot** (VS Code & Cloud Agent) | `.github/skills/*`, `.agents/skills/*` | `.github/copilot-instructions.md` + `AGENTS.md` |
-| **Windsurf** | `.windsurf/skills/*` | `.windsurfrules` + `AGENTS.md` |
-| **Cline / Roo Code** | `.agents/skills/*`, `.roo/skills/*` | `.clinerules` + `AGENTS.md` |
-| **Grok / Qwen / Kimi / DeepSeek / MiniMax / Mistral** | `.grok/skills/*`, `.qwen/skills/*`, `.agents/skills/*`, `.dsh/skills/*`, `.minimax/skills/*`, `.vibe/skills/*` | `AGENTS.md` |
-| **OpenCode / OpenHands / Kiro / Trae / Devin / Goose / Continue / Hermes** | Respective `.<agent>/skills/*` or `.agents/skills/*` | `AGENTS.md` |
-| **Arena.ai Agent Mode / Aider / Custom API Models** | `skills/<name>/SKILL.md` (via file read) | `AGENTS.md` (and `.aider.conf.yml`) |
-
----
-
-## Common Commands
-
-```bash
-# Verify all 24 skills, lockfile, symlinks, and shared knowledge tree
-npm run skills:verify
-
-# Sync / repair relative symlinks across all 22+ agent harness directories
-npm run skills:sync
-
-# Fallback copy mode (for Windows checkouts without symlink privileges)
-npm run skills:sync:copy
-
-# List installed skills via the skills CLI
-npm run skills:list
-
-# Query local UI/UX Pro Max design intelligence & generate a project design system
-python3 .agents/skills/ui-ux-pro-max/scripts/search.py "fintech analytics dashboard" --design-system
-
-# Scan UI source files or a live URL for 62 deterministic anti-slop & accessibility rules
-npx impeccable detect projects/
-```
-
-## Sharing New Skills & Knowledge
-
-- **Create a new shared skill**: Copy `skills/_template/SKILL.template.md` to `.agents/skills/<my-skill>/SKILL.md`, customize it, and run `npm run skills:sync && npm run skills:verify`.
-- **Share visual taste rules**: Add concrete rules with `Why:` explanations to [`DESIGN.md`](DESIGN.md) (or run `/learn-taste` at the end of a UI session).
-- **Share specs, ADRs, patterns, and session handoffs**: Add self-contained Markdown files under [`shared/`](shared/) so every future agent and model builds on your work.
+Indexed in [`skills/CATALOG.md`](skills/CATALOG.md):
+- **`Leonxlnx/taste-skill`**: `design-taste-frontend`
+- **`anthropics/skills`**: `frontend-design`
+- **`pbakaus/impeccable`**: `impeccable` (24 design commands + 62-rule `npx impeccable detect` engine)
+- **`nextlevelbuilder/ui-ux-pro-max-skill`**: `ui-ux-pro-max`
+- **`emilkowalski/skills`**: `animate`, `animate-expo`, `animation-performance`, `animation-vocabulary`, `apple-design`, `ask-emil`, `ask-sonner`, `break-ui`, `choreograph`, `emil-design-eng`, `find-animation-opportunities`, `gestures`, `improve-animations`, `learn-taste`, `mobile-native`, `pick-ui-library`, `prototype`, `remove-animations`, `review-animations`, `write-swift`

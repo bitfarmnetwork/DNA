@@ -1,17 +1,6 @@
-# CLAUDE.md — Claude & Claude Code Instructions (`bitfarmnetwork/DNA`)
+# CLAUDE.md — Claude & Claude Code Entrypoint (`FALCON-01` / `DNA`)
 
-Read [`AGENTS.md`](AGENTS.md) first — it is the universal multi-agent operating manual and skill router for this repository.
-
-Before building or changing UI, read [`DESIGN.md`](DESIGN.md) and [`PRODUCT.md`](PRODUCT.md).
-
-## Claude-Specific Capabilities Wired in This Repo
-
-1. **All 24 Shared Skills in `.claude/skills/`**:
-   - Every canonical skill in `.agents/skills/` is available directly inside `.claude/skills/` (including `design-taste-frontend`, `frontend-design`, `ui-ux-pro-max`, `impeccable`, `animate`, `choreograph`, `gestures`, `emil-design-eng`, `apple-design`, `break-ui`, `mobile-native`, `learn-taste`, `write-swift`, `animate-expo`, and all sibling skills).
-   - Browse the full trigger table in [`skills/CATALOG.md`](skills/CATALOG.md). Always read the matching `SKILL.md` in full before starting UI, motion, or frontend work.
-2. **Impeccable Slash Commands, Subagents & Design Hook**:
-   - Native Claude subagents are installed in `.claude/agents/`.
-   - Shared project design-detector hooks are configured in `.claude/settings.json`.
-   - Invoke `/impeccable <command> [target]` (e.g., `/impeccable init`, `/impeccable critique`, `/impeccable audit`, `/impeccable polish`, `/impeccable bolder`, `/impeccable quieter`, `/impeccable harden`, `/impeccable document`) or run `npx impeccable detect <path>` from the CLI.
-3. **Shared Multi-Agent Memory**:
-   - Check [`shared/handoffs/`](shared/handoffs/), [`shared/specs/`](shared/specs/), [`shared/decisions/`](shared/decisions/), and `design-system/` before starting existing project work in `projects/`, and write back reusable decisions, patterns, or taste rules (`DESIGN.md` via `/learn-taste`) for other models sharing this repo.
+1. Read [`AGENTS.md`](AGENTS.md) first — it is the universal L0 entry point for this repository.
+2. Run `node scripts/falcon.mjs orient` at session start to load your active role (`protocol/roles/`), mission (`missions/`), governance bounds (`protocol/GOVERNANCE.md`), relevant institutional memories (`memory/INDEX.md`), and handover state.
+3. Before building or modifying UI, read [`DESIGN.md`](DESIGN.md) and [`PRODUCT.md`](PRODUCT.md), then load matching skills from `.claude/skills/<name>/SKILL.md` (all 24 skills bridged; see [`skills/CATALOG.md`](skills/CATALOG.md)).
+4. Native Claude subagents (`.claude/agents/`) and Impeccable post-edit/stop hooks (`.claude/settings.json`) are pre-wired. Validate work with `node scripts/falcon.mjs validate --mission <ID>` before finishing.

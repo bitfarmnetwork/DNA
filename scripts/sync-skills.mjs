@@ -68,6 +68,14 @@ function isRealSkillDir(dirPath) {
   }
 }
 
+function hasSkillMd(dirPath) {
+  try {
+    return fs.statSync(dirPath).isDirectory() && fs.existsSync(path.join(dirPath, 'SKILL.md'));
+  } catch {
+    return false;
+  }
+}
+
 // Step 1: Promote any custom real skill folder authored in `skills/<name>` into `.agents/skills/<name>`.
 ensureDir(CANONICAL_DIR);
 ensureDir(TOP_SKILLS_DIR);
@@ -85,10 +93,10 @@ for (const entry of fs.readdirSync(TOP_SKILLS_DIR)) {
   }
 }
 
-// Step 2: Enumerate canonical skills in `.agents/skills/`.
+// Step 2: Enumerate canonical skills in `.agents/skills/` (supports both real dirs and cross-repo linked dirs).
 const skillNames = fs
   .readdirSync(CANONICAL_DIR)
-  .filter((name) => !name.startsWith('.') && isRealSkillDir(path.join(CANONICAL_DIR, name)))
+  .filter((name) => !name.startsWith('.') && hasSkillMd(path.join(CANONICAL_DIR, name)))
   .sort();
 
 if (skillNames.length === 0) {

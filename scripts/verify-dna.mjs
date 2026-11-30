@@ -2,12 +2,11 @@
 /**
  * verify-dna.mjs
  *
- * Audits the DNA repository to verify:
- * 1. All expected canonical skills exist in `.agents/skills/` with valid SKILL.md frontmatter.
+ * Audits the FALCON-01 / DNA repository to verify:
+ * 1. All 24 canonical skills exist in `.agents/skills/` with valid SKILL.md frontmatter.
  * 2. Every entry in `skills-lock.json` is present on disk.
- * 3. Every multi-model / multi-agent entrypoint and harness directory has zero broken links
- *    and exposes all canonical skills.
- * 4. Shared knowledge hub directories and root context files exist.
+ * 3. Every multi-model / multi-agent entrypoint and 23 harness directories have zero broken links.
+ * 4. All FALCON-01 orientation, hierarchy, governance, mission, memory, and validation files exist.
  */
 
 import fs from 'node:fs';
@@ -47,6 +46,7 @@ const REQUIRED_SKILLS = [
 const REQUIRED_FILES = [
   'README.md',
   'AGENTS.md',
+  'DNA.md',
   'CLAUDE.md',
   'GEMINI.md',
   'PRODUCT.md',
@@ -60,15 +60,25 @@ const REQUIRED_FILES = [
   '.clinerules',
   '.aider.conf.yml',
   '.impeccable/config.json',
-  'shared/README.md',
-  'shared/context/repo-overview.md',
-  'shared/decisions/README.md',
-  'shared/specs/README.md',
-  'shared/handoffs/README.md',
-  'shared/patterns/README.md',
-  'shared/research/README.md',
+  'protocol/BOOTSTRAP.md',
+  'protocol/ORG.md',
+  'protocol/GOVERNANCE.md',
+  'protocol/VALIDATION.md',
+  'protocol/HARVEST.md',
+  'protocol/roles/architect.md',
+  'protocol/roles/fullstack-builder.md',
+  'protocol/roles/ui-design-engineer.md',
+  'protocol/roles/qa-validator.md',
+  'protocol/roles/knowledge-curator.md',
+  'missions/REGISTRY.json',
+  'missions/_template/MISSION.template.md',
+  'missions/_template/HANDOVER.template.md',
+  'memory/INDEX.md',
+  'memory/inbox/_template.md',
   'design-system/README.md',
   'projects/README.md',
+  'scripts/falcon.mjs',
+  'scripts/sync-skills.mjs',
 ];
 
 const HARNESS_DIRS = [
@@ -99,14 +109,12 @@ const HARNESS_DIRS = [
 
 const errors = [];
 
-// 1. Check required files
 for (const rel of REQUIRED_FILES) {
   if (!fs.existsSync(path.join(ROOT, rel))) {
     errors.push(`Missing required file: ${rel}`);
   }
 }
 
-// 2. Check canonical skills and frontmatter
 const canonicalSkills = fs.existsSync(CANONICAL_DIR)
   ? fs.readdirSync(CANONICAL_DIR).filter((n) => !n.startsWith('.')).sort()
   : [];
@@ -126,7 +134,6 @@ for (const req of REQUIRED_SKILLS) {
   }
 }
 
-// 3. Check skills-lock.json
 const lockPath = path.join(ROOT, 'skills-lock.json');
 if (fs.existsSync(lockPath)) {
   const lock = JSON.parse(fs.readFileSync(lockPath, 'utf8'));
@@ -137,7 +144,6 @@ if (fs.existsSync(lockPath)) {
   }
 }
 
-// 4. Check harness directories have every canonical skill readable
 for (const harnessDir of HARNESS_DIRS) {
   const absDir = path.join(ROOT, harnessDir);
   if (!fs.existsSync(absDir)) {
@@ -152,7 +158,6 @@ for (const harnessDir of HARNESS_DIRS) {
   }
 }
 
-// 5. Walk repo for any broken symlinks
 function scanBrokenSymlinks(dir) {
   for (const name of fs.readdirSync(dir)) {
     if (name === '.git' || name === 'node_modules') continue;
@@ -170,14 +175,14 @@ function scanBrokenSymlinks(dir) {
 scanBrokenSymlinks(ROOT);
 
 if (errors.length > 0) {
-  console.error('DNA Verification FAILED:');
+  console.error('DNA & FALCON-01 Verification FAILED:');
   for (const err of errors) {
     console.error(`  - ${err}`);
   }
   process.exit(1);
 }
 
-console.log(`DNA Verification PASSED:`);
+console.log('DNA & FALCON-01 Verification PASSED:');
 console.log(`  - ${canonicalSkills.length} canonical skills verified in .agents/skills/`);
 console.log(`  - ${HARNESS_DIRS.length} agent harness directories verified with 0 broken symlinks`);
-console.log(`  - ${REQUIRED_FILES.length} multi-model entrypoints & shared knowledge files verified`);
+console.log(`  - ${REQUIRED_FILES.length} FALCON-01 protocol, memory, mission & entrypoint files verified`);

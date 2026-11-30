@@ -1,105 +1,52 @@
-# AGENTS.md — Universal Multi-Model Operating Manual (`bitfarmnetwork/DNA`)
+# AGENTS.md — Universal AI Agent Entry Point (`FALCON-01` / `DNA`)
 
-Welcome to **DNA**, a shared multi-agent, multi-model repository. Every AI model and coding agent working here — whether Claude, GPT/Codex, Gemini, Grok, Qwen, Kimi, DeepSeek, MiniMax, Mistral, Llama, or a multi-model harness (Claude Code, Codex CLI, Cursor, Windsurf, GitHub Copilot, Gemini CLI, Antigravity, OpenCode, Cline, Roo Code, Kiro, Trae, OpenHands, Devin, Goose, Continue, Aider, Arena.ai Agent Mode) — shares the **same 24 skills**, **design rules**, and **knowledge tree**.
-
----
-
-## 1. Mandatory Session Boot Sequence
-
-1. **Before building or changing UI, read [`DESIGN.md`](DESIGN.md) and [`PRODUCT.md`](PRODUCT.md).**
-2. **Check active project context**:
-   - Design tokens / overrides: `design-system/<project-slug>/MASTER.md` (and `pages/<page>.md`)
-   - Recent agent work & specs: [`shared/handoffs/`](shared/handoffs/), [`shared/specs/`](shared/specs/), and [`shared/decisions/`](shared/decisions/)
-3. **Activate matching skills (Progressive Disclosure)**:
-   - Match your current task against the **Skill Routing Matrix** below (or full index in [`skills/CATALOG.md`](skills/CATALOG.md)).
-   - **Read `skills/<skill-name>/SKILL.md` in full** *before* designing, writing code, or reviewing. Even if your runtime has no `/skill` or `$skill` slash loader, reading `skills/<skill-name>/SKILL.md` with your file-reading tool gives you 100% of the skill's capabilities.
-   - Load sub-files inside `references/` / `reference/` or run helper scripts in `scripts/` **on demand** as instructed by `SKILL.md` (do not bulk-read all 24 skills at once).
+Welcome, Agent. This repository implements the **FALCON-01 Universal AI Agent Orientation System**. It is 100% model-agnostic and platform-independent — designed so any agent (Claude, GPT/Codex, Gemini, Grok, Qwen, Kimi, DeepSeek, MiniMax, Mistral, Llama) on any harness can orient, execute, validate, and hand off work **without requiring the human operator to repeat instructions**.
 
 ---
 
-## 2. Skill Routing Matrix (All 24 Installed Skills)
+## 1. Mandatory Cold-Start Orientation (`L0 -> L1 -> L2`)
 
-Canonical files live in `.agents/skills/<name>/SKILL.md` and are symlinked at `skills/<name>/SKILL.md` plus every harness-specific `.<agent>/skills/` folder.
+Run **one command** at session start (or follow [`protocol/BOOTSTRAP.md`](protocol/BOOTSTRAP.md) in read-only environments):
 
-### A. Design Direction, Full-Page Websites & Design Systems
-
-| Task / Trigger | Skill to Read (`skills/<name>/SKILL.md`) | Key Script / Command |
-|---|---|---|
-| Build, redesign, or restyle a landing, company, SaaS, AI, dev-tool, studio, game, shop, cafe, hotel, or product website | **`design-taste-frontend`** | `node .agents/skills/design-taste-frontend/scripts/start.mjs` · `gate.mjs` |
-| Establish distinctive visual identity, typography, structural hierarchy, & plain UX copywriting | **`frontend-design`** | Playbook in `SKILL.md` |
-| Search styles, 194 palettes, 74 font pairings, 141 WCAG/UX rules, 23 stacks, or generate `design-system/<slug>/MASTER.md` + CSS/DTCG tokens | **`ui-ux-pro-max`** | `python3 .agents/skills/ui-ux-pro-max/scripts/search.py "<query>" --design-system` |
-| Critique, audit, polish, harden, clarify, adapt, distill, typeset, colorize, make bolder/quieter, or scan UI for 62 anti-slop rules | **`impeccable`** | `.agents/skills/impeccable/scripts/impeccable context` · `npx impeccable detect <path>` |
-
-### B. Web Motion, Choreography & Touch Gestures
-
-| Task / Trigger | Skill to Read (`skills/<name>/SKILL.md`) |
-|---|---|
-| Build a single component animation/transition (purpose, CSS vs WAAPI vs Motion, easing, duration, interruption, exit) | **`animate`** |
-| Coordinate multi-element sequences, staggers, hero entrances, view swaps, or sibling reflow | **`choreograph`** |
-| Build 1:1 finger-tracking drag, swipe, fling, bottom sheets, snap points, or swipe-to-dismiss | **`gestures`** |
-| Fix jank/dropped frames, enforce composite-only properties (`transform`, `opacity`, `clip-path`), GPU layers | **`animation-performance`** |
-| Name an unfamiliar motion effect ("what's that bouncy/rubber-band thing called?") | **`animation-vocabulary`** |
-| Strict craft review of animation diffs | **`review-animations`** |
-| Codebase-wide motion audit & implementation roadmap (read-only) | **`improve-animations`** |
-| Propose high-value motion on static UI while rejecting noise (read-only) | **`find-animation-opportunities`** |
-| Strip excessive or sluggish animations from keyboard/high-frequency UI | **`remove-animations`** |
-
-### C. Component Engineering, Mobile Web, Native Apps & Feedback Loops
-
-| Task / Trigger | Skill to Read (`skills/<name>/SKILL.md`) |
-|---|---|
-| Component interaction polish (press/hover, popover `transform-origin`, tooltip warmup, `clip-path`) | **`emil-design-eng`** |
-| Apple HIG fluid physical design, spring physics, translucent materials, optical typography on web | **`apple-design`** |
-| Select vetted UI libraries (dialogs, drawers, command menus, OTP, charts, virtualization, DnD) | **`pick-ui-library`** |
-| Install, theme, or debug `sonner` React toast notifications | **`ask-sonner`** |
-| Make mobile web / PWAs feel native (`100dvh`, sticky hover, tap highlight, safe areas, input zoom) | **`mobile-native`** |
-| Stress-test UI with worst-case data (long strings, 0/huge counts, missing fields, RTL/CJK/emoji) | **`break-ui`** |
-| Build live multi-variant UI prototypes behind an interactive visual switcher | **`prototype`** |
-| React Native & Expo 60/120fps animations (Reanimated UI thread, Gesture Handler, haptics) | **`animate-expo`** |
-| Modern Swift & Swift 6 strict concurrency, value types, actors, ARC, Swift Testing | **`write-swift`** |
-| Unsure which motion/UI skill flow fits | **`ask-emil`** |
-| Turn user design corrections from this session into durable rules in `DESIGN.md` | **`learn-taste`** |
-
----
-
-## 3. Multi-Skill Synergy Pipeline (How Skills Work Together)
-
-When building a non-trivial frontend or application from scratch, combine skills cleanly in stages rather than treating them as competing rulebooks:
-
-1. **Direction & System**: Read `PRODUCT.md` + `DESIGN.md` -> apply **`frontend-design`** (subject-grounded identity & UX copy) + **`ui-ux-pro-max`** (`--design-system --persist` to lock palette, font pairing, tokens, and WCAG checks).
-2. **Structure & Components**:
-   - Marketing / company / product / local sites -> follow **`design-taste-frontend`** house rules.
-   - Product / app UI -> select primitives via **`pick-ui-library`**, craft details via **`emil-design-eng`** / **`apple-design`**, and mobile ergonomics via **`mobile-native`**.
-   - Exploring alternatives -> use **`prototype`**.
-3. **Motion**: Implement transitions with **`animate`**, multi-part entrances with **`choreograph`**, touch physics with **`gestures`**, and verify frame budget with **`animation-performance`**.
-4. **Verification & Anti-Slop Gate**: Stress-test data via **`break-ui`**, audit motion via **`review-animations`**, and run **`impeccable`** (`npx impeccable detect <target>`) to catch deterministic AI slop and contrast/layout defects before finishing.
-5. **Compound Shared Knowledge**: Capture any user taste corrections with **`learn-taste`** into `DESIGN.md`, and record specs/decisions/handoffs in `shared/`.
-
----
-
-## 4. Shared Repository Tree & Collaboration Protocol
-
-```text
-DNA/
-├── AGENTS.md / CLAUDE.md / GEMINI.md   # Universal & model-specific entrypoints
-├── PRODUCT.md                          # Shared product goals, audience, & platform
-├── DESIGN.md                           # Shared visual rules & learned taste ledger
-├── skills-lock.json                    # SHA-256 verified skill lockfile
-├── .agents/skills/                     # Canonical skill store (24 skills)
-├── skills/                             # Top-level skill symlinks + CATALOG.md + _template/
-├── design-system/                      # Master + page-override design systems & tokens
-├── shared/                             # Multi-agent collective memory:
-│   ├── context/                        #   Domain facts & repo architecture
-│   ├── decisions/                      #   Numbered ADRs (NNNN-slug.md)
-│   ├── specs/                          #   Feature briefs & implementation plans
-│   ├── handoffs/                       #   Cross-session / cross-branch agent handoffs
-│   ├── patterns/                       #   Reusable code, UI & motion patterns
-│   └── research/                       #   Benchmarks, spikes & teardowns
-├── projects/                           # Shared workspace for apps, sites & deliverables
-└── scripts/                            # sync-skills.mjs & verify-dna.mjs
+```bash
+node scripts/falcon.mjs orient
+# Or target a specific mission / role:
+node scripts/falcon.mjs orient --mission <MISSION-ID> --role <role-slug>
 ```
 
-### Rules When Sharing Work Across Agents
+This resolves all **10 Readiness Dimensions** with minimal token consumption:
+1. **Identity & Role** -> [`protocol/roles/<role>.md`](protocol/roles/) (`architect`, `fullstack-builder`, `ui-design-engineer`, `qa-validator`, `knowledge-curator`)
+2. **Hierarchy & Approval** -> [`protocol/ORG.md`](protocol/ORG.md) (`L4` Human Principal -> `L3` Architect -> `L2` Specialist -> `L1` QA/Curator Gate)
+3. **Inherited Knowledge** -> [`DNA.md`](DNA.md) (7 Axioms) · [`PRODUCT.md`](PRODUCT.md) · [`DESIGN.md`](DESIGN.md) · [`memory/INDEX.md`](memory/INDEX.md)
+4. **Skills (24 Installed)** -> [`skills/CATALOG.md`](skills/CATALOG.md) -> read matching `skills/<name>/SKILL.md` in full **before** coding
+5. **Active Mission** -> [`missions/REGISTRY.json`](missions/REGISTRY.json) -> `missions/<ID>/MISSION.md`
+6. **Governance & Scope** -> [`protocol/GOVERNANCE.md`](protocol/GOVERNANCE.md) (honor `allowed_paths`; never weaken `protected_paths` or commit secrets)
+7. **Workspace** -> Ship real products in `projects/<slug>/`; design systems in `design-system/<slug>/`; candidate learnings in `memory/inbox/`
+8. **Validation Gate** -> [`protocol/VALIDATION.md`](protocol/VALIDATION.md) -> `node scripts/falcon.mjs validate --mission <ID>`
+9. **Knowledge Harvesting** -> [`protocol/HARVEST.md`](protocol/HARVEST.md) -> quarantine in `memory/inbox/` first; promote only with verified evidence
+10. **Zero-Chat Continuity** -> `missions/<ID>/HANDOVER.md` (assume the next agent runs on a different model with zero chat history)
 
-- **Write self-contained notes**: Another model on another branch has zero access to your chat transcript. Put specs in `shared/specs/`, architectural choices in `shared/decisions/`, reusable snippets in `shared/patterns/`, and session continuity notes in `shared/handoffs/`.
-- **Adding or updating skills**: Install into `.agents/skills/` (or author from `skills/_template/SKILL.template.md`), then run `npm run skills:sync && npm run skills:verify` so all 20+ agent directories stay synchronized without file duplication.
+---
+
+## 2. Fast Skill Routing Matrix (Progressive Disclosure — Read Only What Matches)
+
+Before building or changing UI, **always read [`DESIGN.md`](DESIGN.md) and [`PRODUCT.md`](PRODUCT.md)**, then open the matching `skills/<name>/SKILL.md`:
+
+| Task Domain | Primary Skills (`skills/<name>/SKILL.md`) | Key Executable / Check |
+|---|---|---|
+| **Websites & Landing Pages** | `design-taste-frontend`, `frontend-design`, `ui-ux-pro-max` | `node .agents/skills/design-taste-frontend/scripts/start.mjs` |
+| **Design Systems, Palettes & WCAG** | `ui-ux-pro-max`, `frontend-design` | `python3 .agents/skills/ui-ux-pro-max/scripts/search.py "<q>" --design-system` |
+| **UI Steering, Critique & Anti-Slop** | `impeccable` (24 sub-commands) | `npx impeccable detect <path>` (must exit `0`) |
+| **Web Animation & Choreography** | `animate`, `choreograph`, `animation-performance`, `review-animations`, `improve-animations`, `find-animation-opportunities`, `remove-animations`, `animation-vocabulary` | Composite-only (`transform`, `opacity`, `clip-path`) + `prefers-reduced-motion` |
+| **Touch Gestures & Mobile Web** | `gestures`, `mobile-native`, `apple-design` | 1:1 finger tracking, `@media (hover: hover)`, `>=44px` targets |
+| **Component Polish, Libraries & Stress** | `emil-design-eng`, `pick-ui-library`, `ask-sonner`, `break-ui`, `prototype` | Worst-case data toggle (`break-ui`) |
+| **Native iOS / React Native** | `write-swift`, `animate-expo` | Swift 6 strict concurrency / Reanimated UI thread |
+| **Taste & Routing Meta-Skills** | `learn-taste` (-> `DESIGN.md`), `ask-emil` | Capture user design corrections before ending session |
+
+---
+
+## 3. Non-Negotiable Execution Rules
+
+- **Products Over Progress Reports**: Never mark a mission `COMPLETED` without shipping functional files on disk and passing `node scripts/falcon.mjs validate --mission <ID>`.
+- **Quarantine Unverified Discoveries**: Write new technical findings to `memory/inbox/` (`node scripts/falcon.mjs harvest:new`), never directly to `memory/approved/` without passing `harvest:promote` validation.
+- **Portable Initialization**: Stamp this entire orientation system into any new repository via `node scripts/falcon.mjs init <target-dir> --link-skills`.

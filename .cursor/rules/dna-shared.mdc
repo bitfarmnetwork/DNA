@@ -1,18 +1,12 @@
 ---
-description: Universal DNA multi-agent skill routing, anti-slop design rules, and shared knowledge protocol for all models in Cursor.
+description: Universal FALCON-01 / DNA orientation, 24-skill routing, governance, and continuity protocol for all models in Cursor.
 globs:
 alwaysApply: true
 ---
 
-# DNA Shared Skill & Knowledge Protocol
+# FALCON-01 Universal Agent Orientation Rule
 
-1. Follow [`AGENTS.md`](../../AGENTS.md) as the authoritative workflow and skill router.
-2. Before building, restyling, or reviewing any UI, read [`DESIGN.md`](../../DESIGN.md) and [`PRODUCT.md`](../../PRODUCT.md) (plus `design-system/<project>/MASTER.md` when present).
-3. Match every UI, frontend, motion, UX, or native mobile task against [`skills/CATALOG.md`](../../skills/CATALOG.md) and read `.cursor/skills/<skill-name>/SKILL.md` (or `skills/<skill-name>/SKILL.md`) in full before writing code:
-   - Websites / landing pages: `design-taste-frontend`, `frontend-design`, `ui-ux-pro-max`
-   - UI critique / audit / polish / anti-slop scan: `impeccable` (`npx impeccable detect <path>`)
-   - Motion & gestures: `animate`, `choreograph`, `gestures`, `animation-performance`, `review-animations`
-   - Component craft, mobile web & edge cases: `emil-design-eng`, `apple-design`, `pick-ui-library`, `mobile-native`, `break-ui`, `ask-sonner`, `prototype`
-   - Native mobile: `animate-expo`, `write-swift`
-   - Persist user taste corrections: `learn-taste` -> `DESIGN.md`
-4. Read and record cross-agent specs, ADRs, reusable patterns, and session handoffs inside `shared/` (`specs/`, `decisions/`, `patterns/`, `handoffs/`, `research/`).
+1. Follow [`AGENTS.md`](../../AGENTS.md) and run `node scripts/falcon.mjs orient` (or follow [`protocol/BOOTSTRAP.md`](../../protocol/BOOTSTRAP.md)) at session start.
+2. Read [`DNA.md`](../../DNA.md) for core axioms; before any UI work, read [`DESIGN.md`](../../DESIGN.md) and [`PRODUCT.md`](../../PRODUCT.md).
+3. Match tasks in [`skills/CATALOG.md`](../../skills/CATALOG.md) and read `.cursor/skills/<skill-name>/SKILL.md` in full before coding.
+4. Ship actual products in `projects/`, validate via `node scripts/falcon.mjs validate --mission <ID>`, quarantine new discoveries in `memory/inbox/`, and update `missions/<ID>/HANDOVER.md`.
