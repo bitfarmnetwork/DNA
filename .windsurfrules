@@ -1,6 +1,6 @@
-# Windsurf Shared Instructions (`bitfarmnetwork/DNA`)
+# Windsurf Instructions (`FALCON-01` / `DNA`)
 
-1. Read `AGENTS.md` at the repository root for the universal multi-agent operating manual and 24-skill routing table.
-2. Before building or changing UI, read `DESIGN.md` and `PRODUCT.md`.
-3. All 24 shared skills are linked in `.windsurf/skills/` and `skills/` (full index in `skills/CATALOG.md`). Read the matching `SKILL.md` in full before writing frontend, design, animation, or mobile code, and run `npx impeccable detect <path>` to verify UI changes.
-4. Read and write shared multi-agent specs, ADRs, patterns, and handoffs in `shared/`, design tokens in `design-system/`, and builds in `projects/`.
+1. Read `AGENTS.md` and run `node scripts/falcon.mjs orient` at session start.
+2. Read `DNA.md` for core axioms, and read `DESIGN.md` + `PRODUCT.md` before any UI work.
+3. Load matching skills from `.windsurf/skills/<name>/SKILL.md` (`skills/CATALOG.md`) before coding.
+4. Build deliverables in `projects/`, validate via `node scripts/falcon.mjs validate`, quarantine discoveries in `memory/inbox/`, and maintain `missions/<ID>/HANDOVER.md`.

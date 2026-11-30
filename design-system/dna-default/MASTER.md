@@ -6,10 +6,10 @@
 
 - **Mode**: Precision editorial utility — high contrast, crisp typographic hierarchy, calm surfaces, zero decorative slop.
 - **Typography**:
-  - Sans / UI: `'Plus Jakarta Sans'`, `'Geist'`, or platform optical sans (`16px` base, `1.55` body line-height, `-0.02em` display tracking).
-  - Mono / Data: `'JetBrains Mono'` or `'Geist Mono'` with `font-variant-numeric: tabular-nums`.
+  - Sans / UI: `'Archivo'`, `'Atkinson Hyperlegible'`, or platform optical sans (`16px` base, `1.55` body line-height, `-0.02em` display tracking — avoid overused defaults `Inter`, `Roboto`, `Plus Jakarta Sans`, `Geist`, `Space Grotesk`, `Fraunces`).
+  - Mono / Data: `'IBM Plex Mono'` with `font-variant-numeric: tabular-nums`.
 - **Core Semantic Tokens**:
-  - `--color-bg`: `#fafaf9` (light) / `#0c0c0e` (dark)
+  - `--color-bg`: `#eef2f5` (light) / `#0c0c0e` (dark)
   - `--color-surface`: `#ffffff` (light) / `#141418` (dark)
   - `--color-border`: `rgba(15, 15, 20, 0.09)` (light) / `rgba(255, 255, 255, 0.09)` (dark)
   - `--color-text`: `#141417` (light) / `#f4f4f6` (dark)

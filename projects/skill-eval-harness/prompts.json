@@ -1,0 +1,38 @@
+[
+  {
+    "id": "eval-01",
+    "prompt": "Build a homepage for an independent ceramics studio and shop in Kyoto.",
+    "expected_primary_skill": "design-taste-frontend",
+    "acceptable_secondary_skills": ["frontend-design", "ui-ux-pro-max"]
+  },
+  {
+    "id": "eval-02",
+    "prompt": "Generate a WCAG-compliant fintech dashboard palette, font pairing, and CSS custom properties.",
+    "expected_primary_skill": "ui-ux-pro-max",
+    "acceptable_secondary_skills": ["frontend-design", "impeccable"]
+  },
+  {
+    "id": "eval-03",
+    "prompt": "The bottom sheet doesn't track my finger and snaps abruptly when released.",
+    "expected_primary_skill": "gestures",
+    "acceptable_secondary_skills": ["animate", "apple-design", "mobile-native"]
+  },
+  {
+    "id": "eval-04",
+    "prompt": "Audit our checkout page for AI-generated design tells, low contrast, and cramped layout.",
+    "expected_primary_skill": "impeccable",
+    "acceptable_secondary_skills": ["ui-ux-pro-max", "break-ui"]
+  },
+  {
+    "id": "eval-05",
+    "prompt": "Try breaking this profile card with 120-character German names, missing avatars, and RTL Arabic labels.",
+    "expected_primary_skill": "break-ui",
+    "acceptable_secondary_skills": ["impeccable"]
+  },
+  {
+    "id": "eval-06",
+    "prompt": "Animate this dropdown menu opening from the trigger button without layout jank.",
+    "expected_primary_skill": "animate",
+    "acceptable_secondary_skills": ["emil-design-eng", "animation-performance"]
+  }
+]

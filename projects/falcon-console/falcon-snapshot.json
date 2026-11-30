@@ -1,0 +1,355 @@
+{
+  "schema_version": 1,
+  "organization": "MUSK VISION-FALCON01 / Bitfarm DNA",
+  "default_mission": "FALCON-M002-skill-eval-harness",
+  "counts": {
+    "skills": 24,
+    "harness_bridges": 23,
+    "roles": 5,
+    "missions_total": 2,
+    "missions_completed": 1,
+    "memory_approved": 3,
+    "memory_inbox": 1
+  },
+  "missions": [
+    {
+      "id": "FALCON-M001-status-console",
+      "title": "Build FALCON-01 Mission, Skill & Memory Telemetry Console",
+      "status": "COMPLETED",
+      "assigned_role": "ui-design-engineer",
+      "supervisor": "architect",
+      "approver": "L4-Human-Principal",
+      "governance_tier": "T2",
+      "domains": [
+        "ui",
+        "architecture",
+        "tooling"
+      ],
+      "skills": [
+        "frontend-design",
+        "ui-ux-pro-max",
+        "emil-design-eng",
+        "animate",
+        "mobile-native",
+        "break-ui",
+        "impeccable"
+      ],
+      "deliverables": [
+        "projects/falcon-console/README.md",
+        "projects/falcon-console/build-snapshot.mjs",
+        "projects/falcon-console/falcon-snapshot.json",
+        "projects/falcon-console/index.html",
+        "projects/falcon-console/console.test.mjs",
+        "design-system/falcon-console/MASTER.md"
+      ],
+      "validation_commands": [
+        "node projects/falcon-console/build-snapshot.mjs --check",
+        "node projects/falcon-console/console.test.mjs",
+        "npx --yes impeccable detect projects/falcon-console/index.html"
+      ],
+      "current_state": "Mission `FALCON-M001-status-console` is 100% implemented and verified against all five acceptance gates in `protocol/VALIDATION.md`.",
+      "next_instructions": "1. No further implementation is needed for `FALCON-M001`. Whenever skills, roles, missions, or memory entries change in the repo, run `node projects/falcon-console/build-snapshot.mjs` to refresh `falcon-snapshot.json` and `index.html`.\n2. Re-verify anytime via `node scripts/falcon.mjs validate --mission FALCON-M001-status-console`."
+    },
+    {
+      "id": "FALCON-M002-skill-eval-harness",
+      "title": "Build Automated Skill Routing & Trigger Accuracy Benchmark",
+      "status": "IN_PROGRESS",
+      "assigned_role": "fullstack-builder",
+      "supervisor": "architect",
+      "approver": "L4-Human-Principal",
+      "governance_tier": "T2",
+      "domains": [
+        "tooling",
+        "architecture"
+      ],
+      "skills": [
+        "ask-emil",
+        "ui-ux-pro-max",
+        "impeccable"
+      ],
+      "deliverables": [
+        "projects/skill-eval-harness/README.md",
+        "projects/skill-eval-harness/prompts.json"
+      ],
+      "validation_commands": [
+        "node scripts/verify-dna.mjs"
+      ],
+      "current_state": "Phase 1 scaffolding (`projects/skill-eval-harness/README.md` and starter `prompts.json` schema) is seeded and verified. Phase 2 (`score.mjs` routing evaluator + expanding `prompts.json` to all 24 skills) is queued for the next `fullstack-builder` agent session.",
+      "next_instructions": "1. Run `node scripts/falcon.mjs orient --mission FALCON-M002-skill-eval-harness` to load full context.\n2. Expand `projects/skill-eval-harness/prompts.json` from 6 cases to 24+ cases (at least 1 per canonical skill in `.agents/skills/`).\n3. Implement `projects/skill-eval-harness/score.mjs`, add it to `deliverables:` and `validation_commands:` in `missions/FALCON-M002-skill-eval-harness/MISSION.md`, and run `node scripts/falcon.mjs validate --mission FALCON-M002-skill-eval-harness`."
+    }
+  ],
+  "roles": [
+    {
+      "role": "architect",
+      "title": "Lead System & Frontend Architect",
+      "level": "L3",
+      "governance_tier": "T3",
+      "reports_to": "L4 Human Principal",
+      "default_skills": [
+        "frontend-design",
+        "ui-ux-pro-max",
+        "ask-emil",
+        "improve-animations"
+      ],
+      "charter": "You translate high-level human goals into unambiguous, self-contained mission packets (`missions/<ID>/MISSION.md`), system boundaries, design systems (`design-system/<slug>/MASTER.md`), and architectural decision records (`memory/approved/architecture/`)."
+    },
+    {
+      "role": "fullstack-builder",
+      "title": "Full-Stack Product & Tooling Engineer",
+      "level": "L2",
+      "governance_tier": "T2",
+      "reports_to": "L3 Lead Architect / L4 Human Principal",
+      "default_skills": [
+        "pick-ui-library",
+        "frontend-design",
+        "emil-design-eng",
+        "break-ui",
+        "impeccable"
+      ],
+      "charter": "You turn `missions/<ID>/MISSION.md` specifications into working, tested, production-ready software inside `projects/<project-slug>/`. You prioritize shipped, verified artifacts over status reports."
+    },
+    {
+      "role": "knowledge-curator",
+      "title": "Institutional Memory & Skill Curator",
+      "level": "L1",
+      "governance_tier": "T3",
+      "reports_to": "L3 Lead Architect / L4 Human Principal",
+      "default_skills": [
+        "learn-taste",
+        "ask-emil"
+      ],
+      "charter": "You safeguard institutional memory (`memory/approved/`, `DESIGN.md`, and `.agents/skills/`) against hallucination, duplication, and context bloat (`protocol/HARVEST.md`)."
+    },
+    {
+      "role": "qa-validator",
+      "title": "Quality Assurance, Accessibility & Governance Validator",
+      "level": "L1",
+      "governance_tier": "T1",
+      "reports_to": "L3 Lead Architect / L4 Human Principal",
+      "default_skills": [
+        "impeccable",
+        "break-ui",
+        "review-animations",
+        "animation-performance",
+        "mobile-native"
+      ],
+      "charter": "You are the objective acceptance gate (`protocol/VALIDATION.md`). Default to skepticism: approval is earned strictly by passing executable checks, worst-case edge-case scenarios, and anti-slop audits."
+    },
+    {
+      "role": "ui-design-engineer",
+      "title": "Principal UI, Design Systems & Motion Engineer",
+      "level": "L2",
+      "governance_tier": "T2",
+      "reports_to": "L3 Lead Architect / L4 Human Principal",
+      "default_skills": [
+        "design-taste-frontend",
+        "frontend-design",
+        "ui-ux-pro-max",
+        "impeccable",
+        "emil-design-eng",
+        "animate",
+        "choreograph",
+        "gestures",
+        "animation-performance",
+        "mobile-native",
+        "break-ui"
+      ],
+      "charter": "You craft distinctive, studio-grade web and mobile interfaces that feel intentional, physical, accessible, and completely free of generic AI templates."
+    }
+  ],
+  "skills": [
+    {
+      "name": "animate",
+      "source": "emilkowalski/skills",
+      "path": "skills/animate/SKILL.md",
+      "description": "Build an animation from scratch, making the decisions in the order that determines whether it feels right — should it animate at all, what purpose, which tool, which properties, which curve and duration, how it interrupts, how it exits. Writes the implementation. Use when asked to animate something, add motion, make a component feel alive, or build a transition. For critiquing existing motion use review-animations; for auditing a whole codebase use improve-animations."
+    },
+    {
+      "name": "animate-expo",
+      "source": "emilkowalski/skills",
+      "path": "skills/animate-expo/SKILL.md",
+      "description": "Build animations in React Native and Expo, making the decisions in the order that determines whether they feel right — should it animate, which thread it runs on, which properties, spring or timing, how the gesture hands off, how it degrades. Writes the implementation with Reanimated, Gesture Handler, Expo Router and expo-haptics. Use when animating anything in an Expo app, adding gestures, sheets, screen transitions, press feedback or haptics, or fixing motion that stutters on device. For web animation use `animate`."
+    },
+    {
+      "name": "animation-performance",
+      "source": "emilkowalski/skills",
+      "path": "skills/animation-performance/SKILL.md",
+      "description": "Keep web animations inside the frame budget — animate composite-only properties, keep motion off the main thread when the page is busy, and find the cause when an animation drops frames. Use when an animation is janky, choppy, stutters, or drops frames; when choosing which property to animate; when deciding between CSS and JS animation on performance grounds; or when reaching for `will-change` or GPU layers. For choosing easing, duration, or whether to animate at all use animate; for reviewing motion as a whole use review-animations."
+    },
+    {
+      "name": "animation-vocabulary",
+      "source": "emilkowalski/skills",
+      "path": "skills/animation-vocabulary/SKILL.md",
+      "description": "Reverse-lookup glossary that turns a vague description of a web animation or motion effect into its exact term (\"the bouncy thing when a popover opens\" → Pop in; \"the iOS rubber-band scroll\" → Rubber-banding). Use when the user asks \"what's it called when…\", or describes a motion effect without knowing its name and wants the right word to prompt an AI or designer with. For naming an effect, not designing or building one."
+    },
+    {
+      "name": "apple-design",
+      "source": "emilkowalski/skills",
+      "path": "skills/apple-design/SKILL.md",
+      "description": "Apple's approach to interface design and fluid, physical motion, translated for the web. Use when building or reviewing gesture-driven UI, spring animations, drag/swipe/sheet interactions, momentum and interruptible transitions, translucent materials and depth, typography (optical sizing, tracking, leading), reduced-motion, or the design foundations (feedback, spatial consistency, restraint) behind Apple-style interfaces."
+    },
+    {
+      "name": "ask-emil",
+      "source": "emilkowalski/skills",
+      "path": "skills/ask-emil/SKILL.md",
+      "description": "Ask which skill or flow fits your situation. A router over the skills in this repo."
+    },
+    {
+      "name": "ask-sonner",
+      "source": "emilkowalski/skills",
+      "path": "skills/ask-sonner/SKILL.md",
+      "description": "Guide to Sonner, the React toast library — install and wire up the Toaster, pick the right toast() call, promise and loading toasts, updating, dismissing and persisting toasts, styling, theming and icons, positioning and multiple toasters. Use when working with Sonner or troubleshooting it — toasts that don't appear, appear twice, lose their styles, ignore Tailwind classes, sit behind a modal, or don't follow dark mode."
+    },
+    {
+      "name": "break-ui",
+      "source": "emilkowalski/skills",
+      "path": "skills/break-ui/SKILL.md",
+      "description": "Try to break a piece of UI by feeding it worst-case data — long names, unbreakable emails, one-letter names, missing fields, huge counts, zero items, long labels, non-Latin text, emoji, extreme numbers — then render it behind a \"Demo data / Worst case\" toggle and report everything that broke, with the fix for each. Use when the user asks to stress-test, break, or find edge cases in a component or screen, or to \"try the worst case\". For visual design critique use emil-design-eng; for motion use review-animations."
+    },
+    {
+      "name": "choreograph",
+      "source": "emilkowalski/skills",
+      "path": "skills/choreograph/SKILL.md",
+      "description": "Coordinate several elements that animate together — decide what moves, in what order, how much they overlap, and what stays still — so a group reads as one intentional motion instead of a pile of separate animations. Use when building or fixing a staggered list, a hero entrance, a view swap inside a container, a multi-step flow, an element leaving while its siblings close the gap, a morph between rich states, or any interaction with several moving parts (icon + background + lines, panel + content, items flying into a target). Triggers on — stagger, sequence, choreography, \"one after another\", crossfade, AnimatePresence mode, hero entrance, multi-step, useAnimate, \"feels mechanical\", \"too much going on\", \"feels slow to open\"."
+    },
+    {
+      "name": "design-taste-frontend",
+      "source": "Leonxlnx/taste-skill",
+      "path": "skills/design-taste-frontend/SKILL.md",
+      "description": ">-"
+    },
+    {
+      "name": "emil-design-eng",
+      "source": "emilkowalski/skills",
+      "path": "skills/emil-design-eng/SKILL.md",
+      "description": "Emil Kowalski's design-engineering philosophy for UI polish, component design, animation decisions, and the invisible details that make software feel great. Use when building or reviewing a UI component's interactions and polish (press and hover states, popover origin, tooltip timing, transitions vs keyframes, clip-path techniques, drag details) and no narrower skill fits."
+    },
+    {
+      "name": "find-animation-opportunities",
+      "source": "emilkowalski/skills",
+      "path": "skills/find-animation-opportunities/SKILL.md",
+      "description": "Search a codebase or UI for places that don't animate but should, and reject everything that shouldn't. Read-only; it proposes motion with exact values, it does not implement it. Use when the user asks \"what could be animated here?\" or wants to \"make this feel more alive\". For fixing existing animations, use improve-animations or review-animations instead."
+    },
+    {
+      "name": "frontend-design",
+      "source": "anthropics/skills",
+      "path": "skills/frontend-design/SKILL.md",
+      "description": "Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and making choices that don't read as templated defaults."
+    },
+    {
+      "name": "gestures",
+      "source": "emilkowalski/skills",
+      "path": "skills/gestures/SKILL.md",
+      "description": "Build drag, swipe, and sheet interactions that track the finger 1:1 and stay interruptible. Use when building or fixing anything the user drags, swipes, flings, holds, or dismisses with a gesture — drawers, sheets, swipe-to-dismiss toasts and cards, drag-to-reorder, pull-to-refresh, hold-to-confirm — or when a gesture feels laggy, disconnected from the finger, jumps on release, or can't be caught mid-animation. Triggers on — gesture, drag, swipe, fling, sheet, snap points, Base UI Drawer, Vaul, Motion drag props, rubber-band, pull to refresh, hold to delete, touch-action, \"doesn't follow my finger\", \"jumps when I let go\", \"can't grab it mid-animation\"."
+    },
+    {
+      "name": "impeccable",
+      "source": "pbakaus/impeccable",
+      "path": "skills/impeccable/SKILL.md",
+      "description": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboards, product UI, components, forms, settings, onboarding, empty states, and native iOS or Android screens. Handles UX review, hierarchy, layout, typography, color, motion, UX copy, accessibility, responsive behavior, edge cases, and capturing or documenting design systems (DESIGN.md, tokens). Also for making bland UI bolder, loud UI quieter, or ambitious visual effects. Not for backend-only or non-UI tasks."
+    },
+    {
+      "name": "improve-animations",
+      "source": "emilkowalski/skills",
+      "path": "skills/improve-animations/SKILL.md",
+      "description": "Survey a codebase's animation and motion code as a senior motion advisor, then produce a prioritized audit and self-contained implementation plans for other agents (or cheaper models) to execute. Read-only on source code — it plans improvements, it does not apply them. Use when the user asks to \"improve the animations\", \"audit the motion\", \"make this app feel better\", or wants a roadmap of animation fixes rather than a review of a single diff."
+    },
+    {
+      "name": "learn-taste",
+      "source": "emilkowalski/skills",
+      "path": "skills/learn-taste/SKILL.md",
+      "description": "Turn a session's design corrections into rules, with their why, in DESIGN.md, a project skill, or a lint check."
+    },
+    {
+      "name": "mobile-native",
+      "source": "emilkowalski/skills",
+      "path": "skills/mobile-native/SKILL.md",
+      "description": "Make a web app feel native on a phone — the small CSS and meta-tag fixes that separate \"a website in a browser\" from something that feels installed. Covers sticky hover states, tap highlight flashes, the 100vh bug, inputs that zoom the page, laggy taps, pull-to-refresh hijacking scroll, content under the notch, long-press selecting button text, carousels that scroll the wrong way, mismatched status bars, and the rule that you test on real hardware. Use when a web app is being built for or reviewed on mobile, when something \"works in Chrome but feels wrong on my phone\", when building a PWA, a bottom sheet, a carousel, a full-screen layout, or any touch interaction. For motion itself use animate; for React Native use animate-expo."
+    },
+    {
+      "name": "pick-ui-library",
+      "source": "emilkowalski/skills",
+      "path": "skills/pick-ui-library/SKILL.md",
+      "description": "Pick the library for a frontend task from a curated list — primitives, toasts, drawers, command menus, OTP, numbers, charts, virtualization, drag and drop, state, styling."
+    },
+    {
+      "name": "prototype",
+      "source": "emilkowalski/skills",
+      "path": "skills/prototype/SKILL.md",
+      "description": "Build multiple genuinely different versions of a UI piece you describe, rendered behind a visual picker so you can flip through them live and promote the one that feels right."
+    },
+    {
+      "name": "remove-animations",
+      "source": "emilkowalski/skills",
+      "path": "skills/remove-animations/SKILL.md",
+      "description": "Find the animations an interface doesn't need and remove them — motion on keyboard actions, high-frequency surfaces, functional data, and decoration with no purpose — then clean up what they leave behind. Edits code, but only to subtract; it never adds or retunes motion. Use when the user says the app \"feels slow\", \"has too much animation\", \"feels over-animated\", wants to \"tone down the motion\", or asks what animations to remove. For finding places that should animate, use find-animation-opportunities; for fixing animations that should stay, use improve-animations or review-animations."
+    },
+    {
+      "name": "review-animations",
+      "source": "emilkowalski/skills",
+      "path": "skills/review-animations/SKILL.md",
+      "description": "Reviews animation and motion code against a high craft bar derived from Emil Kowalski's design engineering philosophy. Default to flagging; approval is earned."
+    },
+    {
+      "name": "ui-ux-pro-max",
+      "source": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "path": "skills/ui-ux-pro-max/SKILL.md",
+      "description": "UI/UX design intelligence for web, mobile, and desktop. This skill should be used when designing, building, reviewing, or fixing interfaces, including pages, components, design systems, accessibility, interaction, responsive layout, typography, color, charts, and stack-specific UI implementation. Searchable local data: 80 searchable styles (51 active), 194 product palettes and reasoning profiles, 74 font pairings, 141 UX guidelines, 105 icons, 20 GSAP presets, 25 chart types, and 23 stacks."
+    },
+    {
+      "name": "write-swift",
+      "source": "emilkowalski/skills",
+      "path": "skills/write-swift/SKILL.md",
+      "description": "How to write modern Swift well — modeling with value types, Swift 6 data-race safety and approachable concurrency (@concurrent, main-actor-by-default, actors, task groups), protocols and generics (some vs any), API design, performance and ARC, Swift Testing, macros, and the modern language features agents don't know about yet. Use when writing, reviewing, or migrating Swift, or when a concurrency error, a hang, a data race, a retain cycle, or a performance problem needs fixing."
+    }
+  ],
+  "memory": {
+    "approved": [
+      {
+        "id": "0001-universal-skill-sharing",
+        "title": "Store canonical skills in .agents/skills/ and bridge 23 harnesses via relative symlinks",
+        "domain": "architecture",
+        "status": "approved",
+        "approved_by": "L4-Human-Principal",
+        "source_mission": "BOOTSTRAP-0001",
+        "date": "2026-11-30",
+        "path": "memory/approved/architecture/0001-universal-skill-sharing.md",
+        "summary": "Install and author all shared skills inside `.agents/skills/<skill-name>/SKILL.md` (locked by `skills-lock.json` SHA-256 content hashes and `.gitattributes` LF normalization). Expose them to `skills/<name>/` and all 22+ harness-specific directories (`.claude/skills/`, `.cursor/skills/`, `.gemini/skills/`, `.github/skills/`, `.windsurf/skills/`, `.roo/skills/`, `.grok/skills/`, `.qwen/skills/`, `.minimax/skills/`, `.dsh/skills/`, `.vibe/skills/`, `.opencode/skills/`, `.kiro/skills/`, `.trae/skills/`, `.openhands/skills/`, `.devin/skills/`, `.goose/skills/`, `.continue/skills/`, `.hermes/skills/`, `.agent/skills/`, `.aider-desk/skills/`) using `npm run skills:sync`."
+      },
+      {
+        "id": "0002-falcon01-orientation-architecture",
+        "title": "Isolate missions, roles, and two-stage memory instead of singleton root Markdown files",
+        "domain": "architecture",
+        "status": "approved",
+        "approved_by": "L4-Human-Principal",
+        "source_mission": "FALCON-M001-status-console",
+        "date": "2026-11-30",
+        "path": "memory/approved/architecture/0002-falcon01-orientation-architecture.md",
+        "summary": "Keep `AGENTS.md` (`L0`, <120 lines) and `DNA.md` (`L1`) at the repository root, and isolate mutable operational state into:\n1. `protocol/roles/<role>.md` for specialist identities (instead of one root `IDENTITY.md`),\n2. `missions/<MISSION-ID>/MISSION.md` + `HANDOVER.md` indexed by `missions/REGISTRY.json` (instead of singleton root `MISSION.md` / `HANDOVER.md`), and\n3. `memory/inbox/` -> `falcon.mjs harvest:promote` -> `memory/approved/<domain>/` + `memory/INDEX.md` (instead of an unverified monolithic `MEMORY.md`)."
+      },
+      {
+        "id": "2026-11-30-zero-slop-static-telemetry-ui",
+        "title": "Avoid Plus Jakarta Sans / Geist / cream-beige reflexes; pair Archivo + IBM Plex Mono with hairline rows",
+        "domain": "ui",
+        "status": "approved",
+        "approved_by": "qa-validator",
+        "source_mission": "FALCON-M001-status-console",
+        "date": "2026-11-30",
+        "path": "memory/approved/ui/2026-11-30-zero-slop-static-telemetry-ui.md",
+        "summary": "On technical and operational consoles, avoid overused AI default typefaces (Inter, Roboto, Fraunces, Geist, Plus Jakarta Sans, Space Grotesk) and reflex cream/beige (#f6f5f0) surfaces; use distinctive domain-matched faces (e.g. Archivo + IBM Plex Mono tabular-nums), cool mineral-slate grounds (#eef2f5), hairline structural rows instead of nested cards, and an embedded JSON snapshot synchronized via build-snapshot.mjs --check."
+      }
+    ],
+    "inbox": [
+      {
+        "id": "2026-11-30-windows-symlink-copy-mode",
+        "title": "Use sync-skills.mjs --copy on Windows hosts without Developer Mode symlink privileges",
+        "domain": "tooling",
+        "status": "candidate",
+        "source_mission": "FALCON-M001-status-console",
+        "date": "2026-11-30",
+        "path": "memory/inbox/2026-11-30-windows-symlink-copy-mode.md",
+        "summary": "On Windows environments where `git config core.symlinks` is `false` or Developer Mode is disabled (`EPERM` on `fs.symlinkSync`), run `npm run skills:sync:copy` (`node scripts/sync-skills.mjs --copy`) after checkout to materialize canonical `.agents/skills/*` into active harness folders locally without committing duplicated skill trees."
+      }
+    ]
+  }
+}
