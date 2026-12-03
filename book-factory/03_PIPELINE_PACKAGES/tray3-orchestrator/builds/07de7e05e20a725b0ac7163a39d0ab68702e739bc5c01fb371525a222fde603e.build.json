@@ -1,0 +1,49 @@
+{
+  "build_registry_version": "1.0.0",
+  "request_fingerprint": "07de7e05e20a725b0ac7163a39d0ab68702e739bc5c01fb371525a222fde603e",
+  "components": {
+    "fingerprint_version": "1.0.0",
+    "raw_dataset": "b405a194f9e740c2bd4ba5d65096a3688377ef6110e07c39f8c2896dd6ac6fe9",
+    "theme_pack": {
+      "theme_id": "theme-polybees-academic",
+      "version": "1.0.0",
+      "theme_hash": "ad282185add8b15dbe8e174a8e92d997b58c3fd5a3c5247108e551b60f5f0a4b",
+      "tree_hash": "d904e3d9b819053724ba3e84f0f0a4c3e7ab45083c47ee4ec60bb7445097c283"
+    },
+    "css_overrides": null,
+    "template_version": {
+      "theme_version": "1.0.0",
+      "layout_hash": "afa97b6e05693994f5296721ee851c800f3a7558fb395adad676fbf8cac264c9",
+      "pipeline_release": "bookfactory-pipeline@1.0.0"
+    }
+  },
+  "job_id": "job-20261202-real01",
+  "status": "PUBLISHED",
+  "created_at": "2026-12-02T11:58:26Z",
+  "supersedes_job_id": null,
+  "previous_jobs": [],
+  "build_fingerprint": "07de7e05e20a725b0ac7163a39d0ab68702e739bc5c01fb371525a222fde603e",
+  "build_components": {
+    "fingerprint_version": "1.0.0",
+    "raw_dataset": "b405a194f9e740c2bd4ba5d65096a3688377ef6110e07c39f8c2896dd6ac6fe9",
+    "theme_pack": {
+      "theme_id": "theme-polybees-academic",
+      "version": "1.0.0",
+      "theme_hash": "ad282185add8b15dbe8e174a8e92d997b58c3fd5a3c5247108e551b60f5f0a4b",
+      "tree_hash": "d904e3d9b819053724ba3e84f0f0a4c3e7ab45083c47ee4ec60bb7445097c283"
+    },
+    "css_overrides": null,
+    "template_version": {
+      "theme_version": "1.0.0",
+      "layout_hash": "afa97b6e05693994f5296721ee851c800f3a7558fb395adad676fbf8cac264c9",
+      "pipeline_release": "bookfactory-pipeline@1.0.0"
+    }
+  },
+  "published_at": "2026-12-02T11:58:33Z",
+  "outbox": "04_DRIVE_IO_BUS/07_OUTBOX_PUBLISHED/job-20261202-real01/",
+  "edition_sha256": {
+    "full-colour": "14ccd9494b459a9c611c31f568df1dc2bf4548f7e1081bf4f8987e5089560f4c",
+    "ink-saving": "347205bc4eae458d3dfe9ba28c7ca7cb80464773337a7e1419bfe7f48f5e4e7b"
+  },
+  "release_sha256": "327f45a030668742fb56ec2c4dcb220d528512b23c914eedc2c2913fbd81788c"
+}

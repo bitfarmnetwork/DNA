@@ -1,0 +1,74 @@
+/*
+  BOOK FACTORY — Edition override: INK-SAVING (v1.0.1, GOV-AMEND-001 T-07 / T-08)
+  Loaded AFTER paged.css in the composed bundle. Implements the automatic
+  mapping declared in theme.json colors.ink_saving_mapping:
+    primary   -> solid_black   (structure flattens to pure black)
+    secondary -> grayscale     (mid-grey #3D3D3D)
+    accent    -> outline       (0.75pt strokes instead of fills)
+    surface   -> drop          (background fills removed)
+    ink       -> identity      (near-black normalised to pure black)
+  Structure belongs to paged.css; this file only overrides tokens and
+  colour-mode rendering behaviour.
+*/
+
+:root {
+  --color-primary: #000000;
+  --color-secondary: #3D3D3D;
+  --color-accent: #000000;
+  --color-surface: #FFFFFF;
+  --color-ink: #000000;
+
+  --paragraph-spacing: 0.8em;
+  --table-stripe: transparent;
+
+  /* Character art renders as outline variants per character-manifest.json. */
+  --character-render-mode: outline;
+}
+
+/* Solid fills become 0.75pt outlines to preserve shape without toner. */
+.callout {
+  background: transparent;
+  border: 0.75pt solid var(--color-secondary);
+}
+.callout--warning { border: 0.75pt dashed var(--color-secondary); }
+
+.exercise-grid {
+  background: transparent;
+  border: 0.75pt solid var(--color-secondary);
+}
+
+table th { background: transparent; color: var(--color-ink); font-weight: 700; }
+table th, table td { border: 0.5pt solid var(--color-ink); }
+
+/* Accent anchors (badges, cue anchors) outline instead of fill. */
+.cover-emblem,
+.toc .toc-level-1 a::marker,
+.character-figure .cue-anchor {
+  color: var(--color-ink);
+  outline: 0.75pt solid var(--color-ink);
+  outline-offset: 1pt;
+}
+
+/* T-08: preserve vector SVG outline art without CSS filter rasterisation;
+   apply grayscale filter only to raster fallback images if used. */
+.character-figure img:not(.cue-art--outline) {
+  filter: grayscale(1) contrast(1.05);
+}
+.character-figure img.cue-art--outline {
+  filter: none;
+}
+
+/* T-07: fallback grayscale rule when a figure has no pre-converted grayscale asset. */
+figure:not(.character-figure) img:not([data-grayscale="true"]) {
+  filter: grayscale(1);
+}
+
+/* Guard: no chroma may survive in this edition. */
+.page.cover,
+.callout,
+.exercise-grid,
+table,
+.character-figure {
+  print-color-adjust: exact;
+  -webkit-print-color-adjust: exact;
+}

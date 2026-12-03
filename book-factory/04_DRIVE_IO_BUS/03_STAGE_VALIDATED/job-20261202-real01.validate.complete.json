@@ -1,0 +1,15 @@
+{
+  "job_id": "job-20261202-real01",
+  "stage": "validate",
+  "artifacts": [
+    "job-20261202-real01.validated-book.json"
+  ],
+  "sha256": {
+    "job-20261202-real01.validated-book.json": "0ba4ba0deae95d8eabd1fd6b923ccbb73977e4898010137156bbe7a01730e72b"
+  },
+  "written_at": "2026-12-02T11:58:26Z",
+  "producer": "AGENT_02",
+  "engine": "@book-factory/tray1-editorial@1.0.0",
+  "schema_mode": "strict",
+  "theme_pack_id": "theme-polybees-academic"
+}

@@ -1,0 +1,185 @@
+{
+  "release_version": "1.0.0",
+  "job_id": "job-20261202-real01",
+  "release_channel": "production",
+  "bundle_profile": "governance-v1+storefront",
+  "schema_mode": "strict",
+  "schema_compat_patches": [],
+  "book": {
+    "title": "Proportional Reasoning & Percentages — Grade 6 Workbook",
+    "subtitle": "Mastering Proportional Thinking, Ratios, and Percentages",
+    "author": "Dr. Farah Al-Mansoor",
+    "publisher": "Polybees Learning Press",
+    "sku": "SKU-20261202-12B405",
+    "isbn": "978-1-916542-08-2",
+    "language": "en-GB",
+    "grade_group": "primary-upper",
+    "trim": {
+      "preset": "A4"
+    }
+  },
+  "editions": {
+    "full-colour": {
+      "file": "job-20261202-real01.full-colour.pdf",
+      "sha256": "14ccd9494b459a9c611c31f568df1dc2bf4548f7e1081bf4f8987e5089560f4c",
+      "page_count": 10
+    },
+    "ink-saving": {
+      "file": "job-20261202-real01.ink-saving.pdf",
+      "sha256": "347205bc4eae458d3dfe9ba28c7ca7cb80464773337a7e1419bfe7f48f5e4e7b",
+      "page_count": 10
+    }
+  },
+  "qa_gate": {
+    "report": "job-20261202-real01.qa-report.json",
+    "report_sha256": "b0983a02ba75750bba18a2e9d2f50d304a925400b73f49c1873d3891b0310cd1",
+    "gate_status": "PASS",
+    "checked_at": "2026-12-02T11:58:33Z",
+    "release_approved": true,
+    "approved_by": "AGENT_06 automated preflight gate",
+    "approved_at": "2026-12-02T11:58:33Z",
+    "stress_profile": "short_book",
+    "total_warnings": 1
+  },
+  "approval_timestamp": "2026-12-02T11:58:33Z",
+  "versions": {
+    "dataset_hash": "b405a194f9e740c2bd4ba5d65096a3688377ef6110e07c39f8c2896dd6ac6fe9",
+    "theme_pack_id": "theme-polybees-academic",
+    "theme_pack_version": "1.0.0",
+    "theme_hash": "ad282185add8b15dbe8e174a8e92d997b58c3fd5a3c5247108e551b60f5f0a4b",
+    "composed_hash": "64880e113cc6f9ee8c638af5113e673d77639918e2a5376c4a1ad2870749fae6",
+    "rendered_hash": {
+      "full-colour": "14ccd9494b459a9c611c31f568df1dc2bf4548f7e1081bf4f8987e5089560f4c",
+      "ink-saving": "347205bc4eae458d3dfe9ba28c7ca7cb80464773337a7e1419bfe7f48f5e4e7b"
+    }
+  },
+  "fingerprints": {
+    "request": "07de7e05e20a725b0ac7163a39d0ab68702e739bc5c01fb371525a222fde603e",
+    "build": "07de7e05e20a725b0ac7163a39d0ab68702e739bc5c01fb371525a222fde603e",
+    "components": {
+      "fingerprint_version": "1.0.0",
+      "raw_dataset": "b405a194f9e740c2bd4ba5d65096a3688377ef6110e07c39f8c2896dd6ac6fe9",
+      "theme_pack": {
+        "theme_id": "theme-polybees-academic",
+        "version": "1.0.0",
+        "theme_hash": "ad282185add8b15dbe8e174a8e92d997b58c3fd5a3c5247108e551b60f5f0a4b",
+        "tree_hash": "d904e3d9b819053724ba3e84f0f0a4c3e7ab45083c47ee4ec60bb7445097c283"
+      },
+      "css_overrides": null,
+      "template_version": {
+        "theme_version": "1.0.0",
+        "layout_hash": "afa97b6e05693994f5296721ee851c800f3a7558fb395adad676fbf8cac264c9",
+        "pipeline_release": "bookfactory-pipeline@1.0.0"
+      }
+    }
+  },
+  "artifacts": [
+    {
+      "name": "job-20261202-real01.full-colour.pdf",
+      "sha256": "14ccd9494b459a9c611c31f568df1dc2bf4548f7e1081bf4f8987e5089560f4c",
+      "bytes": 100433,
+      "governed": true
+    },
+    {
+      "name": "job-20261202-real01.ink-saving.pdf",
+      "sha256": "347205bc4eae458d3dfe9ba28c7ca7cb80464773337a7e1419bfe7f48f5e4e7b",
+      "bytes": 126649,
+      "governed": true
+    },
+    {
+      "name": "job-20261202-real01.qa-report.json",
+      "sha256": "b0983a02ba75750bba18a2e9d2f50d304a925400b73f49c1873d3891b0310cd1",
+      "bytes": 5798,
+      "governed": true
+    },
+    {
+      "name": "job-20261202-real01.validated-book.json",
+      "sha256": "0ba4ba0deae95d8eabd1fd6b923ccbb73977e4898010137156bbe7a01730e72b",
+      "bytes": 20279,
+      "governed": true
+    },
+    {
+      "name": "job-20261202-real01.raw-extracted.json",
+      "sha256": "57d0c90bc33ab2708e51bc2633955146f19e947d968f54d2d207eb565edea214",
+      "bytes": 30971,
+      "governed": true
+    },
+    {
+      "name": "job-20261202-real01.source-manifest.json",
+      "sha256": "7e1c72545c8881e0842426e5e1921154598965d603fa7ca0627bfd23ecd3997e",
+      "bytes": 2553,
+      "governed": true
+    },
+    {
+      "name": "job-20261202-real01.composed-manifest.json",
+      "sha256": "a0cc572a39ebdd1d4f433cb0f69c882010be27be69be2a86bf0deb20b4e6ca5f",
+      "bytes": 3835,
+      "governed": true
+    },
+    {
+      "name": "job-20261202-real01.render-manifest.json",
+      "sha256": "440e5cae3ecabf52fe3a06e59b538459cac3d0f281dac36c93e65e49b1e30252",
+      "bytes": 3593,
+      "governed": true
+    },
+    {
+      "name": "job-20261202-real01.sample.pdf",
+      "sha256": "e6ee9b17350d28e1d177fefd4d136bcb768415bc9a6b72d13522d7eb3be6600b",
+      "bytes": 56586,
+      "governed": false
+    },
+    {
+      "name": "job-20261202-real01.book-metadata.json",
+      "sha256": "62e7046af465e828d0ed786bc262530ab73e4f735d48087f34d52d93be979b29",
+      "bytes": 4706,
+      "governed": false
+    }
+  ],
+  "storefront_derivatives": {
+    "sample": {
+      "file": "job-20261202-real01.sample.pdf",
+      "sha256": "e6ee9b17350d28e1d177fefd4d136bcb768415bc9a6b72d13522d7eb3be6600b",
+      "bytes": 56586,
+      "page_count": 7,
+      "pages_included": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "dropped_out_of_sample_links": 2,
+      "audit": {
+        "verdict": "PASS",
+        "intent": "screen",
+        "image_dpi_threshold": 150,
+        "checks": {
+          "fonts": "PASS",
+          "images": "PASS",
+          "overflow": "PASS",
+          "orphan_headings": "PASS",
+          "blank_pages": "PASS",
+          "pagination": "PASS",
+          "hyperlinks": "PASS",
+          "metadata": "PASS",
+          "color_mode": "PASS",
+          "bleed_crop": "PASS",
+          "visual_diff": "PASS",
+          "toc_accuracy": "PASS"
+        }
+      }
+    },
+    "book_metadata": {
+      "file": "job-20261202-real01.book-metadata.json",
+      "sha256": "62e7046af465e828d0ed786bc262530ab73e4f735d48087f34d52d93be979b29"
+    }
+  },
+  "revision": {
+    "supersedes_job_id": null,
+    "dataset_reference": "b405a194f9e740c2bd4ba5d65096a3688377ef6110e07c39f8c2896dd6ac6fe9"
+  },
+  "published_by": "AGENT_05",
+  "published_at": "2026-12-02T11:58:33Z"
+}

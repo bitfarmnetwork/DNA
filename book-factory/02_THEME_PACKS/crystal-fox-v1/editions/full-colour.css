@@ -1,0 +1,32 @@
+/*
+  BOOK FACTORY — Edition override: FULL-COLOUR (theme-crystal-fox-v1@1.0.0)
+  Palette: Galaxy Purple #8B4DFF | Violet #A75FFF | Cyan #63E8FF | Pink #FF78D9
+*/
+
+:root {
+  --color-primary: #8B4DFF;
+  --color-secondary: #A75FFF;
+  --color-accent: #63E8FF;
+  --color-highlight: #FF78D9;
+  --color-surface: #FAF6FF;
+  --color-ink: #1E1638;
+
+  --paragraph-spacing: 0.8em;
+  --table-stripe: rgba(139, 77, 255, 0.06);
+  --character-render-mode: full;
+}
+
+.page.cover,
+.callout,
+.exercise-grid,
+table th {
+  print-color-adjust: exact;
+  -webkit-print-color-adjust: exact;
+}
+
+table tbody tr:nth-child(even) td { background: var(--table-stripe); }
+
+.character-figure img,
+.character-figure svg {
+  filter: none;
+}

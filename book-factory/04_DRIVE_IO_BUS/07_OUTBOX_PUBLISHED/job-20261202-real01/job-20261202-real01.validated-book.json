@@ -1,0 +1,466 @@
+{
+  "schema_version": "1.0.1",
+  "job_id": "job-20261202-real01",
+  "produced_by": "AGENT_02",
+  "validated_at": "2026-12-02T11:58:26Z",
+  "book_metadata": {
+    "title": "Proportional Reasoning & Percentages — Grade 6 Workbook",
+    "localized_title": {
+      "en-GB": "Proportional Reasoning & Percentages — Grade 6 Workbook"
+    },
+    "language": "en-GB",
+    "subtitle": "Mastering Proportional Thinking, Ratios, and Percentages",
+    "author": "Dr. Farah Al-Mansoor",
+    "publisher": "Polybees Learning Press",
+    "isbn": "978-1-916542-08-2",
+    "target_age": {
+      "min_years": 10,
+      "max_years": 12
+    },
+    "grade_group": "primary-upper",
+    "sku": "SKU-20261202-12B405",
+    "trim_size": {
+      "preset": "A4"
+    },
+    "copyright_notice": "© 2026 Polybees Learning Press. All rights reserved."
+  },
+  "table_of_contents": [
+    {
+      "toc_id": "toc-0001",
+      "level": 1,
+      "title": "Chapter 1: Foundations of Ratio and Proportion",
+      "chapter_id": "ch-001",
+      "section_id": null,
+      "display_page": null
+    },
+    {
+      "toc_id": "toc-0002",
+      "level": 2,
+      "title": "Section 1: Comparing Quantities Multiplicatively",
+      "chapter_id": "ch-001",
+      "section_id": "sec-001-001",
+      "display_page": null
+    },
+    {
+      "toc_id": "toc-0003",
+      "level": 2,
+      "title": "Section 2: Unit Rates and Measurement",
+      "chapter_id": "ch-001",
+      "section_id": "sec-001-002",
+      "display_page": null
+    },
+    {
+      "toc_id": "toc-0004",
+      "level": 1,
+      "title": "Chapter 2: Percentages and Proportional Change",
+      "chapter_id": "ch-002",
+      "section_id": null,
+      "display_page": null
+    },
+    {
+      "toc_id": "toc-0005",
+      "level": 2,
+      "title": "Section 1: Fractions, Decimals, and Percentages",
+      "chapter_id": "ch-002",
+      "section_id": "sec-002-001",
+      "display_page": null
+    }
+  ],
+  "chapters": [
+    {
+      "chapter_id": "ch-001",
+      "chapter_number": 1,
+      "title": "Chapter 1: Foundations of Ratio and Proportion",
+      "sections": [
+        {
+          "section_id": "sec-001-001",
+          "section_number": 1,
+          "title": "Section 1: Comparing Quantities Multiplicatively",
+          "blocks": [
+            {
+              "block_id": "blk-01-curriculum-000008",
+              "block_type": "paragraph",
+              "source_block_ids": [
+                "blk-01-curriculum-000008"
+              ],
+              "text": "A ratio compares two or more quantities multiplicatively rather than additively. Proportional reasoning connects ratios, fractions, percentages, and linear scaling across everyday science and engineering problems. When two quantities vary together at a constant multiplicative rate, doubling one quantity always doubles the partner quantity cleanly. Students build lasting fluency when visual bar models, coordinate tables, and symbolic equations reinforce the exact same invariant. Careful attention to units prevents common comparison mistakes when converting between metric lengths, masses, and volumes. Checking reasonableness with benchmark fractions such as one quarter, one half, and three quarters strengthens estimation accuracy.",
+              "footnote_refs": [
+                "fn-0001"
+              ]
+            },
+            {
+              "block_id": "blk-01-curriculum-000027",
+              "block_type": "footnote",
+              "source_block_ids": [
+                "blk-01-curriculum-000027"
+              ],
+              "footnote_id": "fn-0001",
+              "marker": "1",
+              "text": "Euclid formalised proportional magnitudes in Book V of the Elements."
+            },
+            {
+              "block_id": "blk-01-curriculum-000009",
+              "block_type": "paragraph",
+              "source_block_ids": [
+                "blk-01-curriculum-000009"
+              ],
+              "text": "Proportional reasoning connects ratios, fractions, percentages, and linear scaling across everyday science and engineering problems. When two quantities vary together at a constant multiplicative rate, doubling one quantity always doubles the partner quantity cleanly. Students build lasting fluency when visual bar models, coordinate tables, and symbolic equations reinforce the exact same invariant. Careful attention to units prevents common comparison mistakes when converting between metric lengths, masses, and volumes. Checking reasonableness with benchmark fractions such as one quarter, one half, and three quarters strengthens estimation accuracy. Proportional reasoning connects ratios, fractions, percentages, and linear scaling across everyday science and engineering problems. When two quantities vary together at a constant multiplicative rate, doubling one quantity always doubles the partner quantity cleanly. Students build lasting fluency when visual bar models, coordinate tables, and symbolic equations reinforce the exact same invariant. Careful attention to units prevents common comparison mistakes when converting between metric lengths, masses, and volumes. Checking reasonableness with benchmark fractions such as one quarter, one half, and three quarters strengthens estimation accuracy."
+            },
+            {
+              "block_id": "blk-01-curriculum-000010",
+              "block_type": "callout",
+              "source_block_ids": [
+                "blk-01-curriculum-000010"
+              ],
+              "variant": "key_concept",
+              "title": "Key Concept",
+              "body": "Equivalent ratios arise whenever every term of a ratio is multiplied or divided by the same non-zero scale factor."
+            },
+            {
+              "block_id": "blk-01-curriculum-000011",
+              "block_type": "figure",
+              "source_block_ids": [
+                "blk-01-curriculum-000011",
+                "blk-01-curriculum-000012"
+              ],
+              "asset_ref": "assets/01-curriculum-ratio-bars.png",
+              "caption": "Figure 1.1 — Visual tape diagram comparing a three-quarters part against a four-quarters whole.",
+              "alt_text": "Figure 1.1 — Visual tape diagram comparing a three-quarters part against a four-quarters whole."
+            },
+            {
+              "block_id": "blk-01-curriculum-000013",
+              "block_type": "table",
+              "source_block_ids": [
+                "blk-01-curriculum-000013",
+                "blk-01-curriculum-000014"
+              ],
+              "caption": "Table 1.1 — Scaling a bread dough hydration ratio 5:3 across batch sizes.",
+              "headers": [
+                "Scale Factor",
+                "Flour (g)",
+                "Water (mL)"
+              ],
+              "rows": [
+                [
+                  "1x",
+                  "250",
+                  "150"
+                ],
+                [
+                  "2x",
+                  "500",
+                  "300"
+                ],
+                [
+                  "3x",
+                  "750",
+                  "450"
+                ]
+              ]
+            },
+            {
+              "block_id": "blk-01-curriculum-000015",
+              "block_type": "exercise_grid",
+              "source_block_ids": [
+                "blk-01-curriculum-000015",
+                "blk-01-curriculum-000016",
+                "blk-01-curriculum-000017",
+                "blk-01-curriculum-000018",
+                "blk-01-curriculum-000019"
+              ],
+              "exercise_id": "ex-0001",
+              "title": "Exercise 1: Simplifying and Scaling Ratios",
+              "instructions": "Express each ratio in simplest whole-number form or compute the missing value.",
+              "columns": 1,
+              "items": [
+                {
+                  "item_id": "exi-0001-001",
+                  "prompt": "Simplify the ratio 18 : 24 to lowest terms.",
+                  "response_type": "short"
+                },
+                {
+                  "item_id": "exi-0001-002",
+                  "prompt": "If flour to water is 5 : 3 and you use 400 g of flour, how many millilitres of water are required?",
+                  "response_type": "short"
+                },
+                {
+                  "item_id": "exi-0001-003",
+                  "prompt": "Divide 72 marbles in the ratio 4 : 5 and state the larger share.",
+                  "response_type": "short"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "section_id": "sec-001-002",
+          "section_number": 2,
+          "title": "Section 2: Unit Rates and Measurement",
+          "blocks": [
+            {
+              "block_id": "blk-01-curriculum-000021",
+              "block_type": "paragraph",
+              "source_block_ids": [
+                "blk-01-curriculum-000021"
+              ],
+              "text": "Unit rates express how much of one quantity corresponds to a single unit of another quantity, such as kilometres per hour or ringgit per kilogram. Proportional reasoning connects ratios, fractions, percentages, and linear scaling across everyday science and engineering problems. When two quantities vary together at a constant multiplicative rate, doubling one quantity always doubles the partner quantity cleanly. Students build lasting fluency when visual bar models, coordinate tables, and symbolic equations reinforce the exact same invariant. Careful attention to units prevents common comparison mistakes when converting between metric lengths, masses, and volumes. Checking reasonableness with benchmark fractions such as one quarter, one half, and three quarters strengthens estimation accuracy. Proportional reasoning connects ratios, fractions, percentages, and linear scaling across everyday science and engineering problems. When two quantities vary together at a constant multiplicative rate, doubling one quantity always doubles the partner quantity cleanly. Students build lasting fluency when visual bar models, coordinate tables, and symbolic equations reinforce the exact same invariant. Careful attention to units prevents common comparison mistakes when converting between metric lengths, masses, and volumes. Checking reasonableness with benchmark fractions such as one quarter, one half, and three quarters strengthens estimation accuracy."
+            },
+            {
+              "block_id": "blk-01-curriculum-000022",
+              "block_type": "callout",
+              "source_block_ids": [
+                "blk-01-curriculum-000022"
+              ],
+              "variant": "warning",
+              "title": "Warning",
+              "body": "Never add the same constant to numerator and denominator when scaling a ratio — additive shifts alter the multiplicative relationship."
+            },
+            {
+              "block_id": "blk-editorial-900101",
+              "block_type": "character_cue",
+              "source_block_ids": [],
+              "editorial_note": "AGENT_02 sanctioned trigger: warning callout blk-01-curriculum-000022",
+              "cue": "warning",
+              "context": "Accompanies a common-mistake warning",
+              "alt_text": "Character raising a cautionary palm",
+              "placement": "margin"
+            },
+            {
+              "block_id": "blk-01-curriculum-000023",
+              "block_type": "exercise_grid",
+              "source_block_ids": [
+                "blk-01-curriculum-000023",
+                "blk-01-curriculum-000024",
+                "blk-01-curriculum-000025",
+                "blk-01-curriculum-000026"
+              ],
+              "exercise_id": "ex-0002",
+              "title": "Exercise 2: Unit Rate Applications",
+              "instructions": "Calculate the unit rate for each real-world scenario.",
+              "columns": 1,
+              "items": [
+                {
+                  "item_id": "exi-0002-001",
+                  "prompt": "A train travels 270 kilometres in 3 hours. Find its average speed in km/h.",
+                  "response_type": "short"
+                },
+                {
+                  "item_id": "exi-0002-002",
+                  "prompt": "Six identical notebooks cost RM 27.00. Find the price per notebook.",
+                  "response_type": "short"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-002",
+      "chapter_number": 2,
+      "title": "Chapter 2: Percentages and Proportional Change",
+      "sections": [
+        {
+          "section_id": "sec-002-001",
+          "section_number": 1,
+          "title": "Section 1: Fractions, Decimals, and Percentages",
+          "blocks": [
+            {
+              "block_id": "blk-02-supplement-000003",
+              "block_type": "paragraph",
+              "source_block_ids": [
+                "blk-02-supplement-000003"
+              ],
+              "text": "A percentage is a ratio out of one hundred, providing a universal denominator for comparing relative change across datasets. Proportional reasoning connects ratios, fractions, percentages, and linear scaling across everyday science and engineering problems. When two quantities vary together at a constant multiplicative rate, doubling one quantity always doubles the partner quantity cleanly. Students build lasting fluency when visual bar models, coordinate tables, and symbolic equations reinforce the exact same invariant. Careful attention to units prevents common comparison mistakes when converting between metric lengths, masses, and volumes. Checking reasonableness with benchmark fractions such as one quarter, one half, and three quarters strengthens estimation accuracy. Proportional reasoning connects ratios, fractions, percentages, and linear scaling across everyday science and engineering problems. When two quantities vary together at a constant multiplicative rate, doubling one quantity always doubles the partner quantity cleanly. Students build lasting fluency when visual bar models, coordinate tables, and symbolic equations reinforce the exact same invariant. Careful attention to units prevents common comparison mistakes when converting between metric lengths, masses, and volumes. Checking reasonableness with benchmark fractions such as one quarter, one half, and three quarters strengthens estimation accuracy."
+            },
+            {
+              "block_id": "blk-02-supplement-000004",
+              "block_type": "table",
+              "source_block_ids": [
+                "blk-02-supplement-000004"
+              ],
+              "caption": "Table — Chapter 2: Percentages and Proportional Change, 2",
+              "headers": [
+                "Fraction",
+                "Decimal",
+                "Percentage"
+              ],
+              "rows": [
+                [
+                  "1/4",
+                  "0.25",
+                  "25%"
+                ],
+                [
+                  "1/2",
+                  "0.50",
+                  "50%"
+                ],
+                [
+                  "3/4",
+                  "0.75",
+                  "75%"
+                ],
+                [
+                  "4/5",
+                  "0.80",
+                  "80%"
+                ]
+              ]
+            },
+            {
+              "block_id": "blk-02-supplement-000005",
+              "block_type": "callout",
+              "source_block_ids": [
+                "blk-02-supplement-000005"
+              ],
+              "variant": "tip",
+              "title": "Tip",
+              "body": "Convert any fraction whose denominator divides 100 by scaling directly to hundredths."
+            },
+            {
+              "block_id": "blk-02-supplement-000006",
+              "block_type": "exercise_grid",
+              "source_block_ids": [
+                "blk-02-supplement-000006",
+                "blk-02-supplement-000007",
+                "blk-02-supplement-000008",
+                "blk-02-supplement-000009",
+                "blk-02-supplement-000010"
+              ],
+              "exercise_id": "ex-0003",
+              "title": "Exercise 3: Percentage Conversions and Discounts",
+              "instructions": "Compute each percentage value accurately.",
+              "columns": 1,
+              "items": [
+                {
+                  "item_id": "exi-0003-001",
+                  "prompt": "Convert 3/5 into an equivalent percentage.",
+                  "response_type": "short"
+                },
+                {
+                  "item_id": "exi-0003-002",
+                  "prompt": "Calculate 15% of 240.",
+                  "response_type": "number"
+                },
+                {
+                  "item_id": "exi-0003-003",
+                  "prompt": "A jacket priced at RM 120 is discounted by 20%. Find the sale price.",
+                  "response_type": "short"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "answer_keys": [
+    {
+      "answer_id": "ans-0001",
+      "exercise_ref": "ex-0001",
+      "resolution": "RESOLVED",
+      "answers": [
+        {
+          "item_id": "exi-0001-001",
+          "answer": "3 : 4"
+        },
+        {
+          "item_id": "exi-0001-002",
+          "answer": "240 mL"
+        },
+        {
+          "item_id": "exi-0001-003",
+          "answer": "40 marbles"
+        }
+      ]
+    },
+    {
+      "answer_id": "ans-0002",
+      "exercise_ref": "ex-0002",
+      "resolution": "RESOLVED",
+      "answers": [
+        {
+          "item_id": "exi-0002-001",
+          "answer": "90 km/h"
+        },
+        {
+          "item_id": "exi-0002-002",
+          "answer": "RM 4.50"
+        }
+      ]
+    },
+    {
+      "answer_id": "ans-0003",
+      "exercise_ref": "ex-0003",
+      "resolution": "RESOLVED",
+      "answers": [
+        {
+          "item_id": "exi-0003-001",
+          "answer": "60%"
+        },
+        {
+          "item_id": "exi-0003-002",
+          "answer": "36"
+        },
+        {
+          "item_id": "exi-0003-003",
+          "answer": "RM 96.00"
+        }
+      ]
+    }
+  ],
+  "editorial_summary": {
+    "language_policy": "en-GB single-language body; spelling variant enforced per en-GB",
+    "counts": {
+      "chapters": 2,
+      "sections": 3,
+      "blocks": 15,
+      "exercises": 3,
+      "footnotes": 1,
+      "character_cues": 1
+    },
+    "structural_warnings": [
+      {
+        "code": "W005",
+        "detail": "character_cue (explaining) at key_concept blk-01-curriculum-000010 dropped: density cap (<= 1 per 400 words)",
+        "location": "Section 1: Comparing Quantities Multiplicatively"
+      },
+      {
+        "code": "W006",
+        "detail": "table caption synthesized: \"Table — Chapter 1: Foundations of Ratio and Proportion, 1\"",
+        "location": "blk-01-curriculum-000013"
+      },
+      {
+        "code": "W005",
+        "detail": "character_cue (celebrating) at exercise ex-0001 dropped: density cap (<= 1 per 400 words)",
+        "location": "Section 1: Comparing Quantities Multiplicatively"
+      },
+      {
+        "code": "W005",
+        "detail": "character_cue (celebrating) at exercise ex-0002 dropped: density cap (<= 1 per 400 words)",
+        "location": "Section 2: Unit Rates and Measurement"
+      },
+      {
+        "code": "W006",
+        "detail": "table caption synthesized: \"Table — Chapter 2: Percentages and Proportional Change, 2\"",
+        "location": "blk-02-supplement-000004"
+      },
+      {
+        "code": "W005",
+        "detail": "character_cue (celebrating) at exercise ex-0003 dropped: density cap (<= 1 per 400 words)",
+        "location": "Section 1: Fractions, Decimals, and Percentages"
+      }
+    ],
+    "duplicate_sections_merged": 0,
+    "missing_sections_renumbered": 0
+  },
+  "lineage": {
+    "raw_extracted_file": "job-20261202-real01.raw-extracted.json",
+    "raw_extracted_sha256": "57d0c90bc33ab2708e51bc2633955146f19e947d968f54d2d207eb565edea214",
+    "source_manifest_sha256": "7e1c72545c8881e0842426e5e1921154598965d603fa7ca0627bfd23ecd3997e",
+    "dataset_hash": "b405a194f9e740c2bd4ba5d65096a3688377ef6110e07c39f8c2896dd6ac6fe9",
+    "theme_pack_id": "theme-polybees-academic",
+    "theme_pack_version": "1.0.0"
+  }
+}

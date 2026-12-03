@@ -1,0 +1,37 @@
+{
+  "job_id": "job-20261202-real01",
+  "stage": "publish",
+  "artifacts": [
+    "job-20261202-real01/job-20261202-real01.full-colour.pdf",
+    "job-20261202-real01/job-20261202-real01.ink-saving.pdf",
+    "job-20261202-real01/job-20261202-real01.qa-report.json",
+    "job-20261202-real01/job-20261202-real01.validated-book.json",
+    "job-20261202-real01/job-20261202-real01.raw-extracted.json",
+    "job-20261202-real01/job-20261202-real01.source-manifest.json",
+    "job-20261202-real01/job-20261202-real01.composed-manifest.json",
+    "job-20261202-real01/job-20261202-real01.render-manifest.json",
+    "job-20261202-real01/job-20261202-real01.sample.pdf",
+    "job-20261202-real01/job-20261202-real01.book-metadata.json",
+    "job-20261202-real01/job-20261202-real01.release.json"
+  ],
+  "sha256": {
+    "job-20261202-real01/job-20261202-real01.full-colour.pdf": "14ccd9494b459a9c611c31f568df1dc2bf4548f7e1081bf4f8987e5089560f4c",
+    "job-20261202-real01/job-20261202-real01.ink-saving.pdf": "347205bc4eae458d3dfe9ba28c7ca7cb80464773337a7e1419bfe7f48f5e4e7b",
+    "job-20261202-real01/job-20261202-real01.qa-report.json": "b0983a02ba75750bba18a2e9d2f50d304a925400b73f49c1873d3891b0310cd1",
+    "job-20261202-real01/job-20261202-real01.validated-book.json": "0ba4ba0deae95d8eabd1fd6b923ccbb73977e4898010137156bbe7a01730e72b",
+    "job-20261202-real01/job-20261202-real01.raw-extracted.json": "57d0c90bc33ab2708e51bc2633955146f19e947d968f54d2d207eb565edea214",
+    "job-20261202-real01/job-20261202-real01.source-manifest.json": "7e1c72545c8881e0842426e5e1921154598965d603fa7ca0627bfd23ecd3997e",
+    "job-20261202-real01/job-20261202-real01.composed-manifest.json": "a0cc572a39ebdd1d4f433cb0f69c882010be27be69be2a86bf0deb20b4e6ca5f",
+    "job-20261202-real01/job-20261202-real01.render-manifest.json": "440e5cae3ecabf52fe3a06e59b538459cac3d0f281dac36c93e65e49b1e30252",
+    "job-20261202-real01/job-20261202-real01.sample.pdf": "e6ee9b17350d28e1d177fefd4d136bcb768415bc9a6b72d13522d7eb3be6600b",
+    "job-20261202-real01/job-20261202-real01.book-metadata.json": "62e7046af465e828d0ed786bc262530ab73e4f735d48087f34d52d93be979b29",
+    "job-20261202-real01/job-20261202-real01.release.json": "327f45a030668742fb56ec2c4dcb220d528512b23c914eedc2c2913fbd81788c"
+  },
+  "written_at": "2026-12-02T11:58:34Z",
+  "producer": "AGENT_05",
+  "release_sha256": "327f45a030668742fb56ec2c4dcb220d528512b23c914eedc2c2913fbd81788c",
+  "gate_status": "PASS",
+  "bundle_profile": "governance-v1+storefront",
+  "governed_artifacts": 9,
+  "storefront_artifacts": 2
+}

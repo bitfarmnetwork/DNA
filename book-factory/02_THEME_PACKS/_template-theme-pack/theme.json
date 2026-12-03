@@ -1,0 +1,164 @@
+{
+  "schema_version": "1.0.0",
+  "theme_id": "theme-template-neutral",
+  "theme_name": "Template Neutral Theme Pack",
+  "version": "1.0.0",
+  "description": "Canonical starter Theme Pack shipped with Phase 0. Provides a neutral, licence-safe typographic system, five-token colour palette with automatic ink-saving mapping, standard trim presets, and the six mandatory character library cues. Derivative Theme Packs must copy this file and re-theme the tokens, not restructure it.",
+  "target_group": "primary-lower",
+  "target_group_presets": {
+    "preschool": {
+      "base_font_size_pt": 14,
+      "line_height": 1.6,
+      "paragraph_spacing_em": 0.9,
+      "heading_scale": 1.7,
+      "margin_profile": "generous"
+    },
+    "primary-lower": {
+      "base_font_size_pt": 12,
+      "line_height": 1.55,
+      "paragraph_spacing_em": 0.8,
+      "heading_scale": 1.6,
+      "margin_profile": "generous"
+    },
+    "primary-upper": {
+      "base_font_size_pt": 11,
+      "line_height": 1.5,
+      "paragraph_spacing_em": 0.7,
+      "heading_scale": 1.5,
+      "margin_profile": "standard"
+    },
+    "general": {
+      "base_font_size_pt": 10.5,
+      "line_height": 1.45,
+      "paragraph_spacing_em": 0.6,
+      "heading_scale": 1.4,
+      "margin_profile": "compact"
+    }
+  },
+  "typography": {
+    "display_font": {
+      "family": "Source Serif 4",
+      "fallback_stack": "Georgia, 'Times New Roman', serif",
+      "weight": 700,
+      "style": "normal",
+      "embed": true,
+      "license": "SIL OFL 1.1",
+      "drive_file_id": null
+    },
+    "body_font": {
+      "family": "Inter",
+      "fallback_stack": "'Helvetica Neue', Arial, sans-serif",
+      "weight": 400,
+      "style": "normal",
+      "embed": true,
+      "license": "SIL OFL 1.1",
+      "drive_file_id": null
+    },
+    "mono_font": {
+      "family": "JetBrains Mono",
+      "fallback_stack": "'Courier New', monospace",
+      "weight": 400,
+      "style": "normal",
+      "embed": true,
+      "license": "SIL OFL 1.1",
+      "drive_file_id": null
+    },
+    "base_font_size_pt": 12,
+    "line_height": 1.55,
+    "heading_scale_ratio": 1.6,
+    "paragraph_spacing_em": 0.8
+  },
+  "colors": {
+    "primary": { "hex": "#1F4E79", "usage": "Chapter openers, headings, rules, TOC leaders" },
+    "secondary": { "hex": "#2E7D5B", "usage": "Callout frames, exercise grid headers" },
+    "accent": { "hex": "#E8A33D", "usage": "Badges, highlights, character cue anchors" },
+    "surface": { "hex": "#F5F2EA", "usage": "Callout and exercise backgrounds, table stripe fills" },
+    "ink": { "hex": "#1C1B1A", "usage": "Body text" },
+    "ink_saving_mapping": {
+      "primary": { "strategy": "solid_black", "target_hex": "#000000", "line_weight_pt": null, "notes": "Structure colour flattens to pure black to preserve hierarchy on mono printers." },
+      "secondary": { "strategy": "grayscale", "target_hex": "#3D3D3D", "line_weight_pt": null, "notes": "Mid-grey keeps callout frames distinguishable without toner-heavy fills." },
+      "accent": { "strategy": "outline", "target_hex": "#000000", "line_weight_pt": 0.75, "notes": "Accent elements render as 0.75pt outlines instead of solid fills." },
+      "surface": { "strategy": "drop", "target_hex": "#FFFFFF", "line_weight_pt": null, "notes": "Background fills are removed entirely to save ink." },
+      "ink": { "strategy": "identity", "target_hex": "#000000", "line_weight_pt": null, "notes": "Body ink is already near-black; normalise to pure black." }
+    }
+  },
+  "print": {
+    "default_trim": "A4",
+    "trims": {
+      "A4": { "width_mm": 210, "height_mm": 297 },
+      "A5": { "width_mm": 148, "height_mm": 210 },
+      "Letter": { "width_mm": 215.9, "height_mm": 279.4 },
+      "Custom": null
+    },
+    "margins": {
+      "inner_mm": 20,
+      "outer_mm": 15,
+      "top_mm": 18,
+      "bottom_mm": 18
+    },
+    "bleed_mm": 3,
+    "crop_marks": false,
+    "duplex": true
+  },
+  "editions": {
+    "full_colour": {
+      "stylesheet": "editions/full-colour.css",
+      "color_mode": "rgb-full"
+    },
+    "ink_saving": {
+      "stylesheet": "editions/ink-saving.css",
+      "color_mode": "grayscale",
+      "character_rendering": "outline"
+    }
+  },
+  "character_library": {
+    "happy": {
+      "asset_path": "characters/happy.svg",
+      "format": "svg",
+      "width_px": 512,
+      "height_px": 512,
+      "bounding_box": { "x": 32, "y": 32, "width": 448, "height": 448 },
+      "description": "Open smiling expression for positive reinforcement moments."
+    },
+    "thinking": {
+      "asset_path": "characters/thinking.svg",
+      "format": "svg",
+      "width_px": 512,
+      "height_px": 512,
+      "bounding_box": { "x": 32, "y": 32, "width": 448, "height": 448 },
+      "description": "Hand-on-chin pondering pose for concept introduction and problem prompts."
+    },
+    "celebrating": {
+      "asset_path": "characters/celebrating.svg",
+      "format": "svg",
+      "width_px": 512,
+      "height_px": 512,
+      "bounding_box": { "x": 32, "y": 32, "width": 448, "height": 448 },
+      "description": "Arms-raised cheer for completion of exercises and milestones."
+    },
+    "explaining": {
+      "asset_path": "characters/explaining.svg",
+      "format": "svg",
+      "width_px": 512,
+      "height_px": 512,
+      "bounding_box": { "x": 32, "y": 32, "width": 448, "height": 448 },
+      "description": "Pointing/guiding gesture accompanying worked examples and tips."
+    },
+    "warning": {
+      "asset_path": "characters/warning.svg",
+      "format": "svg",
+      "width_px": 512,
+      "height_px": 512,
+      "bounding_box": { "x": 32, "y": 32, "width": 448, "height": 448 },
+      "description": "Cautionary pose paired with warning callouts and common-mistake notes."
+    },
+    "badge_star": {
+      "asset_path": "characters/badge_star.svg",
+      "format": "svg",
+      "width_px": 512,
+      "height_px": 512,
+      "bounding_box": { "x": 32, "y": 32, "width": 448, "height": 448 },
+      "description": "Star badge mark for achievement sections and answer-key closers."
+    }
+  }
+}

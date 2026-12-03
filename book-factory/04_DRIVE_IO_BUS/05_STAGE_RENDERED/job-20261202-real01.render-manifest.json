@@ -1,0 +1,147 @@
+{
+  "render_manifest_version": "1.0.0",
+  "job_id": "job-20261202-real01",
+  "produced_by": "AGENT_04",
+  "produced_at": "2026-12-02T11:58:28Z",
+  "pdf_version": "1.7",
+  "engine": {
+    "name": "@book-factory/tray2-renderer",
+    "version": "1.0.0",
+    "playwright": "1.65.2",
+    "chromium": "158.0.8127.0",
+    "paged.js": "0.4.3",
+    "pdf-lib": "1.17.1"
+  },
+  "composed_hash": "64880e113cc6f9ee8c638af5113e673d77639918e2a5376c4a1ad2870749fae6",
+  "editions": {
+    "full-colour": {
+      "file": "job-20261202-real01.full-colour.pdf",
+      "sha256": "14ccd9494b459a9c611c31f568df1dc2bf4548f7e1081bf4f8987e5089560f4c",
+      "bytes": 100433,
+      "page_count": 10,
+      "fix_iterations": 1,
+      "forced_breaks": []
+    },
+    "ink-saving": {
+      "file": "job-20261202-real01.ink-saving.pdf",
+      "sha256": "347205bc4eae458d3dfe9ba28c7ca7cb80464773337a7e1419bfe7f48f5e4e7b",
+      "bytes": 126649,
+      "page_count": 10,
+      "fix_iterations": 1,
+      "forced_breaks": []
+    }
+  },
+  "font_inventory": [
+    {
+      "bundle_path": "assets/fonts/Inter-400.woff2",
+      "sha256": "8909904ab6c872eb994093482a88a28eca2cd95912d7b6fecd72103b0dc07edc",
+      "embedded": true
+    },
+    {
+      "bundle_path": "assets/fonts/Inter-700.woff2",
+      "sha256": "6f56409fd3d64bb85f7d070bce20749db2d66b6d63cec586cc22d1c761be2491",
+      "embedded": true
+    },
+    {
+      "bundle_path": "assets/fonts/JetBrainsMono-400.woff2",
+      "sha256": "14425ba9c695763c1547f48a206b7aa60350a33ae23de09f0407877f3fcd89eb",
+      "embedded": true
+    },
+    {
+      "bundle_path": "assets/fonts/SourceSerif4-400.woff2",
+      "sha256": "02194deb92d3975dd30e11a3824a1f1db32b48c93654e60560cb81ce8e7b5f95",
+      "embedded": true
+    },
+    {
+      "bundle_path": "assets/fonts/SourceSerif4-700.woff2",
+      "sha256": "7691c51bc286a9014db0048277d2c3f2ad0a90b533dc8adfb16cb22a95390d39",
+      "embedded": true
+    }
+  ],
+  "intentional_blank_pages": [],
+  "geometry": {
+    "trim_mm": {
+      "width": 210,
+      "height": 297
+    },
+    "margins_mm": {
+      "inner": 20,
+      "outer": 15,
+      "top": 18,
+      "bottom": 18
+    },
+    "margin_profile": "standard",
+    "bleed_mm": 3,
+    "crop_marks": false,
+    "duplex": true
+  },
+  "self_probe": {
+    "full-colour": {
+      "orphans": 0,
+      "empty_pages": [],
+      "overflow_observed": [
+        {
+          "page": 6,
+          "tag": "IMG",
+          "excess_px": 76
+        },
+        {
+          "page": 7,
+          "tag": "IMG",
+          "excess_px": 95
+        }
+      ],
+      "toc_links_resolved": 5,
+      "toc_links_total": 5,
+      "duplex_pages": {
+        "left": 5,
+        "right": 5
+      }
+    },
+    "ink-saving": {
+      "orphans": 0,
+      "empty_pages": [],
+      "overflow_observed": [
+        {
+          "page": 6,
+          "tag": "IMG",
+          "excess_px": 76
+        },
+        {
+          "page": 7,
+          "tag": "IMG",
+          "excess_px": 95
+        }
+      ],
+      "toc_links_resolved": 5,
+      "toc_links_total": 5,
+      "duplex_pages": {
+        "left": 5,
+        "right": 5
+      }
+    }
+  },
+  "fix_loop_audit": [
+    {
+      "edition": "full-colour",
+      "iteration": 1,
+      "pages": 10,
+      "orphans": 0,
+      "empty_pages": [],
+      "overflow_observed": 2,
+      "toc_links_resolved": "5/5",
+      "fixes_applied": []
+    },
+    {
+      "edition": "ink-saving",
+      "iteration": 1,
+      "pages": 10,
+      "orphans": 0,
+      "empty_pages": [],
+      "overflow_observed": 2,
+      "toc_links_resolved": "5/5",
+      "fixes_applied": []
+    }
+  ],
+  "render_directives": {}
+}

@@ -1,0 +1,37 @@
+/*
+  BOOK FACTORY — Edition override: FULL-COLOUR
+  Loaded AFTER paged.css in the composed bundle. This stylesheet is the
+  source of truth for colour tokens in the full-colour edition. No rules
+  outside :root token declarations and colour-mode-specific rendering
+  behaviour are permitted here — structure belongs to paged.css.
+*/
+
+:root {
+  --color-primary: #1F4E79;
+  --color-secondary: #2E7D5B;
+  --color-accent: #E8A33D;
+  --color-surface: #F5F2EA;
+  --color-ink: #1C1B1A;
+
+  --paragraph-spacing: 0.8em;
+  --table-stripe: rgba(31, 78, 121, 0.06);
+
+  /* Character art renders in full colour; no filters. */
+  --character-render-mode: full;
+}
+
+/* Full-colour edition wants exact ink on cover art, callouts and tables. */
+.page.cover,
+.callout,
+.exercise-grid,
+table th {
+  print-color-adjust: exact;
+  -webkit-print-color-adjust: exact;
+}
+
+table tbody tr:nth-child(even) td { background: var(--table-stripe); }
+
+.character-figure img,
+.character-figure svg {
+  filter: none;
+}

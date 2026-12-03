@@ -1,0 +1,15 @@
+{
+  "job_id": "job-20261201-kby9tm",
+  "stage": "validate",
+  "artifacts": [
+    "job-20261201-kby9tm.validated-book.json"
+  ],
+  "sha256": {
+    "job-20261201-kby9tm.validated-book.json": "22f6f7eec98e2751c834e8dc1eb89c122af8710b48370d7310bd5497dbd931f2"
+  },
+  "written_at": "2026-12-01T22:22:00Z",
+  "producer": "AGENT_02",
+  "simulated": true,
+  "harness": "reference-workers@1.0.0",
+  "schema_mode": "compat[S-02]"
+}

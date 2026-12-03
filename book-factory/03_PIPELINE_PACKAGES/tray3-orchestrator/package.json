@@ -1,0 +1,41 @@
+{
+  "name": "@book-factory/tray3-orchestrator",
+  "version": "1.0.0",
+  "description": "AGENT_05 - Automation & Pipeline Orchestrator. Job minting, canonical state machine enforcement, leases, retries with backoff, deterministic build fingerprints, QA-driven remediation loops, and outbox release delivery over the Google Drive IO Bus.",
+  "type": "module",
+  "main": "src/index.mjs",
+  "bin": {
+    "bookfactory": "bin/bookfactory.mjs"
+  },
+  "exports": {
+    ".": "./src/index.mjs",
+    "./*": "./src/*"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test --test-concurrency=1 'test/unit/*.test.mjs'",
+    "test:e2e": "node --test --test-concurrency=1 --test-timeout=1800000 'test/e2e/*.test.mjs'",
+    "test:all": "npm test && npm run test:e2e"
+  },
+  "dependencies": {
+    "@book-factory/bus-protocol": "file:./lib/bus-protocol",
+    "@book-factory/tray1-extractor": "file:../tray1-extractor",
+    "@book-factory/tray1-editorial": "file:../tray1-editorial",
+    "@book-factory/tray2-designer": "file:../tray2-designer",
+    "@book-factory/tray2-renderer": "file:../tray2-renderer",
+    "@book-factory/tray3-qa": "file:../tray3-qa",
+    "pdf-lib": "1.17.1"
+  },
+  "devDependencies": {
+    "pagedjs": "0.4.3",
+    "playwright": "1.65.2",
+    "marked": "^15.0.0",
+    "fflate": "^0.8.2",
+    "pngjs": "7.0.0",
+    "@fontsource/inter": "5.3.0",
+    "@fontsource/source-serif-4": "5.3.1",
+    "@fontsource/jetbrains-mono": "^5.2.0"
+  }
+}

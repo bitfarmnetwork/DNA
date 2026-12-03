@@ -1,0 +1,635 @@
+{
+  "manifest_version": "1.0.0",
+  "job_id": "job-20261201-2pb2ej",
+  "created_at": "2026-12-01T22:22:07Z",
+  "updated_at": "2026-12-02T12:00:00Z",
+  "state": "PUBLISHED",
+  "priority": "normal",
+  "review_decision": null,
+  "drive": {
+    "root_folder_id": "1Ck60KiBphFIUYijXvnI5SdvVycKxDXlK",
+    "bus": {
+      "inbox_raw": {
+        "path": "04_DRIVE_IO_BUS/01_INBOX_RAW/",
+        "folder_id": "1WWbU7mUqKN849B_UBi34u3k7NaWfOhar"
+      },
+      "stage_extracted": {
+        "path": "04_DRIVE_IO_BUS/02_STAGE_EXTRACTED/",
+        "folder_id": "1Q2Ul1yJ5nDc_m886KeBIBO_KJqu2CLY3"
+      },
+      "stage_validated": {
+        "path": "04_DRIVE_IO_BUS/03_STAGE_VALIDATED/",
+        "folder_id": "1ke_iLSjw0-oQNjsBXieD0tseSbZHhxKO"
+      },
+      "stage_composed": {
+        "path": "04_DRIVE_IO_BUS/04_STAGE_COMPOSED/",
+        "folder_id": "1fGQewMhthjy3BFnOH-8oEHNA-5_d4Fo9"
+      },
+      "stage_rendered": {
+        "path": "04_DRIVE_IO_BUS/05_STAGE_RENDERED/",
+        "folder_id": "1dh6NYmfhycB152hI_E7bp5Nw0dHJupam"
+      },
+      "stage_qa_reports": {
+        "path": "04_DRIVE_IO_BUS/06_STAGE_QA_REPORTS/",
+        "folder_id": "1Fi8UUIIt1OD4sR5EvUsIuPp3aYNdTZJ-"
+      },
+      "outbox_published": {
+        "path": "04_DRIVE_IO_BUS/07_OUTBOX_PUBLISHED/",
+        "folder_id": "1YPUKvdgAQ7r-dnr5iuJ_3FH-eVuuuKlE"
+      }
+    }
+  },
+  "artifacts": [
+    {
+      "artifact_name": "job-20261201-2pb2ej.raw-extracted.json",
+      "stage": "extract",
+      "drive_file_id": "localfs:490bacbfc02f9960bd58bd5c",
+      "sha256": "05506368183752b4d6eda7bc2e164f0e3ca83f3f12c7dcda71f6621548394d97",
+      "schema_ref": "https://book-factory.local/schemas/raw-extracted.schema.json",
+      "written_at": "2026-12-01T22:22:07Z",
+      "written_by": "AGENT_01"
+    },
+    {
+      "artifact_name": "job-20261201-2pb2ej.source-manifest.json",
+      "stage": "extract",
+      "drive_file_id": "localfs:ef7df4ff4332a29ee4e0ef60",
+      "sha256": "457a8f1f6f6c4b47211c39343d67180f9383a8816b46287c7876b90b62babb11",
+      "schema_ref": "https://book-factory.local/schemas/raw-extracted.schema.json#/$defs/source_manifest_document",
+      "written_at": "2026-12-01T22:22:07Z",
+      "written_by": "AGENT_01"
+    },
+    {
+      "artifact_name": "job-20261201-2pb2ej.extract.complete.json",
+      "stage": "extract",
+      "drive_file_id": "localfs:4908d01d2c1dd54aababa867",
+      "sha256": "cff823af89a677f3487860820324181d59484dc534a31e6373c693ad99e453e4",
+      "schema_ref": null,
+      "written_at": "2026-12-01T22:22:07Z",
+      "written_by": "AGENT_01"
+    },
+    {
+      "artifact_name": "job-20261201-2pb2ej.validated-book.json",
+      "stage": "validate",
+      "drive_file_id": "localfs:6b51c5bd0491a68c27194813",
+      "sha256": "4544c72d190b2676d294c9effec65ba2e2391e24d680d66ade59ed0e55b05887",
+      "schema_ref": "https://book-factory.local/schemas/validated-book.schema.json",
+      "written_at": "2026-12-01T22:22:07Z",
+      "written_by": "AGENT_02"
+    },
+    {
+      "artifact_name": "job-20261201-2pb2ej.validate.complete.json",
+      "stage": "validate",
+      "drive_file_id": "localfs:c0343a8c79e40882c36a3134",
+      "sha256": "62c6db152d3ddd6b5686df11ce2860e18a75a7810b5ddd19b839e2ea68b0198e",
+      "schema_ref": null,
+      "written_at": "2026-12-01T22:22:07Z",
+      "written_by": "AGENT_02"
+    },
+    {
+      "artifact_name": "job-20261201-2pb2ej.composed-manifest.json",
+      "stage": "compose",
+      "drive_file_id": "localfs:fe21ac7352c6e32df3b08d5f",
+      "sha256": "7e9c2309f2b67ecedf25ac0cf4b2c06aca97cf7e43b34931c4a54f3d1ffd3f0b",
+      "schema_ref": null,
+      "written_at": "2026-12-01T22:22:07Z",
+      "written_by": "AGENT_03"
+    },
+    {
+      "artifact_name": "job-20261201-2pb2ej.compose.complete.json",
+      "stage": "compose",
+      "drive_file_id": "localfs:772de34be1dc63352b95b8ea",
+      "sha256": "a4f76af324e0b58afb41f5156851fabc5f32a0b5054704f80e03d27ba702edfa",
+      "schema_ref": null,
+      "written_at": "2026-12-01T22:22:07Z",
+      "written_by": "AGENT_03"
+    },
+    {
+      "artifact_name": "job-20261201-2pb2ej.full-colour.pdf",
+      "stage": "render",
+      "drive_file_id": "localfs:5db75dc82d2a532b5bcce214",
+      "sha256": "c877dbde9a1f13460442562d24d7607ab437ad17063ea644089e749983108832",
+      "schema_ref": null,
+      "written_at": "2026-12-01T22:22:09Z",
+      "written_by": "AGENT_04"
+    },
+    {
+      "artifact_name": "job-20261201-2pb2ej.ink-saving.pdf",
+      "stage": "render",
+      "drive_file_id": "localfs:f853dd7f82ddb906b46bab44",
+      "sha256": "c654aadf59f4ab049abc82a29ca21e55033a8995301bf6fd0c633149dca61ca2",
+      "schema_ref": null,
+      "written_at": "2026-12-01T22:22:09Z",
+      "written_by": "AGENT_04"
+    },
+    {
+      "artifact_name": "job-20261201-2pb2ej.render-manifest.json",
+      "stage": "render",
+      "drive_file_id": "localfs:40c5fc1afd01fd66eff897a2",
+      "sha256": "b5605bfa58703d3864f23df7155862617aa777d0a0113e3509db09b4548f618a",
+      "schema_ref": null,
+      "written_at": "2026-12-01T22:22:09Z",
+      "written_by": "AGENT_04"
+    },
+    {
+      "artifact_name": "job-20261201-2pb2ej.render.complete.json",
+      "stage": "render",
+      "drive_file_id": "localfs:e8a306aa74fe33e22aa9d891",
+      "sha256": "7b4e5c893558c5dccb2b2d1e4e07956241a90834bdaf759e50df288a4711da29",
+      "schema_ref": null,
+      "written_at": "2026-12-01T22:22:09Z",
+      "written_by": "AGENT_04"
+    },
+    {
+      "artifact_name": "job-20261201-2pb2ej.qa-report.json",
+      "stage": "qa",
+      "drive_file_id": "localfs:9c9f08154eed359d68e8ec80",
+      "sha256": "8c8e847831778f6decf65673d825b0d537300d11222490ade3e78ded3c5904db",
+      "schema_ref": "https://book-factory.local/schemas/qa-report.schema.json",
+      "written_at": "2026-12-01T22:22:12Z",
+      "written_by": "AGENT_06"
+    },
+    {
+      "artifact_name": "job-20261201-2pb2ej.qa.complete.json",
+      "stage": "qa",
+      "drive_file_id": "localfs:0ea539bb310ab7ca783a661f",
+      "sha256": "789c802846bc160d58de44b4050b1789d7abbaf60fa040a09f5c948acc262092",
+      "schema_ref": null,
+      "written_at": "2026-12-01T22:22:12Z",
+      "written_by": "AGENT_06"
+    },
+    {
+      "artifact_name": "job-20261201-2pb2ej.composed-manifest.json",
+      "stage": "compose",
+      "drive_file_id": "localfs:fe21ac7352c6e32df3b08d5f",
+      "sha256": "7526bd70537eac0c3cd2db16b7fe5655b805cb20dff5233b7f723e9994c3c3d0",
+      "schema_ref": null,
+      "written_at": "2026-12-01T22:22:13Z",
+      "written_by": "AGENT_03"
+    },
+    {
+      "artifact_name": "job-20261201-2pb2ej.compose.complete.json",
+      "stage": "compose",
+      "drive_file_id": "localfs:772de34be1dc63352b95b8ea",
+      "sha256": "dce632f42da01e3dd5ef8cddcc21f376958d32a587f36b918264651b2f533798",
+      "schema_ref": null,
+      "written_at": "2026-12-01T22:22:13Z",
+      "written_by": "AGENT_03"
+    },
+    {
+      "artifact_name": "job-20261201-2pb2ej.full-colour.pdf",
+      "stage": "render",
+      "drive_file_id": "localfs:5db75dc82d2a532b5bcce214",
+      "sha256": "0cd0f1332c4e5515620b9702f569655ef5274d4d31b5c28078b38729f363b3aa",
+      "schema_ref": null,
+      "written_at": "2026-12-01T22:22:14Z",
+      "written_by": "AGENT_04"
+    },
+    {
+      "artifact_name": "job-20261201-2pb2ej.ink-saving.pdf",
+      "stage": "render",
+      "drive_file_id": "localfs:f853dd7f82ddb906b46bab44",
+      "sha256": "8d1ab0f81b6b1437dc397247bc8435b07cb3d571abf14499473bdc42222265c7",
+      "schema_ref": null,
+      "written_at": "2026-12-01T22:22:14Z",
+      "written_by": "AGENT_04"
+    },
+    {
+      "artifact_name": "job-20261201-2pb2ej.render-manifest.json",
+      "stage": "render",
+      "drive_file_id": "localfs:40c5fc1afd01fd66eff897a2",
+      "sha256": "745ca43a26e8aa0f1557cf1cdf95cc81ba3f02c3b8503d36eeef17ba19f15865",
+      "schema_ref": null,
+      "written_at": "2026-12-01T22:22:14Z",
+      "written_by": "AGENT_04"
+    },
+    {
+      "artifact_name": "job-20261201-2pb2ej.render.complete.json",
+      "stage": "render",
+      "drive_file_id": "localfs:e8a306aa74fe33e22aa9d891",
+      "sha256": "c16b3e1640214126550f686d61cb8c1a09d2b05745789f19af6ae3b03b28e54b",
+      "schema_ref": null,
+      "written_at": "2026-12-01T22:22:14Z",
+      "written_by": "AGENT_04"
+    },
+    {
+      "artifact_name": "job-20261201-2pb2ej.qa-report.json",
+      "stage": "qa",
+      "drive_file_id": "localfs:9c9f08154eed359d68e8ec80",
+      "sha256": "316bbb811d852e18fe96d894daaca7a30fec31a93451cd3ad1e321a64180e5c1",
+      "schema_ref": "https://book-factory.local/schemas/qa-report.schema.json",
+      "written_at": "2026-12-01T22:22:17Z",
+      "written_by": "AGENT_06"
+    },
+    {
+      "artifact_name": "job-20261201-2pb2ej.qa.complete.json",
+      "stage": "qa",
+      "drive_file_id": "localfs:0ea539bb310ab7ca783a661f",
+      "sha256": "61bd2537149dcf4170cfb16e06f5d75b121de374d79b47f0a053cad3c9c5d1a1",
+      "schema_ref": null,
+      "written_at": "2026-12-01T22:22:17Z",
+      "written_by": "AGENT_06"
+    },
+    {
+      "artifact_name": "job-20261201-2pb2ej/job-20261201-2pb2ej.full-colour.pdf",
+      "stage": "publish",
+      "drive_file_id": "localfs:1327468e16d5934e9b488f2f",
+      "sha256": "0cd0f1332c4e5515620b9702f569655ef5274d4d31b5c28078b38729f363b3aa",
+      "schema_ref": null,
+      "written_at": "2026-12-01T22:22:18Z",
+      "written_by": "AGENT_05"
+    },
+    {
+      "artifact_name": "job-20261201-2pb2ej/job-20261201-2pb2ej.ink-saving.pdf",
+      "stage": "publish",
+      "drive_file_id": "localfs:ca0ade7d6dd5842fc637cfb5",
+      "sha256": "8d1ab0f81b6b1437dc397247bc8435b07cb3d571abf14499473bdc42222265c7",
+      "schema_ref": null,
+      "written_at": "2026-12-01T22:22:18Z",
+      "written_by": "AGENT_05"
+    },
+    {
+      "artifact_name": "job-20261201-2pb2ej/job-20261201-2pb2ej.qa-report.json",
+      "stage": "publish",
+      "drive_file_id": "localfs:90249e89ef7b50aecc5e4069",
+      "sha256": "316bbb811d852e18fe96d894daaca7a30fec31a93451cd3ad1e321a64180e5c1",
+      "schema_ref": "https://book-factory.local/schemas/qa-report.schema.json",
+      "written_at": "2026-12-01T22:22:18Z",
+      "written_by": "AGENT_05"
+    },
+    {
+      "artifact_name": "job-20261201-2pb2ej/job-20261201-2pb2ej.validated-book.json",
+      "stage": "publish",
+      "drive_file_id": "localfs:de2ca4b58284444cdb6b6088",
+      "sha256": "4544c72d190b2676d294c9effec65ba2e2391e24d680d66ade59ed0e55b05887",
+      "schema_ref": "https://book-factory.local/schemas/validated-book.schema.json",
+      "written_at": "2026-12-01T22:22:18Z",
+      "written_by": "AGENT_05"
+    },
+    {
+      "artifact_name": "job-20261201-2pb2ej/job-20261201-2pb2ej.raw-extracted.json",
+      "stage": "publish",
+      "drive_file_id": "localfs:c16f005b917ed9a9c1f55008",
+      "sha256": "05506368183752b4d6eda7bc2e164f0e3ca83f3f12c7dcda71f6621548394d97",
+      "schema_ref": "https://book-factory.local/schemas/raw-extracted.schema.json",
+      "written_at": "2026-12-01T22:22:18Z",
+      "written_by": "AGENT_05"
+    },
+    {
+      "artifact_name": "job-20261201-2pb2ej/job-20261201-2pb2ej.source-manifest.json",
+      "stage": "publish",
+      "drive_file_id": "localfs:267b3c745a27d95f73fd608c",
+      "sha256": "457a8f1f6f6c4b47211c39343d67180f9383a8816b46287c7876b90b62babb11",
+      "schema_ref": null,
+      "written_at": "2026-12-01T22:22:18Z",
+      "written_by": "AGENT_05"
+    },
+    {
+      "artifact_name": "job-20261201-2pb2ej/job-20261201-2pb2ej.composed-manifest.json",
+      "stage": "publish",
+      "drive_file_id": "localfs:b852c552d37c254b8e6dc3bc",
+      "sha256": "7526bd70537eac0c3cd2db16b7fe5655b805cb20dff5233b7f723e9994c3c3d0",
+      "schema_ref": null,
+      "written_at": "2026-12-01T22:22:18Z",
+      "written_by": "AGENT_05"
+    },
+    {
+      "artifact_name": "job-20261201-2pb2ej/job-20261201-2pb2ej.render-manifest.json",
+      "stage": "publish",
+      "drive_file_id": "localfs:b819b10e2e2190f102018653",
+      "sha256": "745ca43a26e8aa0f1557cf1cdf95cc81ba3f02c3b8503d36eeef17ba19f15865",
+      "schema_ref": null,
+      "written_at": "2026-12-01T22:22:18Z",
+      "written_by": "AGENT_05"
+    },
+    {
+      "artifact_name": "job-20261201-2pb2ej/job-20261201-2pb2ej.sample.pdf",
+      "stage": "publish",
+      "drive_file_id": "localfs:35510f0f416c17461215c4c0",
+      "sha256": "0fdf4180c02577642dc76c32033c8676d2d94e9f16edf8e29c5ddd0c3dc4f138",
+      "schema_ref": null,
+      "written_at": "2026-12-01T22:22:18Z",
+      "written_by": "AGENT_05"
+    },
+    {
+      "artifact_name": "job-20261201-2pb2ej/job-20261201-2pb2ej.book-metadata.json",
+      "stage": "publish",
+      "drive_file_id": "localfs:bc65c40cc335f41bd301000c",
+      "sha256": "87e0cc52d3cf42557899cdf7090792a7c17c57bc5b2f55f23197e10635cf31e1",
+      "schema_ref": null,
+      "written_at": "2026-12-01T22:22:18Z",
+      "written_by": "AGENT_05"
+    },
+    {
+      "artifact_name": "job-20261201-2pb2ej/job-20261201-2pb2ej.release.json",
+      "stage": "publish",
+      "drive_file_id": "localfs:69093633e98d5e3e9875953b",
+      "sha256": "dde2131a2a83de1d352f448872c3d1ab064854164e56a9bd61cdae63e1a4ed61",
+      "schema_ref": null,
+      "written_at": "2026-12-01T22:22:18Z",
+      "written_by": "AGENT_05"
+    },
+    {
+      "artifact_name": "job-20261201-2pb2ej.publish.complete.json",
+      "stage": "publish",
+      "drive_file_id": "localfs:fa46205d727bc07515b1d13c",
+      "sha256": "f8f292a5ae9f6f9cf0e3678a720323dcafaec30d42e23f72acc553556f3b9b1c",
+      "schema_ref": null,
+      "written_at": "2026-12-01T22:22:18Z",
+      "written_by": "AGENT_05"
+    }
+  ],
+  "versions": {
+    "dataset_hash": "9ae1f244902f4fa8a1119f17563d719c67ce5aa60f4fd67f659faa1c62e03ce4",
+    "theme_pack_id": "theme-e2e-specimen",
+    "theme_pack_version": "1.0.0",
+    "theme_hash": "67f010a664592338613c3f76462749b40acfef4752df4db796f14d066775781a",
+    "composed_hash": "3cd96204f38d1cb09af0bf6dc971fa55011a858382a598d664d8cbb016e881fb",
+    "rendered_hash": {
+      "full-colour": "0cd0f1332c4e5515620b9702f569655ef5274d4d31b5c28078b38729f363b3aa",
+      "ink-saving": "8d1ab0f81b6b1437dc397247bc8435b07cb3d571abf14499473bdc42222265c7"
+    }
+  },
+  "lock": null,
+  "retries": {
+    "extract": {
+      "count": 0,
+      "max_attempts": 3,
+      "last_error_code": null,
+      "last_error_at": "2026-12-01T22:22:07Z"
+    },
+    "validate": {
+      "count": 0,
+      "max_attempts": 3,
+      "last_error_code": null,
+      "last_error_at": "2026-12-01T22:22:07Z"
+    },
+    "compose": {
+      "count": 1,
+      "max_attempts": 3,
+      "last_error_code": null,
+      "last_error_at": "2026-12-01T22:22:07Z"
+    },
+    "render": {
+      "count": 0,
+      "max_attempts": 3,
+      "last_error_code": null,
+      "last_error_at": "2026-12-01T22:22:07Z"
+    },
+    "qa": {
+      "count": 0,
+      "max_attempts": 3,
+      "last_error_code": null,
+      "last_error_at": "2026-12-01T22:22:07Z"
+    }
+  },
+  "qa": {
+    "gate_status": "PASS",
+    "report_artifact": "job-20261201-2pb2ej.qa-report.json",
+    "checked_at": "2026-12-01T22:22:17Z"
+  },
+  "history": [
+    {
+      "at": "2026-12-01T22:22:07Z",
+      "actor": "AGENT_05",
+      "to_state": "CREATED",
+      "note": "minted from 01_INBOX_RAW/upload-grade3-fractions-draft2-2026-12-01; request fingerprint e6e98b882fe69e5d\u2026; schema mode compat[S-02]"
+    },
+    {
+      "at": "2026-12-01T22:22:07Z",
+      "actor": "AGENT_05",
+      "from_state": "CREATED",
+      "to_state": "QUEUED_EXTRACT",
+      "note": "[job_folder_sealed] job folder 01_INBOX_RAW/upload-grade3-fractions-draft2-2026-12-01 sealed (2 source file(s)); announced to AGENT_01"
+    },
+    {
+      "at": "2026-12-01T22:22:07Z",
+      "actor": "AGENT_01",
+      "from_state": "QUEUED_EXTRACT",
+      "to_state": "EXTRACTING",
+      "note": "[lease_acquired] lease granted to AGENT_01 until 2026-12-01T22:37:07Z (token cbf7e6\u2026)"
+    },
+    {
+      "at": "2026-12-01T22:22:07Z",
+      "actor": "AGENT_01",
+      "to_state": "EXTRACTING",
+      "note": "[reference-workers@1.0.0] 95 blocks from 3 file(s) (heading:20 paragraph:33 list_item:31 table:3 image:1 caption:3 quote:4); dataset_hash 9ae1f244902f\u2026"
+    },
+    {
+      "at": "2026-12-01T22:22:07Z",
+      "actor": "AGENT_01",
+      "from_state": "EXTRACTING",
+      "to_state": "EXTRACTED",
+      "note": "[stage_sentinel_written] extract sentinel verified (3 artifact(s) sha256-checked); dataset_hash 9ae1f244902f\u2026 matches intake"
+    },
+    {
+      "at": "2026-12-01T22:22:07Z",
+      "actor": "AGENT_05",
+      "from_state": "EXTRACTED",
+      "to_state": "QUEUED_VALIDATE",
+      "note": "[handoff] extract sentinel present"
+    },
+    {
+      "at": "2026-12-01T22:22:07Z",
+      "actor": "AGENT_02",
+      "from_state": "QUEUED_VALIDATE",
+      "to_state": "VALIDATING",
+      "note": "[lease_acquired] lease granted to AGENT_02 until 2026-12-01T22:37:07Z (token f6629a\u2026)"
+    },
+    {
+      "at": "2026-12-01T22:22:07Z",
+      "actor": "AGENT_02",
+      "to_state": "VALIDATING",
+      "note": "[reference-workers@1.0.0] 5 chapters / 9 sections / 40 blocks / 6 exercises (6 keys resolved) / 3 cues; theme theme-e2e-specimen; schema compat[S-02]"
+    },
+    {
+      "at": "2026-12-01T22:22:07Z",
+      "actor": "AGENT_02",
+      "from_state": "VALIDATING",
+      "to_state": "VALIDATED",
+      "note": "[stage_sentinel_written] validate sentinel verified (1 artifact(s) sha256-checked); lineage verified; theme theme-e2e-specimen@1.0.0"
+    },
+    {
+      "at": "2026-12-01T22:22:07Z",
+      "actor": "AGENT_05",
+      "from_state": "VALIDATED",
+      "to_state": "QUEUED_COMPOSE",
+      "note": "[handoff] validate sentinel present; theme theme-e2e-specimen@1.0.0 resolved (theme_hash 67f010a66459\u2026)"
+    },
+    {
+      "at": "2026-12-01T22:22:07Z",
+      "actor": "AGENT_03",
+      "from_state": "QUEUED_COMPOSE",
+      "to_state": "COMPOSING",
+      "note": "[lease_acquired] lease granted to AGENT_03 until 2026-12-01T22:37:07Z (token a971a5\u2026)"
+    },
+    {
+      "at": "2026-12-01T22:22:07Z",
+      "actor": "AGENT_03",
+      "to_state": "COMPOSING",
+      "note": "[reference-workers@1.0.0] bundle 12 files, composed_hash 432aa4c56abd\u2026, est. 16 pp, patches [T-01,T-02,T-03,T-04,T-06,T-07,T-08,T-09,T-10], overrides {}, 0 warning(s)"
+    },
+    {
+      "at": "2026-12-01T22:22:07Z",
+      "actor": "AGENT_03",
+      "from_state": "COMPOSING",
+      "to_state": "COMPOSED",
+      "note": "[stage_sentinel_written] compose sentinel verified (13 artifact(s) sha256-checked); composed_hash 432aa4c56abd\u2026 over 12 bundle files"
+    },
+    {
+      "at": "2026-12-01T22:22:07Z",
+      "actor": "AGENT_05",
+      "from_state": "COMPOSED",
+      "to_state": "QUEUED_RENDER",
+      "note": "[handoff] compose sentinel present; composed_hash 432aa4c56abd\u2026"
+    },
+    {
+      "at": "2026-12-01T22:22:07Z",
+      "actor": "AGENT_04",
+      "from_state": "QUEUED_RENDER",
+      "to_state": "RENDERING",
+      "note": "[lease_acquired] lease granted to AGENT_04 until 2026-12-01T22:37:07Z (token b846ce\u2026)"
+    },
+    {
+      "at": "2026-12-01T22:22:09Z",
+      "actor": "AGENT_04",
+      "to_state": "RENDERING",
+      "note": "[reference-workers@1.0.0] rendered 17 pp x 2 editions (Paged.js 0.4.3); fix iterations 2; overflow observed on 6 page(s) (left to AGENT_06)"
+    },
+    {
+      "at": "2026-12-01T22:22:09Z",
+      "actor": "AGENT_04",
+      "from_state": "RENDERING",
+      "to_state": "RENDERED",
+      "note": "[stage_sentinel_written] render sentinel verified (3 artifact(s) sha256-checked); rendered_hash full-colour c877dbde9a1f\u2026, ink-saving c654aadf59f4\u2026"
+    },
+    {
+      "at": "2026-12-01T22:22:09Z",
+      "actor": "AGENT_05",
+      "from_state": "RENDERED",
+      "to_state": "QUEUED_QA",
+      "note": "[handoff] render sentinel present"
+    },
+    {
+      "at": "2026-12-01T22:22:09Z",
+      "actor": "AGENT_06",
+      "from_state": "QUEUED_QA",
+      "to_state": "QA_RUNNING",
+      "note": "[lease_acquired] lease granted to AGENT_06 until 2026-12-01T22:37:09Z (token cb8809\u2026)"
+    },
+    {
+      "at": "2026-12-01T22:22:12Z",
+      "actor": "AGENT_06",
+      "to_state": "QA_RUNNING",
+      "note": "QA battery complete on full-colour(17p) + ink-saving(17p): gate FAIL_RETRYABLE, 3 blocker(s), 1 warning(s), profile standard"
+    },
+    {
+      "at": "2026-12-01T22:22:12Z",
+      "actor": "AGENT_06",
+      "from_state": "QA_RUNNING",
+      "to_state": "QA_FAILED_RETRYABLE",
+      "note": "[gate_verdict] gate FAIL_RETRYABLE: 3 blocker(s) [QAC-003, QAC-004], 1 warning(s); report sha256 8c8e84783177\u2026"
+    },
+    {
+      "at": "2026-12-01T22:22:12Z",
+      "actor": "AGENT_05",
+      "from_state": "QA_FAILED_RETRYABLE",
+      "to_state": "QUEUED_COMPOSE",
+      "note": "[blockers_routed] QA blockers routed to AGENT_03 (remediation attempt 1): QAC-003 figure_max_width_mm -> 101 (raises effective DPI to >= 300); QAC-004 overflow_wrap -> anywhere (long tokens wrap inside the content box); QAC-004 table_font_scale -> 0.9; QAC-004 figures/tables constrained to 100% of the content box"
+    },
+    {
+      "at": "2026-12-01T22:22:13Z",
+      "actor": "AGENT_03",
+      "from_state": "QUEUED_COMPOSE",
+      "to_state": "COMPOSING",
+      "note": "[lease_acquired] lease granted to AGENT_03 until 2026-12-01T22:37:13Z (token 2454ea\u2026)"
+    },
+    {
+      "at": "2026-12-01T22:22:13Z",
+      "actor": "AGENT_03",
+      "to_state": "COMPOSING",
+      "note": "[reference-workers@1.0.0] bundle 12 files, composed_hash 3cd96204f38d\u2026, est. 16 pp, patches [T-01,T-02,T-03,T-04,T-06,T-07,T-08,T-09,T-10], overrides {\"figure_max_width_mm\":101,\"overflow_wrap\":\"anywhere\",\"table_font_scale\":0.9,\"figure_max_width_pct\":100}, 0 warning(s)"
+    },
+    {
+      "at": "2026-12-01T22:22:13Z",
+      "actor": "AGENT_03",
+      "from_state": "COMPOSING",
+      "to_state": "COMPOSED",
+      "note": "[stage_sentinel_written] compose sentinel verified (13 artifact(s) sha256-checked); composed_hash 3cd96204f38d\u2026 over 12 bundle files"
+    },
+    {
+      "at": "2026-12-01T22:22:13Z",
+      "actor": "AGENT_05",
+      "from_state": "COMPOSED",
+      "to_state": "QUEUED_RENDER",
+      "note": "[handoff] compose sentinel present; composed_hash 3cd96204f38d\u2026"
+    },
+    {
+      "at": "2026-12-01T22:22:13Z",
+      "actor": "AGENT_04",
+      "from_state": "QUEUED_RENDER",
+      "to_state": "RENDERING",
+      "note": "[lease_acquired] lease granted to AGENT_04 until 2026-12-01T22:37:13Z (token 763b50\u2026)"
+    },
+    {
+      "at": "2026-12-01T22:22:14Z",
+      "actor": "AGENT_04",
+      "to_state": "RENDERING",
+      "note": "[reference-workers@1.0.0] rendered 16 pp x 2 editions (Paged.js 0.4.3); fix iterations 2; overflow observed on 6 page(s) (left to AGENT_06)"
+    },
+    {
+      "at": "2026-12-01T22:22:14Z",
+      "actor": "AGENT_04",
+      "from_state": "RENDERING",
+      "to_state": "RENDERED",
+      "note": "[stage_sentinel_written] render sentinel verified (3 artifact(s) sha256-checked); rendered_hash full-colour 0cd0f1332c4e\u2026, ink-saving 8d1ab0f81b6b\u2026"
+    },
+    {
+      "at": "2026-12-01T22:22:14Z",
+      "actor": "AGENT_05",
+      "from_state": "RENDERED",
+      "to_state": "QUEUED_QA",
+      "note": "[handoff] render sentinel present"
+    },
+    {
+      "at": "2026-12-01T22:22:14Z",
+      "actor": "AGENT_06",
+      "from_state": "QUEUED_QA",
+      "to_state": "QA_RUNNING",
+      "note": "[lease_acquired] lease granted to AGENT_06 until 2026-12-01T22:37:14Z (token d7abe6\u2026)"
+    },
+    {
+      "at": "2026-12-01T22:22:17Z",
+      "actor": "AGENT_06",
+      "to_state": "QA_RUNNING",
+      "note": "QA battery complete on full-colour(16p) + ink-saving(16p): gate PASS, 0 blocker(s), 1 warning(s), profile standard"
+    },
+    {
+      "at": "2026-12-01T22:22:17Z",
+      "actor": "AGENT_06",
+      "from_state": "QA_RUNNING",
+      "to_state": "QA_PASSED",
+      "note": "[gate_verdict] gate PASS: 0 blocker(s) [-], 1 warning(s); report sha256 316bbb811d85\u2026"
+    },
+    {
+      "at": "2026-12-01T22:22:17Z",
+      "actor": "AGENT_05",
+      "from_state": "QA_PASSED",
+      "to_state": "PUBLISHING",
+      "note": "[handoff] qa sentinel present; release approved by AGENT_06 automated preflight gate at 2026-12-01T22:22:17Z"
+    },
+    {
+      "at": "2026-12-01T22:22:18Z",
+      "actor": "AGENT_05",
+      "from_state": "PUBLISHING",
+      "to_state": "PUBLISHED",
+      "note": "[publish_sentinel_written] outbox bundle complete: 11 artifacts (9 governed + 2 storefront) in 07_OUTBOX_PUBLISHED/job-20261201-2pb2ej/; publish sentinel written last; build 94bd5a7965cc2d7c\u2026"
+    },
+    {
+      "at": "2026-12-02T12:00:00Z",
+      "actor": "MASTER_ORCHESTRATOR",
+      "from_state": "PUBLISHED",
+      "to_state": "PUBLISHED",
+      "note": "[GOV-AMEND-001] Re-labelled verification release_channel from production to verification; updated release.json sha256=dde2131a2a83de1d\u2026"
+    }
+  ]
+}

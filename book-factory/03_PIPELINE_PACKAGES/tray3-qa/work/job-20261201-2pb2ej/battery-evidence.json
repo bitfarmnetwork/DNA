@@ -1,0 +1,305 @@
+{
+  "job_id": "job-20261201-2pb2ej",
+  "checked_at": "2026-12-01T22:22:17Z",
+  "qa_version": "1.0.0",
+  "tool_versions": {
+    "pdfjs": "6.5.438",
+    "chromium": "159.0.8154.6",
+    "node": "v22.23.1"
+  },
+  "theme": {
+    "id": "theme-e2e-specimen",
+    "version": "1.0.0",
+    "folder": "03_PIPELINE_PACKAGES/tray3-orchestrator/test/fixtures/theme-packs/theme-e2e-specimen",
+    "theme_hash": "67f010a664592338613c3f76462749b40acfef4752df4db796f14d066775781a"
+  },
+  "expected_geometry": {
+    "trimPreset": "A4",
+    "trimMm": {
+      "width": 210,
+      "height": 297
+    },
+    "marginsMm": {
+      "inner": 20,
+      "outer": 15,
+      "top": 25.2,
+      "bottom": 25.2
+    },
+    "marginProfile": "generous",
+    "gradeGroup": "primary-lower",
+    "groupPreset": {
+      "base_font_size_pt": 12,
+      "line_height": 1.55,
+      "paragraph_spacing_em": 0.8,
+      "heading_scale": 1.6,
+      "margin_profile": "generous"
+    },
+    "bleedMm": 3,
+    "cropMarks": false,
+    "duplex": true,
+    "trimPt": {
+      "width": 595.2755905511812,
+      "height": 841.8897637795277
+    },
+    "marginsPt": {
+      "inner": 56.69291338582678,
+      "outer": 42.51968503937008,
+      "top": 71.43307086614173,
+      "bottom": 71.43307086614173
+    },
+    "bleedPt": 8.503937007874017
+  },
+  "fonts_expected": [
+    {
+      "role": "display_font",
+      "family": "Source Serif 4",
+      "norm": "sourceserif4"
+    },
+    {
+      "role": "body_font",
+      "family": "Inter",
+      "norm": "inter"
+    }
+  ],
+  "roles": {
+    "full-colour": {
+      "cover": 1,
+      "tocPages": [
+        4
+      ]
+    },
+    "ink-saving": {
+      "cover": 1,
+      "tocPages": [
+        4
+      ]
+    }
+  },
+  "body_median_pt": {
+    "full-colour": 12,
+    "ink-saving": 12
+  },
+  "sampled": {
+    "visual": {
+      "full-colour": [
+        1,
+        4,
+        5,
+        6,
+        11,
+        16
+      ],
+      "ink-saving": [
+        1,
+        4,
+        5,
+        6,
+        11,
+        16
+      ]
+    },
+    "color": {
+      "full-colour": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "ink-saving": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ]
+    },
+    "spotChecks": {
+      "full-colour": [],
+      "ink-saving": []
+    }
+  },
+  "timings_ms": {
+    "analyze:full-colour": 198,
+    "analyze:ink-saving": 129,
+    "fonts": 1,
+    "images": 0,
+    "overflow": 2,
+    "orphan_headings": 3,
+    "blank_pages": 1,
+    "pagination": 0,
+    "hyperlinks": 2,
+    "metadata": 0,
+    "color_mode": 1265,
+    "bleed_crop": 1,
+    "visual_diff": 1184,
+    "toc_accuracy": 0
+  },
+  "gate_reason": "all checks PASS on both editions; warnings within budget",
+  "color_stats": {
+    "full-colour": [
+      {
+        "page": 1,
+        "max": 90
+      },
+      {
+        "page": 2,
+        "max": 90
+      },
+      {
+        "page": 3,
+        "max": 2
+      },
+      {
+        "page": 4,
+        "max": 90
+      },
+      {
+        "page": 5,
+        "max": 90
+      },
+      {
+        "page": 6,
+        "max": 90
+      },
+      {
+        "page": 7,
+        "max": 171
+      },
+      {
+        "page": 8,
+        "max": 168
+      },
+      {
+        "page": 9,
+        "max": 85
+      },
+      {
+        "page": 10,
+        "max": 90
+      },
+      {
+        "page": 11,
+        "max": 171
+      },
+      {
+        "page": 12,
+        "max": 90
+      },
+      {
+        "page": 13,
+        "max": 90
+      },
+      {
+        "page": 14,
+        "max": 171
+      },
+      {
+        "page": 15,
+        "max": 90
+      },
+      {
+        "page": 16,
+        "max": 90
+      }
+    ],
+    "ink-saving": [
+      {
+        "page": 1,
+        "max": 0
+      },
+      {
+        "page": 2,
+        "max": 0
+      },
+      {
+        "page": 3,
+        "max": 0
+      },
+      {
+        "page": 4,
+        "max": 0
+      },
+      {
+        "page": 5,
+        "max": 0
+      },
+      {
+        "page": 6,
+        "max": 0
+      },
+      {
+        "page": 7,
+        "max": 0
+      },
+      {
+        "page": 8,
+        "max": 0
+      },
+      {
+        "page": 9,
+        "max": 0
+      },
+      {
+        "page": 10,
+        "max": 0
+      },
+      {
+        "page": 11,
+        "max": 0
+      },
+      {
+        "page": 12,
+        "max": 0
+      },
+      {
+        "page": 13,
+        "max": 0
+      },
+      {
+        "page": 14,
+        "max": 0
+      },
+      {
+        "page": 15,
+        "max": 0
+      },
+      {
+        "page": 16,
+        "max": 0
+      }
+    ]
+  },
+  "links": {
+    "full-colour": {
+      "internal": 14,
+      "external": 0
+    },
+    "ink-saving": {
+      "internal": 14,
+      "external": 0
+    }
+  }
+}

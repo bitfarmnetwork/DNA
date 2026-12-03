@@ -1,0 +1,317 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://book-factory.local/schemas/theme-pack.schema.json",
+  "title": "Theme Pack Contract",
+  "description": "Schema for Theme Pack configuration. Root document validates every `theme.json`. `$defs/character_manifest_sheet` validates every `character-manifest.json` (the Master Character Library Sheet). Draft 2020-12; strict.",
+  "type": "object",
+  "required": ["schema_version", "theme_id", "theme_name", "version", "target_group", "target_group_presets", "typography", "colors", "print", "editions", "character_library"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": { "const": "1.0.0" },
+    "theme_id": { "type": "string", "pattern": "^theme-[a-z0-9-]+$" },
+    "theme_name": { "type": "string", "minLength": 1, "maxLength": 120 },
+    "version": { "type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$" },
+    "description": { "type": "string", "maxLength": 1000 },
+    "target_group": {
+      "enum": ["preschool", "primary-lower", "primary-upper", "general"],
+      "description": "Default preset applied when a book does not override the grade group."
+    },
+    "target_group_presets": {
+      "type": "object",
+      "required": ["preschool", "primary-lower", "primary-upper", "general"],
+      "additionalProperties": false,
+      "patternProperties": {
+        "^(preschool|primary-lower|primary-upper|general)$": { "$ref": "#/$defs/group_preset" }
+      }
+    },
+    "typography": {
+      "type": "object",
+      "required": ["display_font", "body_font", "mono_font", "base_font_size_pt", "line_height", "heading_scale_ratio", "paragraph_spacing_em"],
+      "additionalProperties": false,
+      "properties": {
+        "display_font": { "$ref": "#/$defs/font_spec" },
+        "body_font": { "$ref": "#/$defs/font_spec" },
+        "mono_font": { "$ref": "#/$defs/font_spec" },
+        "base_font_size_pt": { "type": "number", "exclusiveMinimum": 6, "maximum": 24 },
+        "line_height": { "type": "number", "exclusiveMinimum": 1, "maximum": 2.5 },
+        "heading_scale_ratio": { "type": "number", "exclusiveMinimum": 1, "maximum": 2.5 },
+        "paragraph_spacing_em": { "type": "number", "minimum": 0, "maximum": 2 }
+      }
+    },
+    "colors": {
+      "type": "object",
+      "required": ["primary", "secondary", "accent", "surface", "ink", "ink_saving_mapping"],
+      "additionalProperties": false,
+      "properties": {
+        "primary": { "$ref": "#/$defs/color_token" },
+        "secondary": { "$ref": "#/$defs/color_token" },
+        "accent": { "$ref": "#/$defs/color_token" },
+        "surface": { "$ref": "#/$defs/color_token" },
+        "ink": { "$ref": "#/$defs/color_token" },
+        "ink_saving_mapping": {
+          "type": "object",
+          "required": ["primary", "secondary", "accent", "surface", "ink"],
+          "additionalProperties": false,
+          "patternProperties": {
+            "^(primary|secondary|accent|surface|ink)$": { "$ref": "#/$defs/ink_saving_rule" }
+          },
+          "description": "Automatic per-token mapping applied when AGENT_03 composes the ink-saving edition. Strategies: grayscale = desaturate to target grey; outline = stroke-only rendering; solid_black = flatten to pure black; drop = remove fill entirely; identity = keep value (used for black ink)."
+        }
+      }
+    },
+    "print": {
+      "type": "object",
+      "required": ["default_trim", "trims", "margins", "bleed_mm", "crop_marks", "duplex"],
+      "additionalProperties": false,
+      "properties": {
+        "default_trim": { "enum": ["A4", "A5", "Letter", "Custom"] },
+        "trims": {
+          "type": "object",
+          "required": ["A4", "A5", "Letter"],
+          "additionalProperties": false,
+          "properties": {
+            "A4": { "$ref": "#/$defs/trim" },
+            "A5": { "$ref": "#/$defs/trim" },
+            "Letter": { "$ref": "#/$defs/trim" },
+            "Custom": { "oneOf": [{ "$ref": "#/$defs/trim" }, { "type": "null" }] }
+          }
+        },
+        "margins": {
+          "type": "object",
+          "required": ["inner_mm", "outer_mm", "top_mm", "bottom_mm"],
+          "additionalProperties": false,
+          "properties": {
+            "inner_mm": { "type": "number", "minimum": 12, "maximum": 40 },
+            "outer_mm": { "type": "number", "minimum": 10, "maximum": 40 },
+            "top_mm": { "type": "number", "minimum": 10, "maximum": 40 },
+            "bottom_mm": { "type": "number", "minimum": 10, "maximum": 40 }
+          }
+        },
+        "bleed_mm": { "type": "number", "minimum": 0, "maximum": 5, "description": "Standard 3 mm; 0 for digital-only proofs." },
+        "crop_marks": { "type": "boolean" },
+        "duplex": { "type": "boolean", "description": "True = mirror margins for inner/outer on left/right pages." }
+      }
+    },
+    "editions": {
+      "type": "object",
+      "required": ["full_colour", "ink_saving"],
+      "additionalProperties": false,
+      "properties": {
+        "full_colour": {
+          "type": "object",
+          "required": ["stylesheet", "color_mode"],
+          "additionalProperties": false,
+          "properties": {
+            "stylesheet": { "type": "string", "const": "editions/full-colour.css" },
+            "color_mode": { "const": "rgb-full" }
+          }
+        },
+        "ink_saving": {
+          "type": "object",
+          "required": ["stylesheet", "color_mode"],
+          "additionalProperties": false,
+          "properties": {
+            "stylesheet": { "type": "string", "const": "editions/ink-saving.css" },
+            "color_mode": { "const": "grayscale" },
+            "character_rendering": { "enum": ["outline", "grayscale", "omit"], "description": "How character art is treated in the ink-saving edition." }
+          }
+        }
+      }
+    },
+    "character_library": {
+      "type": "object",
+      "required": ["happy", "thinking", "celebrating", "explaining", "warning", "badge_star"],
+      "additionalProperties": { "$ref": "#/$defs/character_asset" },
+      "patternProperties": {
+        "^(happy|thinking|celebrating|explaining|warning|badge_star)$": { "$ref": "#/$defs/character_asset" }
+      },
+      "description": "Strict dictionary of standardized emotion/action cues mapped to relative asset paths and bounding dimensions. The six standardized cues are mandatory; additional cues must conform to the same asset shape."
+    }
+  },
+  "$defs": {
+    "hex_color": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" },
+    "font_spec": {
+      "type": "object",
+      "required": ["family", "fallback_stack", "embed"],
+      "additionalProperties": false,
+      "properties": {
+        "family": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "fallback_stack": { "type": "string", "minLength": 1, "maxLength": 200, "description": "CSS fallback list used when the font file is absent." },
+        "weight": { "type": ["integer", "null"], "minimum": 100, "maximum": 900 },
+        "style": { "enum": ["normal", "italic", null] },
+        "embed": { "type": "boolean", "description": "true = AGENT_04 must embed the font file; missing file is a render failure, not a silent fallback." },
+        "license": { "type": ["string", "null"], "maxLength": 200, "description": "License identifier, e.g. 'SIL OFL 1.1'. Required when embed = true." },
+        "drive_file_id": { "type": ["string", "null"], "description": "Drive File ID of the woff2/ttf asset when uploaded; null in the template." }
+      }
+    },
+    "color_token": {
+      "type": "object",
+      "required": ["hex", "usage"],
+      "additionalProperties": false,
+      "properties": {
+        "hex": { "$ref": "#/$defs/hex_color" },
+        "usage": { "type": "string", "minLength": 1, "maxLength": 200 }
+      }
+    },
+    "ink_saving_rule": {
+      "type": "object",
+      "required": ["strategy", "target_hex"],
+      "additionalProperties": false,
+      "properties": {
+        "strategy": { "enum": ["grayscale", "outline", "solid_black", "drop", "identity"] },
+        "target_hex": { "oneOf": [{ "$ref": "#/$defs/hex_color" }, { "type": "null" }], "description": "Replacement value; null only valid with strategy = drop." },
+        "line_weight_pt": { "type": ["number", "null"], "exclusiveMinimum": 0, "maximum": 2, "description": "Stroke width for strategy = outline." },
+        "notes": { "type": ["string", "null"], "maxLength": 300 }
+      }
+    },
+    "trim": {
+      "type": "object",
+      "required": ["width_mm", "height_mm"],
+      "additionalProperties": false,
+      "properties": {
+        "width_mm": { "type": "number", "exclusiveMinimum": 0, "maximum": 500 },
+        "height_mm": { "type": "number", "exclusiveMinimum": 0, "maximum": 500 }
+      }
+    },
+    "group_preset": {
+      "type": "object",
+      "required": ["base_font_size_pt", "line_height", "paragraph_spacing_em", "heading_scale", "margin_profile"],
+      "additionalProperties": false,
+      "properties": {
+        "base_font_size_pt": { "type": "number", "exclusiveMinimum": 6, "maximum": 24 },
+        "line_height": { "type": "number", "exclusiveMinimum": 1, "maximum": 2.5 },
+        "paragraph_spacing_em": { "type": "number", "minimum": 0, "maximum": 2 },
+        "heading_scale": { "type": "number", "exclusiveMinimum": 1, "maximum": 2.5 },
+        "margin_profile": { "enum": ["generous", "standard", "compact"], "description": "generous multiplies top/bottom margins by 1.4, standard by 1.0, compact by 0.85." }
+      }
+    },
+    "character_asset": {
+      "type": "object",
+      "required": ["asset_path", "format", "width_px", "height_px"],
+      "additionalProperties": false,
+      "properties": {
+        "asset_path": { "type": "string", "pattern": "^characters\\/[A-Za-z0-9._@-]+\\.(svg|png)$", "description": "Theme Pack-relative path to SVG or transparent PNG." },
+        "format": { "enum": ["svg", "png"] },
+        "width_px": { "type": "integer", "exclusiveMinimum": 0, "maximum": 4096, "description": "Intrinsic canvas width." },
+        "height_px": { "type": "integer", "exclusiveMinimum": 0, "maximum": 4096, "description": "Intrinsic canvas height." },
+        "bounding_box": {
+          "type": ["object", "null"],
+          "description": "Tight ink bounding box inside the canvas, for consistent optical sizing.",
+          "required": ["x", "y", "width", "height"],
+          "additionalProperties": false,
+          "properties": {
+            "x": { "type": "integer", "minimum": 0 },
+            "y": { "type": "integer", "minimum": 0 },
+            "width": { "type": "integer", "exclusiveMinimum": 0 },
+            "height": { "type": "integer", "exclusiveMinimum": 0 }
+          }
+        },
+        "description": { "type": ["string", "null"], "maxLength": 300 }
+      }
+    },
+    "character_manifest_sheet": {
+      "title": "Master Character Library Sheet Contract",
+      "description": "Validates `character-manifest.json`: cue semantics, asset requirements, integrity, and drop status for the standardized cue set.",
+      "type": "object",
+      "required": ["manifest_version", "theme_id", "cue_definitions", "asset_requirements", "cue_assets", "integrity_rules"],
+      "additionalProperties": false,
+      "properties": {
+        "manifest_version": { "type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$" },
+        "theme_id": { "type": "string", "pattern": "^theme-[a-z0-9-]+$" },
+        "synced_with": {
+          "type": ["object", "null"],
+          "additionalProperties": false,
+          "properties": {
+            "schema": { "type": "string" }
+          }
+        },
+        "cue_definitions": {
+          "type": "array",
+          "minItems": 6,
+          "maxItems": 6,
+          "items": {
+            "type": "object",
+            "required": ["cue", "meaning", "usage", "mandatory"],
+            "additionalProperties": false,
+            "properties": {
+              "cue": { "enum": ["happy", "thinking", "celebrating", "explaining", "warning", "badge_star"] },
+              "meaning": { "type": "string", "minLength": 1, "maxLength": 300 },
+              "usage": { "type": "string", "minLength": 1, "maxLength": 300 },
+              "mandatory": { "const": true }
+            }
+          }
+        },
+        "asset_requirements": {
+          "type": "object",
+          "required": ["preferred_format", "svg_rules", "png_rules", "outline_rules", "naming_convention"],
+          "additionalProperties": false,
+          "properties": {
+            "preferred_format": { "enum": ["svg", "png"] },
+            "svg_rules": {
+              "type": "object",
+              "required": ["view_box_required", "max_file_bytes", "no_raster_embeds"],
+              "additionalProperties": false,
+              "properties": {
+                "view_box_required": { "const": true },
+                "max_file_bytes": { "type": "integer", "exclusiveMinimum": 0 },
+                "no_raster_embeds": { "const": true }
+              }
+            },
+            "png_rules": {
+              "type": "object",
+              "required": ["canvas_px", "background"],
+              "additionalProperties": false,
+              "properties": {
+                "canvas_px": { "const": 512 },
+                "background": { "const": "transparent" }
+              }
+            },
+            "outline_rules": {
+              "type": "object",
+              "required": ["suffix", "required_for_ink_saving", "stroke_pt"],
+              "additionalProperties": false,
+              "properties": {
+                "suffix": { "const": "-outline" },
+                "required_for_ink_saving": { "const": true },
+                "stroke_pt": { "type": "number", "exclusiveMinimum": 0, "maximum": 2 }
+              }
+            },
+            "naming_convention": {
+              "type": "string",
+              "const": "characters/{cue}.svg | characters/{cue}-outline.svg | characters/{cue}@512.png"
+            }
+          }
+        },
+        "cue_assets": {
+          "type": "object",
+          "required": ["happy", "thinking", "celebrating", "explaining", "warning", "badge_star"],
+          "additionalProperties": false,
+          "patternProperties": {
+            "^(happy|thinking|celebrating|explaining|warning|badge_star)$": {
+              "type": "object",
+              "required": ["primary", "width_px", "height_px", "status"],
+              "additionalProperties": false,
+              "properties": {
+                "primary": { "type": "string", "pattern": "^characters\\/[A-Za-z0-9._@-]+\\.(svg|png)$" },
+                "ink_saving_variant": { "type": ["string", "null"], "pattern": "^(characters\\/[A-Za-z0-9._@-]+\\.svg|null)$" },
+                "raster_fallback": { "type": ["string", "null"], "pattern": "^(characters\\/[A-Za-z0-9._@-]+\\.png|null)$" },
+                "width_px": { "type": "integer", "exclusiveMinimum": 0, "maximum": 4096 },
+                "height_px": { "type": "integer", "exclusiveMinimum": 0, "maximum": 4096 },
+                "bounding_box": { "type": ["object", "null"] },
+                "sha256": { "type": ["string", "null"], "pattern": "^([a-f0-9]{64}|null)$", "description": "Filled on asset drop; null while AWAITING_ASSET." },
+                "status": { "enum": ["AWAITING_ASSET", "READY", "FAILED_VALIDATION"] },
+                "license": { "type": ["string", "null"], "maxLength": 200 },
+                "source": { "type": ["string", "null"], "maxLength": 300 }
+              }
+            }
+          }
+        },
+        "integrity_rules": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "type": "string", "minLength": 1 }
+        }
+      }
+    }
+  }
+}

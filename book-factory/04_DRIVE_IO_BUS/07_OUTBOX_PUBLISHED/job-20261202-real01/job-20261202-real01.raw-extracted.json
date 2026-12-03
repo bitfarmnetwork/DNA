@@ -1,0 +1,956 @@
+{
+  "schema_version": "1.0.0",
+  "job_id": "job-20261202-real01",
+  "produced_by": "AGENT_01",
+  "produced_at": "2026-12-02T11:58:26Z",
+  "extraction_engine": {
+    "name": "@book-factory/tray1-extractor",
+    "version": "1.0.0"
+  },
+  "source_files": [
+    {
+      "file_id": "localfs:8a073e06c4fa842f29f2bf1e",
+      "file_name": "01-curriculum.docx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "size_bytes": 3898,
+      "sha256": "5cea0e8cfd89ee9d8e904b535922f65a67b9e9fa6e0bf602dcc57cc21bfb39d5",
+      "drive_path": "01_INBOX_RAW/job-20261202-real01/01-curriculum.docx",
+      "ingested_at": "2026-12-02T11:58:26Z",
+      "role": "primary",
+      "page_count": 6,
+      "extracted_assets": [
+        {
+          "asset_path": "assets/01-curriculum-ratio-bars.png",
+          "derived_from": "word/media/ratio-bars.png",
+          "mime_type": "image/png",
+          "sha256": "33272b1611d8dd93d69a88a17fa47caef0f2c63f8b8ae8080a294d8d63d041ab",
+          "size_bytes": 6413
+        }
+      ]
+    },
+    {
+      "file_id": "localfs:5cab445db8af024e8fd2a01f",
+      "file_name": "02-supplement.md",
+      "mime_type": "text/markdown",
+      "size_bytes": 2010,
+      "sha256": "8cc9b45dd6a0c5fc87597a64530f371924d2d69e89a29f9000c0bf9fcd3dc02e",
+      "drive_path": "01_INBOX_RAW/job-20261202-real01/02-supplement.md",
+      "ingested_at": "2026-12-02T11:58:26Z",
+      "role": "primary"
+    },
+    {
+      "file_id": "localfs:8215f0ced06f8e05f7213d03",
+      "file_name": "03-answers.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "size_bytes": 1458,
+      "sha256": "76fa12ae730929d2d03a6a8410e5f2fee907bfc6ac6cdd0509e27debc2434e5f",
+      "drive_path": "01_INBOX_RAW/job-20261202-real01/03-answers.xlsx",
+      "ingested_at": "2026-12-02T11:58:26Z",
+      "role": "primary",
+      "sheet_names": [
+        "AnswerKeys"
+      ]
+    },
+    {
+      "file_id": "localfs:39ab4c4d39746dcc226c22e3",
+      "file_name": "ingest-hints.json",
+      "mime_type": "application/json",
+      "size_bytes": 229,
+      "sha256": "c52ac86cccfd8ddf0f2234276a54b8983aeefd29e23cefb5ad8a09a7612038ad",
+      "drive_path": "01_INBOX_RAW/job-20261202-real01/ingest-hints.json",
+      "ingested_at": "2026-12-02T11:58:26Z",
+      "role": "auxiliary"
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "blk-01-curriculum-000001",
+      "raw_type": "paragraph",
+      "content": "Author: Dr. Farah Al-Mansoor",
+      "provenance": {
+        "file_id": "localfs:8a073e06c4fa842f29f2bf1e",
+        "file_name": "01-curriculum.docx",
+        "page": 1,
+        "sheet": null,
+        "paragraph_index": 0,
+        "char_start": null,
+        "char_end": null
+      },
+      "confidence": 1,
+      "dedup": {
+        "is_duplicate_of": null,
+        "similarity_score": null,
+        "decision": "kept"
+      }
+    },
+    {
+      "block_id": "blk-01-curriculum-000002",
+      "raw_type": "paragraph",
+      "content": "Publisher: Polybees Learning Press",
+      "provenance": {
+        "file_id": "localfs:8a073e06c4fa842f29f2bf1e",
+        "file_name": "01-curriculum.docx",
+        "page": 1,
+        "sheet": null,
+        "paragraph_index": 1,
+        "char_start": null,
+        "char_end": null
+      },
+      "confidence": 1,
+      "dedup": {
+        "is_duplicate_of": null,
+        "similarity_score": null,
+        "decision": "kept"
+      }
+    },
+    {
+      "block_id": "blk-01-curriculum-000003",
+      "raw_type": "paragraph",
+      "content": "Subtitle: Mastering Proportional Thinking, Ratios, and Percentages",
+      "provenance": {
+        "file_id": "localfs:8a073e06c4fa842f29f2bf1e",
+        "file_name": "01-curriculum.docx",
+        "page": 1,
+        "sheet": null,
+        "paragraph_index": 2,
+        "char_start": null,
+        "char_end": null
+      },
+      "confidence": 1,
+      "dedup": {
+        "is_duplicate_of": null,
+        "similarity_score": null,
+        "decision": "kept"
+      }
+    },
+    {
+      "block_id": "blk-01-curriculum-000004",
+      "raw_type": "paragraph",
+      "content": "ISBN: 978-1-916542-08-2",
+      "provenance": {
+        "file_id": "localfs:8a073e06c4fa842f29f2bf1e",
+        "file_name": "01-curriculum.docx",
+        "page": 1,
+        "sheet": null,
+        "paragraph_index": 3,
+        "char_start": null,
+        "char_end": null
+      },
+      "confidence": 1,
+      "dedup": {
+        "is_duplicate_of": null,
+        "similarity_score": null,
+        "decision": "kept"
+      }
+    },
+    {
+      "block_id": "blk-01-curriculum-000005",
+      "raw_type": "paragraph",
+      "content": "Copyright: © 2026 Polybees Learning Press. All rights reserved.",
+      "provenance": {
+        "file_id": "localfs:8a073e06c4fa842f29f2bf1e",
+        "file_name": "01-curriculum.docx",
+        "page": 1,
+        "sheet": null,
+        "paragraph_index": 4,
+        "char_start": null,
+        "char_end": null
+      },
+      "confidence": 1,
+      "dedup": {
+        "is_duplicate_of": null,
+        "similarity_score": null,
+        "decision": "kept"
+      }
+    },
+    {
+      "block_id": "blk-01-curriculum-000006",
+      "raw_type": "heading",
+      "content": "Chapter 1: Foundations of Ratio and Proportion",
+      "provenance": {
+        "file_id": "localfs:8a073e06c4fa842f29f2bf1e",
+        "file_name": "01-curriculum.docx",
+        "page": 1,
+        "sheet": null,
+        "paragraph_index": 5,
+        "char_start": null,
+        "char_end": null
+      },
+      "confidence": 1,
+      "level": 1,
+      "dedup": {
+        "is_duplicate_of": null,
+        "similarity_score": null,
+        "decision": "kept"
+      }
+    },
+    {
+      "block_id": "blk-01-curriculum-000007",
+      "raw_type": "heading",
+      "content": "Section 1: Comparing Quantities Multiplicatively",
+      "provenance": {
+        "file_id": "localfs:8a073e06c4fa842f29f2bf1e",
+        "file_name": "01-curriculum.docx",
+        "page": 1,
+        "sheet": null,
+        "paragraph_index": 6,
+        "char_start": null,
+        "char_end": null
+      },
+      "confidence": 1,
+      "level": 2,
+      "dedup": {
+        "is_duplicate_of": null,
+        "similarity_score": null,
+        "decision": "kept"
+      }
+    },
+    {
+      "block_id": "blk-01-curriculum-000008",
+      "raw_type": "paragraph",
+      "content": "A ratio compares two or more quantities multiplicatively rather than additively[^1]. Proportional reasoning connects ratios, fractions, percentages, and linear scaling across everyday science and engineering problems. When two quantities vary together at a constant multiplicative rate, doubling one quantity always doubles the partner quantity cleanly. Students build lasting fluency when visual bar models, coordinate tables, and symbolic equations reinforce the exact same invariant. Careful attention to units prevents common comparison mistakes when converting between metric lengths, masses, and volumes. Checking reasonableness with benchmark fractions such as one quarter, one half, and three quarters strengthens estimation accuracy.",
+      "provenance": {
+        "file_id": "localfs:8a073e06c4fa842f29f2bf1e",
+        "file_name": "01-curriculum.docx",
+        "page": 1,
+        "sheet": null,
+        "paragraph_index": 7,
+        "char_start": null,
+        "char_end": null
+      },
+      "confidence": 1,
+      "dedup": {
+        "is_duplicate_of": null,
+        "similarity_score": null,
+        "decision": "kept"
+      }
+    },
+    {
+      "block_id": "blk-01-curriculum-000009",
+      "raw_type": "paragraph",
+      "content": "Proportional reasoning connects ratios, fractions, percentages, and linear scaling across everyday science and engineering problems. When two quantities vary together at a constant multiplicative rate, doubling one quantity always doubles the partner quantity cleanly. Students build lasting fluency when visual bar models, coordinate tables, and symbolic equations reinforce the exact same invariant. Careful attention to units prevents common comparison mistakes when converting between metric lengths, masses, and volumes. Checking reasonableness with benchmark fractions such as one quarter, one half, and three quarters strengthens estimation accuracy. Proportional reasoning connects ratios, fractions, percentages, and linear scaling across everyday science and engineering problems. When two quantities vary together at a constant multiplicative rate, doubling one quantity always doubles the partner quantity cleanly. Students build lasting fluency when visual bar models, coordinate tables, and symbolic equations reinforce the exact same invariant. Careful attention to units prevents common comparison mistakes when converting between metric lengths, masses, and volumes. Checking reasonableness with benchmark fractions such as one quarter, one half, and three quarters strengthens estimation accuracy.",
+      "provenance": {
+        "file_id": "localfs:8a073e06c4fa842f29f2bf1e",
+        "file_name": "01-curriculum.docx",
+        "page": 1,
+        "sheet": null,
+        "paragraph_index": 8,
+        "char_start": null,
+        "char_end": null
+      },
+      "confidence": 1,
+      "dedup": {
+        "is_duplicate_of": null,
+        "similarity_score": null,
+        "decision": "kept"
+      }
+    },
+    {
+      "block_id": "blk-01-curriculum-000010",
+      "raw_type": "quote",
+      "content": "Key Concept: Equivalent ratios arise whenever every term of a ratio is multiplied or divided by the same non-zero scale factor.",
+      "provenance": {
+        "file_id": "localfs:8a073e06c4fa842f29f2bf1e",
+        "file_name": "01-curriculum.docx",
+        "page": 1,
+        "sheet": null,
+        "paragraph_index": 9,
+        "char_start": null,
+        "char_end": null
+      },
+      "confidence": 1,
+      "dedup": {
+        "is_duplicate_of": null,
+        "similarity_score": null,
+        "decision": "kept"
+      }
+    },
+    {
+      "block_id": "blk-01-curriculum-000011",
+      "raw_type": "image",
+      "content": "assets/01-curriculum-ratio-bars.png",
+      "provenance": {
+        "file_id": "localfs:8a073e06c4fa842f29f2bf1e",
+        "file_name": "01-curriculum.docx",
+        "page": 1,
+        "sheet": null,
+        "paragraph_index": 10,
+        "char_start": null,
+        "char_end": null
+      },
+      "confidence": 1,
+      "dedup": {
+        "is_duplicate_of": null,
+        "similarity_score": null,
+        "decision": "kept"
+      }
+    },
+    {
+      "block_id": "blk-01-curriculum-000012",
+      "raw_type": "caption",
+      "content": "Figure 1.1 — Visual tape diagram comparing a three-quarters part against a four-quarters whole.",
+      "provenance": {
+        "file_id": "localfs:8a073e06c4fa842f29f2bf1e",
+        "file_name": "01-curriculum.docx",
+        "page": 1,
+        "sheet": null,
+        "paragraph_index": 11,
+        "char_start": null,
+        "char_end": null
+      },
+      "confidence": 1,
+      "dedup": {
+        "is_duplicate_of": null,
+        "similarity_score": null,
+        "decision": "kept"
+      }
+    },
+    {
+      "block_id": "blk-01-curriculum-000013",
+      "raw_type": "table",
+      "content": "Scale Factor | Flour (g) | Water (mL)\n1x | 250 | 150\n2x | 500 | 300\n3x | 750 | 450",
+      "provenance": {
+        "file_id": "localfs:8a073e06c4fa842f29f2bf1e",
+        "file_name": "01-curriculum.docx",
+        "page": 1,
+        "sheet": null,
+        "paragraph_index": 12,
+        "char_start": null,
+        "char_end": null
+      },
+      "confidence": 1,
+      "table_data": {
+        "headers": [
+          "Scale Factor",
+          "Flour (g)",
+          "Water (mL)"
+        ],
+        "rows": [
+          [
+            "1x",
+            "250",
+            "150"
+          ],
+          [
+            "2x",
+            "500",
+            "300"
+          ],
+          [
+            "3x",
+            "750",
+            "450"
+          ]
+        ]
+      },
+      "dedup": {
+        "is_duplicate_of": null,
+        "similarity_score": null,
+        "decision": "kept"
+      }
+    },
+    {
+      "block_id": "blk-01-curriculum-000014",
+      "raw_type": "caption",
+      "content": "Table 1.1 — Scaling a bread dough hydration ratio 5:3 across batch sizes.",
+      "provenance": {
+        "file_id": "localfs:8a073e06c4fa842f29f2bf1e",
+        "file_name": "01-curriculum.docx",
+        "page": 1,
+        "sheet": null,
+        "paragraph_index": 13,
+        "char_start": null,
+        "char_end": null
+      },
+      "confidence": 1,
+      "dedup": {
+        "is_duplicate_of": null,
+        "similarity_score": null,
+        "decision": "kept"
+      }
+    },
+    {
+      "block_id": "blk-01-curriculum-000015",
+      "raw_type": "heading",
+      "content": "Exercise 1: Simplifying and Scaling Ratios",
+      "provenance": {
+        "file_id": "localfs:8a073e06c4fa842f29f2bf1e",
+        "file_name": "01-curriculum.docx",
+        "page": 1,
+        "sheet": null,
+        "paragraph_index": 14,
+        "char_start": null,
+        "char_end": null
+      },
+      "confidence": 1,
+      "level": 3,
+      "dedup": {
+        "is_duplicate_of": null,
+        "similarity_score": null,
+        "decision": "kept"
+      }
+    },
+    {
+      "block_id": "blk-01-curriculum-000016",
+      "raw_type": "paragraph",
+      "content": "Express each ratio in simplest whole-number form or compute the missing value.",
+      "provenance": {
+        "file_id": "localfs:8a073e06c4fa842f29f2bf1e",
+        "file_name": "01-curriculum.docx",
+        "page": 1,
+        "sheet": null,
+        "paragraph_index": 15,
+        "char_start": null,
+        "char_end": null
+      },
+      "confidence": 1,
+      "dedup": {
+        "is_duplicate_of": null,
+        "similarity_score": null,
+        "decision": "kept"
+      }
+    },
+    {
+      "block_id": "blk-01-curriculum-000017",
+      "raw_type": "list_item",
+      "content": "Simplify the ratio 18 : 24 to lowest terms.",
+      "provenance": {
+        "file_id": "localfs:8a073e06c4fa842f29f2bf1e",
+        "file_name": "01-curriculum.docx",
+        "page": 1,
+        "sheet": null,
+        "paragraph_index": 16,
+        "char_start": null,
+        "char_end": null
+      },
+      "confidence": 1,
+      "dedup": {
+        "is_duplicate_of": null,
+        "similarity_score": null,
+        "decision": "kept"
+      }
+    },
+    {
+      "block_id": "blk-01-curriculum-000018",
+      "raw_type": "list_item",
+      "content": "If flour to water is 5 : 3 and you use 400 g of flour, how many millilitres of water are required?",
+      "provenance": {
+        "file_id": "localfs:8a073e06c4fa842f29f2bf1e",
+        "file_name": "01-curriculum.docx",
+        "page": 1,
+        "sheet": null,
+        "paragraph_index": 17,
+        "char_start": null,
+        "char_end": null
+      },
+      "confidence": 1,
+      "dedup": {
+        "is_duplicate_of": null,
+        "similarity_score": null,
+        "decision": "kept"
+      }
+    },
+    {
+      "block_id": "blk-01-curriculum-000019",
+      "raw_type": "list_item",
+      "content": "Divide 72 marbles in the ratio 4 : 5 and state the larger share.",
+      "provenance": {
+        "file_id": "localfs:8a073e06c4fa842f29f2bf1e",
+        "file_name": "01-curriculum.docx",
+        "page": 1,
+        "sheet": null,
+        "paragraph_index": 18,
+        "char_start": null,
+        "char_end": null
+      },
+      "confidence": 1,
+      "dedup": {
+        "is_duplicate_of": null,
+        "similarity_score": null,
+        "decision": "kept"
+      }
+    },
+    {
+      "block_id": "blk-01-curriculum-000020",
+      "raw_type": "heading",
+      "content": "Section 2: Unit Rates and Measurement",
+      "provenance": {
+        "file_id": "localfs:8a073e06c4fa842f29f2bf1e",
+        "file_name": "01-curriculum.docx",
+        "page": 1,
+        "sheet": null,
+        "paragraph_index": 19,
+        "char_start": null,
+        "char_end": null
+      },
+      "confidence": 1,
+      "level": 2,
+      "dedup": {
+        "is_duplicate_of": null,
+        "similarity_score": null,
+        "decision": "kept"
+      }
+    },
+    {
+      "block_id": "blk-01-curriculum-000021",
+      "raw_type": "paragraph",
+      "content": "Unit rates express how much of one quantity corresponds to a single unit of another quantity, such as kilometres per hour or ringgit per kilogram. Proportional reasoning connects ratios, fractions, percentages, and linear scaling across everyday science and engineering problems. When two quantities vary together at a constant multiplicative rate, doubling one quantity always doubles the partner quantity cleanly. Students build lasting fluency when visual bar models, coordinate tables, and symbolic equations reinforce the exact same invariant. Careful attention to units prevents common comparison mistakes when converting between metric lengths, masses, and volumes. Checking reasonableness with benchmark fractions such as one quarter, one half, and three quarters strengthens estimation accuracy. Proportional reasoning connects ratios, fractions, percentages, and linear scaling across everyday science and engineering problems. When two quantities vary together at a constant multiplicative rate, doubling one quantity always doubles the partner quantity cleanly. Students build lasting fluency when visual bar models, coordinate tables, and symbolic equations reinforce the exact same invariant. Careful attention to units prevents common comparison mistakes when converting between metric lengths, masses, and volumes. Checking reasonableness with benchmark fractions such as one quarter, one half, and three quarters strengthens estimation accuracy.",
+      "provenance": {
+        "file_id": "localfs:8a073e06c4fa842f29f2bf1e",
+        "file_name": "01-curriculum.docx",
+        "page": 1,
+        "sheet": null,
+        "paragraph_index": 20,
+        "char_start": null,
+        "char_end": null
+      },
+      "confidence": 1,
+      "dedup": {
+        "is_duplicate_of": null,
+        "similarity_score": null,
+        "decision": "kept"
+      }
+    },
+    {
+      "block_id": "blk-01-curriculum-000022",
+      "raw_type": "quote",
+      "content": "Warning: Never add the same constant to numerator and denominator when scaling a ratio — additive shifts alter the multiplicative relationship.",
+      "provenance": {
+        "file_id": "localfs:8a073e06c4fa842f29f2bf1e",
+        "file_name": "01-curriculum.docx",
+        "page": 1,
+        "sheet": null,
+        "paragraph_index": 21,
+        "char_start": null,
+        "char_end": null
+      },
+      "confidence": 1,
+      "dedup": {
+        "is_duplicate_of": null,
+        "similarity_score": null,
+        "decision": "kept"
+      }
+    },
+    {
+      "block_id": "blk-01-curriculum-000023",
+      "raw_type": "heading",
+      "content": "Exercise 2: Unit Rate Applications",
+      "provenance": {
+        "file_id": "localfs:8a073e06c4fa842f29f2bf1e",
+        "file_name": "01-curriculum.docx",
+        "page": 1,
+        "sheet": null,
+        "paragraph_index": 22,
+        "char_start": null,
+        "char_end": null
+      },
+      "confidence": 1,
+      "level": 3,
+      "dedup": {
+        "is_duplicate_of": null,
+        "similarity_score": null,
+        "decision": "kept"
+      }
+    },
+    {
+      "block_id": "blk-01-curriculum-000024",
+      "raw_type": "paragraph",
+      "content": "Calculate the unit rate for each real-world scenario.",
+      "provenance": {
+        "file_id": "localfs:8a073e06c4fa842f29f2bf1e",
+        "file_name": "01-curriculum.docx",
+        "page": 1,
+        "sheet": null,
+        "paragraph_index": 23,
+        "char_start": null,
+        "char_end": null
+      },
+      "confidence": 1,
+      "dedup": {
+        "is_duplicate_of": null,
+        "similarity_score": null,
+        "decision": "kept"
+      }
+    },
+    {
+      "block_id": "blk-01-curriculum-000025",
+      "raw_type": "list_item",
+      "content": "A train travels 270 kilometres in 3 hours. Find its average speed in km/h.",
+      "provenance": {
+        "file_id": "localfs:8a073e06c4fa842f29f2bf1e",
+        "file_name": "01-curriculum.docx",
+        "page": 1,
+        "sheet": null,
+        "paragraph_index": 24,
+        "char_start": null,
+        "char_end": null
+      },
+      "confidence": 1,
+      "dedup": {
+        "is_duplicate_of": null,
+        "similarity_score": null,
+        "decision": "kept"
+      }
+    },
+    {
+      "block_id": "blk-01-curriculum-000026",
+      "raw_type": "list_item",
+      "content": "Six identical notebooks cost RM 27.00. Find the price per notebook.",
+      "provenance": {
+        "file_id": "localfs:8a073e06c4fa842f29f2bf1e",
+        "file_name": "01-curriculum.docx",
+        "page": 1,
+        "sheet": null,
+        "paragraph_index": 25,
+        "char_start": null,
+        "char_end": null
+      },
+      "confidence": 1,
+      "dedup": {
+        "is_duplicate_of": null,
+        "similarity_score": null,
+        "decision": "kept"
+      }
+    },
+    {
+      "block_id": "blk-01-curriculum-000027",
+      "raw_type": "footnote_ref",
+      "content": "[^1]: Euclid formalised proportional magnitudes in Book V of the Elements.",
+      "provenance": {
+        "file_id": "localfs:8a073e06c4fa842f29f2bf1e",
+        "file_name": "01-curriculum.docx",
+        "page": null,
+        "sheet": null,
+        "paragraph_index": 26,
+        "char_start": null,
+        "char_end": null
+      },
+      "confidence": 1,
+      "dedup": {
+        "is_duplicate_of": null,
+        "similarity_score": null,
+        "decision": "kept"
+      }
+    },
+    {
+      "block_id": "blk-02-supplement-000001",
+      "raw_type": "heading",
+      "content": "Chapter 2: Percentages and Proportional Change",
+      "provenance": {
+        "file_id": "localfs:5cab445db8af024e8fd2a01f",
+        "file_name": "02-supplement.md",
+        "page": null,
+        "sheet": null,
+        "paragraph_index": 0,
+        "char_start": null,
+        "char_end": null
+      },
+      "confidence": 1,
+      "level": 1,
+      "dedup": {
+        "is_duplicate_of": null,
+        "similarity_score": null,
+        "decision": "kept"
+      }
+    },
+    {
+      "block_id": "blk-02-supplement-000002",
+      "raw_type": "heading",
+      "content": "Section 1: Fractions, Decimals, and Percentages",
+      "provenance": {
+        "file_id": "localfs:5cab445db8af024e8fd2a01f",
+        "file_name": "02-supplement.md",
+        "page": null,
+        "sheet": null,
+        "paragraph_index": 1,
+        "char_start": null,
+        "char_end": null
+      },
+      "confidence": 1,
+      "level": 2,
+      "dedup": {
+        "is_duplicate_of": null,
+        "similarity_score": null,
+        "decision": "kept"
+      }
+    },
+    {
+      "block_id": "blk-02-supplement-000003",
+      "raw_type": "paragraph",
+      "content": "A percentage is a ratio out of one hundred, providing a universal denominator for comparing relative change across datasets. Proportional reasoning connects ratios, fractions, percentages, and linear scaling across everyday science and engineering problems. When two quantities vary together at a constant multiplicative rate, doubling one quantity always doubles the partner quantity cleanly. Students build lasting fluency when visual bar models, coordinate tables, and symbolic equations reinforce the exact same invariant. Careful attention to units prevents common comparison mistakes when converting between metric lengths, masses, and volumes. Checking reasonableness with benchmark fractions such as one quarter, one half, and three quarters strengthens estimation accuracy. Proportional reasoning connects ratios, fractions, percentages, and linear scaling across everyday science and engineering problems. When two quantities vary together at a constant multiplicative rate, doubling one quantity always doubles the partner quantity cleanly. Students build lasting fluency when visual bar models, coordinate tables, and symbolic equations reinforce the exact same invariant. Careful attention to units prevents common comparison mistakes when converting between metric lengths, masses, and volumes. Checking reasonableness with benchmark fractions such as one quarter, one half, and three quarters strengthens estimation accuracy.",
+      "provenance": {
+        "file_id": "localfs:5cab445db8af024e8fd2a01f",
+        "file_name": "02-supplement.md",
+        "page": null,
+        "sheet": null,
+        "paragraph_index": 2,
+        "char_start": null,
+        "char_end": null
+      },
+      "confidence": 1,
+      "dedup": {
+        "is_duplicate_of": null,
+        "similarity_score": null,
+        "decision": "kept"
+      }
+    },
+    {
+      "block_id": "blk-02-supplement-000004",
+      "raw_type": "table",
+      "content": "Fraction | Decimal | Percentage\n1/4 | 0.25 | 25%\n1/2 | 0.50 | 50%\n3/4 | 0.75 | 75%\n4/5 | 0.80 | 80%",
+      "provenance": {
+        "file_id": "localfs:5cab445db8af024e8fd2a01f",
+        "file_name": "02-supplement.md",
+        "page": null,
+        "sheet": null,
+        "paragraph_index": 3,
+        "char_start": null,
+        "char_end": null
+      },
+      "confidence": 1,
+      "table_data": {
+        "headers": [
+          "Fraction",
+          "Decimal",
+          "Percentage"
+        ],
+        "rows": [
+          [
+            "1/4",
+            "0.25",
+            "25%"
+          ],
+          [
+            "1/2",
+            "0.50",
+            "50%"
+          ],
+          [
+            "3/4",
+            "0.75",
+            "75%"
+          ],
+          [
+            "4/5",
+            "0.80",
+            "80%"
+          ]
+        ]
+      },
+      "dedup": {
+        "is_duplicate_of": null,
+        "similarity_score": null,
+        "decision": "kept"
+      }
+    },
+    {
+      "block_id": "blk-02-supplement-000005",
+      "raw_type": "quote",
+      "content": "Tip: Convert any fraction whose denominator divides 100 by scaling directly to hundredths.",
+      "provenance": {
+        "file_id": "localfs:5cab445db8af024e8fd2a01f",
+        "file_name": "02-supplement.md",
+        "page": null,
+        "sheet": null,
+        "paragraph_index": 4,
+        "char_start": null,
+        "char_end": null
+      },
+      "confidence": 1,
+      "dedup": {
+        "is_duplicate_of": null,
+        "similarity_score": null,
+        "decision": "kept"
+      }
+    },
+    {
+      "block_id": "blk-02-supplement-000006",
+      "raw_type": "heading",
+      "content": "Exercise 3: Percentage Conversions and Discounts",
+      "provenance": {
+        "file_id": "localfs:5cab445db8af024e8fd2a01f",
+        "file_name": "02-supplement.md",
+        "page": null,
+        "sheet": null,
+        "paragraph_index": 5,
+        "char_start": null,
+        "char_end": null
+      },
+      "confidence": 1,
+      "level": 3,
+      "dedup": {
+        "is_duplicate_of": null,
+        "similarity_score": null,
+        "decision": "kept"
+      }
+    },
+    {
+      "block_id": "blk-02-supplement-000007",
+      "raw_type": "paragraph",
+      "content": "Compute each percentage value accurately.",
+      "provenance": {
+        "file_id": "localfs:5cab445db8af024e8fd2a01f",
+        "file_name": "02-supplement.md",
+        "page": null,
+        "sheet": null,
+        "paragraph_index": 6,
+        "char_start": null,
+        "char_end": null
+      },
+      "confidence": 1,
+      "dedup": {
+        "is_duplicate_of": null,
+        "similarity_score": null,
+        "decision": "kept"
+      }
+    },
+    {
+      "block_id": "blk-02-supplement-000008",
+      "raw_type": "list_item",
+      "content": "Convert 3/5 into an equivalent percentage.",
+      "provenance": {
+        "file_id": "localfs:5cab445db8af024e8fd2a01f",
+        "file_name": "02-supplement.md",
+        "page": null,
+        "sheet": null,
+        "paragraph_index": 7,
+        "char_start": null,
+        "char_end": null
+      },
+      "confidence": 1,
+      "dedup": {
+        "is_duplicate_of": null,
+        "similarity_score": null,
+        "decision": "kept"
+      }
+    },
+    {
+      "block_id": "blk-02-supplement-000009",
+      "raw_type": "list_item",
+      "content": "Calculate 15% of 240.",
+      "provenance": {
+        "file_id": "localfs:5cab445db8af024e8fd2a01f",
+        "file_name": "02-supplement.md",
+        "page": null,
+        "sheet": null,
+        "paragraph_index": 8,
+        "char_start": null,
+        "char_end": null
+      },
+      "confidence": 1,
+      "dedup": {
+        "is_duplicate_of": null,
+        "similarity_score": null,
+        "decision": "kept"
+      }
+    },
+    {
+      "block_id": "blk-02-supplement-000010",
+      "raw_type": "list_item",
+      "content": "A jacket priced at RM 120 is discounted by 20%. Find the sale price.",
+      "provenance": {
+        "file_id": "localfs:5cab445db8af024e8fd2a01f",
+        "file_name": "02-supplement.md",
+        "page": null,
+        "sheet": null,
+        "paragraph_index": 9,
+        "char_start": null,
+        "char_end": null
+      },
+      "confidence": 1,
+      "dedup": {
+        "is_duplicate_of": null,
+        "similarity_score": null,
+        "decision": "kept"
+      }
+    },
+    {
+      "block_id": "blk-03-answers-000001",
+      "raw_type": "table",
+      "content": "exercise | item | answer\n1 | 1 | 3 : 4\n1 | 2 | 240 mL\n1 | 3 | 40 marbles\n2 | 1 | 90 km/h\n2 | 2 | RM 4.50\n3 | 1 | 60%\n3 | 2 | 36\n3 | 3 | RM 96.00",
+      "provenance": {
+        "file_id": "localfs:8215f0ced06f8e05f7213d03",
+        "file_name": "03-answers.xlsx",
+        "page": null,
+        "sheet": "AnswerKeys",
+        "paragraph_index": 0,
+        "char_start": null,
+        "char_end": null
+      },
+      "confidence": 1,
+      "table_data": {
+        "headers": [
+          "exercise",
+          "item",
+          "answer"
+        ],
+        "rows": [
+          [
+            "1",
+            "1",
+            "3 : 4"
+          ],
+          [
+            "1",
+            "2",
+            "240 mL"
+          ],
+          [
+            "1",
+            "3",
+            "40 marbles"
+          ],
+          [
+            "2",
+            "1",
+            "90 km/h"
+          ],
+          [
+            "2",
+            "2",
+            "RM 4.50"
+          ],
+          [
+            "3",
+            "1",
+            "60%"
+          ],
+          [
+            "3",
+            "2",
+            "36"
+          ],
+          [
+            "3",
+            "3",
+            "RM 96.00"
+          ]
+        ]
+      },
+      "dedup": {
+        "is_duplicate_of": null,
+        "similarity_score": null,
+        "decision": "kept"
+      }
+    }
+  ],
+  "extraction_summary": {
+    "total_blocks": 38,
+    "counts": {
+      "heading": 8,
+      "paragraph": 12,
+      "list_item": 8,
+      "table": 3,
+      "image": 1,
+      "caption": 2,
+      "footnote_ref": 1,
+      "quote": 3,
+      "code": 0,
+      "page_break": 0,
+      "other": 0
+    },
+    "duplicates_exact": 0,
+    "duplicates_near": 0,
+    "warnings": []
+  }
+}

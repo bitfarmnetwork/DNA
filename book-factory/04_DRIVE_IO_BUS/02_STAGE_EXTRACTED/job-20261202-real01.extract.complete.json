@@ -1,0 +1,18 @@
+{
+  "job_id": "job-20261202-real01",
+  "stage": "extract",
+  "artifacts": [
+    "job-20261202-real01.raw-extracted.json",
+    "job-20261202-real01.source-manifest.json",
+    "job-20261202-real01.assets/01-curriculum-ratio-bars.png"
+  ],
+  "sha256": {
+    "job-20261202-real01.raw-extracted.json": "57d0c90bc33ab2708e51bc2633955146f19e947d968f54d2d207eb565edea214",
+    "job-20261202-real01.source-manifest.json": "7e1c72545c8881e0842426e5e1921154598965d603fa7ca0627bfd23ecd3997e",
+    "job-20261202-real01.assets/01-curriculum-ratio-bars.png": "33272b1611d8dd93d69a88a17fa47caef0f2c63f8b8ae8080a294d8d63d041ab"
+  },
+  "written_at": "2026-12-02T11:58:26Z",
+  "producer": "AGENT_01",
+  "engine": "@book-factory/tray1-extractor@1.0.0",
+  "dataset_hash": "b405a194f9e740c2bd4ba5d65096a3688377ef6110e07c39f8c2896dd6ac6fe9"
+}

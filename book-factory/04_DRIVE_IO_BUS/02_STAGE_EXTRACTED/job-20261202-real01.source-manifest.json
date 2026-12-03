@@ -1,0 +1,67 @@
+{
+  "manifest_version": "1.0.0",
+  "job_id": "job-20261202-real01",
+  "generated_by": "AGENT_01",
+  "generated_at": "2026-12-02T11:58:26Z",
+  "files": [
+    {
+      "file_id": "localfs:8a073e06c4fa842f29f2bf1e",
+      "file_name": "01-curriculum.docx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "size_bytes": 3898,
+      "sha256": "5cea0e8cfd89ee9d8e904b535922f65a67b9e9fa6e0bf602dcc57cc21bfb39d5",
+      "drive_path": "01_INBOX_RAW/job-20261202-real01/01-curriculum.docx",
+      "ingested_at": "2026-12-02T11:58:26Z",
+      "role": "primary",
+      "page_count": 6,
+      "extracted_assets": [
+        {
+          "asset_path": "assets/01-curriculum-ratio-bars.png",
+          "derived_from": "word/media/ratio-bars.png",
+          "mime_type": "image/png",
+          "sha256": "33272b1611d8dd93d69a88a17fa47caef0f2c63f8b8ae8080a294d8d63d041ab",
+          "size_bytes": 6413
+        }
+      ]
+    },
+    {
+      "file_id": "localfs:5cab445db8af024e8fd2a01f",
+      "file_name": "02-supplement.md",
+      "mime_type": "text/markdown",
+      "size_bytes": 2010,
+      "sha256": "8cc9b45dd6a0c5fc87597a64530f371924d2d69e89a29f9000c0bf9fcd3dc02e",
+      "drive_path": "01_INBOX_RAW/job-20261202-real01/02-supplement.md",
+      "ingested_at": "2026-12-02T11:58:26Z",
+      "role": "primary"
+    },
+    {
+      "file_id": "localfs:8215f0ced06f8e05f7213d03",
+      "file_name": "03-answers.xlsx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "size_bytes": 1458,
+      "sha256": "76fa12ae730929d2d03a6a8410e5f2fee907bfc6ac6cdd0509e27debc2434e5f",
+      "drive_path": "01_INBOX_RAW/job-20261202-real01/03-answers.xlsx",
+      "ingested_at": "2026-12-02T11:58:26Z",
+      "role": "primary",
+      "sheet_names": [
+        "AnswerKeys"
+      ]
+    },
+    {
+      "file_id": "localfs:39ab4c4d39746dcc226c22e3",
+      "file_name": "ingest-hints.json",
+      "mime_type": "application/json",
+      "size_bytes": 229,
+      "sha256": "c52ac86cccfd8ddf0f2234276a54b8983aeefd29e23cefb5ad8a09a7612038ad",
+      "drive_path": "01_INBOX_RAW/job-20261202-real01/ingest-hints.json",
+      "ingested_at": "2026-12-02T11:58:26Z",
+      "role": "auxiliary"
+    }
+  ],
+  "integrity": {
+    "algorithm": "sha256",
+    "canonicalization": "lexicographic by file_name",
+    "dataset_hash": "b405a194f9e740c2bd4ba5d65096a3688377ef6110e07c39f8c2896dd6ac6fe9",
+    "dataset_hash_formula": "sha256(\"\\n\".join(sorted(f\"{file_name}:{sha256}\" for each entry in files)))"
+  }
+}

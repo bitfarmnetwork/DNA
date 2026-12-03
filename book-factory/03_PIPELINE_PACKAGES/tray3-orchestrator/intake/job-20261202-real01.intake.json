@@ -1,0 +1,59 @@
+{
+  "intake_version": "1.0.0",
+  "inbox_folder": "job-20261202-real01",
+  "inbox_path": "04_DRIVE_IO_BUS/01_INBOX_RAW/job-20261202-real01",
+  "job_id": "job-20261202-real01",
+  "decision": "MINTED",
+  "request_fingerprint": "07de7e05e20a725b0ac7163a39d0ab68702e739bc5c01fb371525a222fde603e",
+  "components": {
+    "fingerprint_version": "1.0.0",
+    "raw_dataset": "b405a194f9e740c2bd4ba5d65096a3688377ef6110e07c39f8c2896dd6ac6fe9",
+    "theme_pack": {
+      "theme_id": "theme-polybees-academic",
+      "version": "1.0.0",
+      "theme_hash": "ad282185add8b15dbe8e174a8e92d997b58c3fd5a3c5247108e551b60f5f0a4b",
+      "tree_hash": "d904e3d9b819053724ba3e84f0f0a4c3e7ab45083c47ee4ec60bb7445097c283"
+    },
+    "css_overrides": null,
+    "template_version": {
+      "theme_version": "1.0.0",
+      "layout_hash": "afa97b6e05693994f5296721ee851c800f3a7558fb395adad676fbf8cac264c9",
+      "pipeline_release": "bookfactory-pipeline@1.0.0"
+    }
+  },
+  "dataset_hash": "b405a194f9e740c2bd4ba5d65096a3688377ef6110e07c39f8c2896dd6ac6fe9",
+  "theme_pack_id": "theme-polybees-academic",
+  "hints": {
+    "title_hint": "Proportional Reasoning & Percentages — Grade 6 Workbook",
+    "language": "en-GB",
+    "target_group": "primary-upper",
+    "trim_hint": "A4",
+    "theme_pack_hint": "theme-polybees-academic",
+    "priority": "high"
+  },
+  "hint_errors": [],
+  "files": [
+    {
+      "file_name": "01-curriculum.docx",
+      "sha256": "5cea0e8cfd89ee9d8e904b535922f65a67b9e9fa6e0bf602dcc57cc21bfb39d5",
+      "size": 3898
+    },
+    {
+      "file_name": "02-supplement.md",
+      "sha256": "8cc9b45dd6a0c5fc87597a64530f371924d2d69e89a29f9000c0bf9fcd3dc02e",
+      "size": 2010
+    },
+    {
+      "file_name": "03-answers.xlsx",
+      "sha256": "76fa12ae730929d2d03a6a8410e5f2fee907bfc6ac6cdd0509e27debc2434e5f",
+      "size": 1458
+    },
+    {
+      "file_name": "ingest-hints.json",
+      "sha256": "c52ac86cccfd8ddf0f2234276a54b8983aeefd29e23cefb5ad8a09a7612038ad",
+      "size": 229
+    }
+  ],
+  "rejected_files": [],
+  "decided_at": "2026-12-02T11:58:26Z"
+}

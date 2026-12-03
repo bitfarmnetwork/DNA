@@ -1,0 +1,114 @@
+{
+  "render_manifest_version": "1.0.0",
+  "job_id": "job-20261201-2pb2ej",
+  "produced_by": "AGENT_04",
+  "produced_at": "2026-12-01T22:22:14Z",
+  "engine": {
+    "name": "bf-reference-renderer (TEST DOUBLE)",
+    "version": "reference-workers@1.0.0",
+    "playwright": "1.65.2",
+    "chromium": null,
+    "paged.js": "0.4.3"
+  },
+  "composed_hash": "3cd96204f38d1cb09af0bf6dc971fa55011a858382a598d664d8cbb016e881fb",
+  "editions": {
+    "full-colour": {
+      "file": "job-20261201-2pb2ej.full-colour.pdf",
+      "sha256": "0cd0f1332c4e5515620b9702f569655ef5274d4d31b5c28078b38729f363b3aa",
+      "bytes": 162169,
+      "page_count": 16,
+      "fix_iterations": 1,
+      "forced_breaks": []
+    },
+    "ink-saving": {
+      "file": "job-20261201-2pb2ej.ink-saving.pdf",
+      "sha256": "8d1ab0f81b6b1437dc397247bc8435b07cb3d571abf14499473bdc42222265c7",
+      "bytes": 186017,
+      "page_count": 16,
+      "fix_iterations": 1,
+      "forced_breaks": []
+    }
+  },
+  "intentional_blank_pages": [],
+  "geometry": {
+    "trim_mm": {
+      "width": 210,
+      "height": 297
+    },
+    "margins_mm": {
+      "inner": 20,
+      "outer": 15,
+      "top": 25.2,
+      "bottom": 25.2
+    },
+    "margin_profile": "generous",
+    "bleed_mm": 3,
+    "crop_marks": false,
+    "duplex": true
+  },
+  "self_probe": {
+    "full-colour": {
+      "orphans": 0,
+      "empty_pages": [],
+      "overflow_observed": [
+        {
+          "page": 7,
+          "tag": "IMG",
+          "excess_px": 95
+        },
+        {
+          "page": 11,
+          "tag": "IMG",
+          "excess_px": 95
+        },
+        {
+          "page": 14,
+          "tag": "IMG",
+          "excess_px": 76
+        }
+      ]
+    },
+    "ink-saving": {
+      "orphans": 0,
+      "empty_pages": [],
+      "overflow_observed": [
+        {
+          "page": 7,
+          "tag": "IMG",
+          "excess_px": 95
+        },
+        {
+          "page": 11,
+          "tag": "IMG",
+          "excess_px": 95
+        },
+        {
+          "page": 14,
+          "tag": "IMG",
+          "excess_px": 76
+        }
+      ]
+    }
+  },
+  "fix_loop_audit": [
+    {
+      "edition": "full-colour",
+      "iteration": 1,
+      "pages": 16,
+      "orphans": 0,
+      "empty_pages": [],
+      "overflow_observed": 3,
+      "fixes_applied": []
+    },
+    {
+      "edition": "ink-saving",
+      "iteration": 1,
+      "pages": 16,
+      "orphans": 0,
+      "empty_pages": [],
+      "overflow_observed": 3,
+      "fixes_applied": []
+    }
+  ],
+  "render_directives": {}
+}

@@ -1,0 +1,34 @@
+{
+  "index_version": "1.0.0",
+  "jobs": {
+    "job-20261201-kby9tm": {
+      "inbox_folder": "upload-grade3-fractions-2026-12-01",
+      "inbox_path": "04_DRIVE_IO_BUS/01_INBOX_RAW/upload-grade3-fractions-2026-12-01"
+    },
+    "job-20261201-2pb2ej": {
+      "inbox_folder": "upload-grade3-fractions-draft2-2026-12-01",
+      "inbox_path": "04_DRIVE_IO_BUS/01_INBOX_RAW/upload-grade3-fractions-draft2-2026-12-01"
+    },
+    "job-20261202-real01": {
+      "inbox_folder": "job-20261202-real01",
+      "inbox_path": "04_DRIVE_IO_BUS/01_INBOX_RAW/job-20261202-real01"
+    }
+  },
+  "folders": {
+    "upload-grade3-fractions-2026-12-01": {
+      "job_id": "job-20261201-kby9tm",
+      "decision": "MINTED",
+      "decided_at": "2026-12-01T22:22:00Z"
+    },
+    "upload-grade3-fractions-draft2-2026-12-01": {
+      "job_id": "job-20261201-2pb2ej",
+      "decision": "MINTED",
+      "decided_at": "2026-12-01T22:22:07Z"
+    },
+    "job-20261202-real01": {
+      "job_id": "job-20261202-real01",
+      "decision": "MINTED",
+      "decided_at": "2026-12-02T11:58:26Z"
+    }
+  }
+}

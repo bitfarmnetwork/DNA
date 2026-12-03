@@ -1,0 +1,18 @@
+$ bookfactory run-job upload-grade3-fractions-2026-12-01   # idempotent replay
+job-20261201-kby9tm: PUBLISHED (terminal) -> 04_DRIVE_IO_BUS/07_OUTBOX_PUBLISHED/job-20261201-kby9tm/
+
+$ bookfactory audit-pdf job-20261201-kby9tm.sample.pdf --intent screen --trim A4 --expect-color rgb-full
+job-20261201-kby9tm.sample.pdf: PASS (7 pages, screen, trim A4, DPI floor 150)
+
+$ bookfactory audit-pdf job-20261201-kby9tm.ink-saving.pdf --intent print --trim A4 --bleed 3 --expect-color grayscale
+job-20261201-kby9tm.ink-saving.pdf: PASS (16 pages, print, trim A4, DPI floor 300)
+
+$ bookfactory retry-job job-20261201-kby9tm   # published releases are immutable
+bookfactory: published releases are immutable; corrections spawn a new job (upload again or run-job <folder> --force)
+
+$ tray3-qa baseline capture job-20261201-kby9tm
+baseline theme-e2e-specimen@1.0.0-lineage-1d7a161500a6 captured (12 pages)
+
+$ bookfactory fingerprint upload-grade3-fractions-2026-12-01
+fingerprint d0bf5c9aa6ac8268fed5373aa7e6191d1d74ef78bce1ba0e3c678b1bcd316706
+components {"fingerprint_version": "1.0.0", "raw_dataset": "1d7a161500a62959f102f746ca60fbce748087d2f91d21d2303ec284a0c0d7d7", "theme_pack": {"theme_id": "theme-e2e-specimen", "version": "1.0.0", "theme_hash": "67f010a664592338613c3f76462749b40acfef4752df4db796f14d066775781a", "tree_hash": "8b747d71b870229cfee97551dc5e87b788aea86d36701d1b4aa9e1b13b6da6c1"}, "css_overrides": null, "template_version": {"theme_

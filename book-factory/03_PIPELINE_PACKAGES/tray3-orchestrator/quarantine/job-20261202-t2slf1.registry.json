@@ -1,0 +1,19 @@
+{
+  "registry_version": "1.0.0",
+  "job_id": "job-20261202-t2slf1",
+  "status": "QUARANTINED_ORPHAN",
+  "quarantined_at": "2026-12-02T12:00:00Z",
+  "quarantined_by": "AGENT_05",
+  "error_code": "E801",
+  "reason": "Un-orchestrated smoke-test orphan artifacts detected in 04_STAGE_COMPOSED and 05_STAGE_RENDERED without job-manifest.json, intake record, raw-extracted.json, or validated-book.json; carries synthetic ccc... dataset hash and non-contract .composed-bundle.zip / misplaced sample.pdf. Drive capabilities.can_trash=false under non-owner editor permissions; quarantined in registry and flagged for Drive folder owner trash cleanup.",
+  "orphan_drive_files": [
+    { "stage": "04_STAGE_COMPOSED", "name": "job-20261202-t2slf1.compose.complete.json", "drive_file_id": "1U4qOw5LAMTD9Cnhm2EQ4jG-NzCGUC4tH" },
+    { "stage": "04_STAGE_COMPOSED", "name": "job-20261202-t2slf1.composed-manifest.json", "drive_file_id": "14eMNIT06ZSBFUmPN51sPWPIYpx7PwhOQ" },
+    { "stage": "04_STAGE_COMPOSED", "name": "job-20261202-t2slf1.composed-bundle.zip", "drive_file_id": "1Gx7o1y5D4nJTPM5IlLKRA4EroZqrR74X" },
+    { "stage": "05_STAGE_RENDERED", "name": "job-20261202-t2slf1.render.complete.json", "drive_file_id": "1w4vDnkMfCDtl2GT0kwKJohI0SxNDWDq3" },
+    { "stage": "05_STAGE_RENDERED", "name": "job-20261202-t2slf1.render-manifest.json", "drive_file_id": "1AXTPHatoX81yEdxtW4iiRiQ0gr0kRwDp" },
+    { "stage": "05_STAGE_RENDERED", "name": "job-20261202-t2slf1.sample.pdf", "drive_file_id": "1MRIUCsCpffpDgtMs_AxZ5lKkTzoiOfXc" },
+    { "stage": "05_STAGE_RENDERED", "name": "job-20261202-t2slf1.ink-saving.pdf", "drive_file_id": "1gsIdgNF327rnM7qGA3w4zo-XwrJF58JR" },
+    { "stage": "05_STAGE_RENDERED", "name": "job-20261202-t2slf1.full-colour.pdf", "drive_file_id": "1pkEwfhQj9btlFKX3n-0ujUdi-qdWSsit" }
+  ]
+}

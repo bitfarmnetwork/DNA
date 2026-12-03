@@ -1,0 +1,54 @@
+{
+  "intake_version": "1.0.0",
+  "inbox_folder": "upload-grade3-fractions-draft2-2026-12-01",
+  "inbox_path": "04_DRIVE_IO_BUS/01_INBOX_RAW/upload-grade3-fractions-draft2-2026-12-01",
+  "job_id": "job-20261201-2pb2ej",
+  "decision": "MINTED",
+  "request_fingerprint": "e6e98b882fe69e5d2516da472fb56259ca666ba76ca700da80e3adcc98b33afc",
+  "components": {
+    "fingerprint_version": "1.0.0",
+    "raw_dataset": "9ae1f244902f4fa8a1119f17563d719c67ce5aa60f4fd67f659faa1c62e03ce4",
+    "theme_pack": {
+      "theme_id": "theme-e2e-specimen",
+      "version": "1.0.0",
+      "theme_hash": "67f010a664592338613c3f76462749b40acfef4752df4db796f14d066775781a",
+      "tree_hash": "8b747d71b870229cfee97551dc5e87b788aea86d36701d1b4aa9e1b13b6da6c1"
+    },
+    "css_overrides": null,
+    "template_version": {
+      "theme_version": "1.0.0",
+      "layout_hash": "e11b4d3a0b777a41321b72d13dc08be6b146074b703be464f424599f33485583",
+      "pipeline_release": "bookfactory-pipeline@1.0.0"
+    }
+  },
+  "dataset_hash": "9ae1f244902f4fa8a1119f17563d719c67ce5aa60f4fd67f659faa1c62e03ce4",
+  "theme_pack_id": "theme-e2e-specimen",
+  "hints": {
+    "title_hint": "Fractions Around Us — Grade 3 Workbook (Draft 2)",
+    "language": "en-GB",
+    "target_group": "primary-lower",
+    "trim_hint": "A4",
+    "theme_pack_hint": "theme-e2e-specimen",
+    "priority": "normal"
+  },
+  "hint_errors": [],
+  "files": [
+    {
+      "file_name": "Grade3_Fractions_Workbook_v2.docx",
+      "sha256": "8bf211b3ac4c7b1a7f5e2b64dd0f6f0b88ea7c4c90f8df1cd8584cb28322db40",
+      "size": 8094
+    },
+    {
+      "file_name": "answers.csv",
+      "sha256": "4ef6c67c48d8d98b34ecf9a2ab2c9778038068d7802c0fc211e64b3dc67f8062",
+      "size": 448
+    },
+    {
+      "file_name": "ingest-hints.json",
+      "sha256": "ec9eef58e8a22633358808fd77ddf90685a3f989ebde93122b112b3d5e0f2b87",
+      "size": 219
+    }
+  ],
+  "rejected_files": [],
+  "decided_at": "2026-12-01T22:22:07Z"
+}

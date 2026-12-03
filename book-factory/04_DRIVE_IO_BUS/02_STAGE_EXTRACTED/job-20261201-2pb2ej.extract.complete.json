@@ -1,0 +1,18 @@
+{
+  "job_id": "job-20261201-2pb2ej",
+  "stage": "extract",
+  "artifacts": [
+    "job-20261201-2pb2ej.raw-extracted.json",
+    "job-20261201-2pb2ej.source-manifest.json",
+    "job-20261201-2pb2ej.assets/Grade3_Fractions_Workbook_v2-fraction-bars.png"
+  ],
+  "sha256": {
+    "job-20261201-2pb2ej.raw-extracted.json": "05506368183752b4d6eda7bc2e164f0e3ca83f3f12c7dcda71f6621548394d97",
+    "job-20261201-2pb2ej.source-manifest.json": "457a8f1f6f6c4b47211c39343d67180f9383a8816b46287c7876b90b62babb11",
+    "job-20261201-2pb2ej.assets/Grade3_Fractions_Workbook_v2-fraction-bars.png": "ce5987087aca0559974c63a97832e20bed232d0e533e516c6676a17c3c735f94"
+  },
+  "written_at": "2026-12-01T22:22:07Z",
+  "producer": "AGENT_01",
+  "simulated": true,
+  "harness": "reference-workers@1.0.0"
+}

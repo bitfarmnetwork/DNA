@@ -1,0 +1,475 @@
+{
+  "manifest_version": "1.0.0",
+  "job_id": "job-20261202-real01",
+  "created_at": "2026-12-02T11:58:26Z",
+  "updated_at": "2026-12-02T11:58:34Z",
+  "state": "PUBLISHED",
+  "priority": "high",
+  "review_decision": null,
+  "drive": {
+    "root_folder_id": "1Ck60KiBphFIUYijXvnI5SdvVycKxDXlK",
+    "bus": {
+      "inbox_raw": {
+        "path": "04_DRIVE_IO_BUS/01_INBOX_RAW/",
+        "folder_id": "1WWbU7mUqKN849B_UBi34u3k7NaWfOhar"
+      },
+      "stage_extracted": {
+        "path": "04_DRIVE_IO_BUS/02_STAGE_EXTRACTED/",
+        "folder_id": "1Q2Ul1yJ5nDc_m886KeBIBO_KJqu2CLY3"
+      },
+      "stage_validated": {
+        "path": "04_DRIVE_IO_BUS/03_STAGE_VALIDATED/",
+        "folder_id": "1ke_iLSjw0-oQNjsBXieD0tseSbZHhxKO"
+      },
+      "stage_composed": {
+        "path": "04_DRIVE_IO_BUS/04_STAGE_COMPOSED/",
+        "folder_id": "1fGQewMhthjy3BFnOH-8oEHNA-5_d4Fo9"
+      },
+      "stage_rendered": {
+        "path": "04_DRIVE_IO_BUS/05_STAGE_RENDERED/",
+        "folder_id": "1dh6NYmfhycB152hI_E7bp5Nw0dHJupam"
+      },
+      "stage_qa_reports": {
+        "path": "04_DRIVE_IO_BUS/06_STAGE_QA_REPORTS/",
+        "folder_id": "1Fi8UUIIt1OD4sR5EvUsIuPp3aYNdTZJ-"
+      },
+      "outbox_published": {
+        "path": "04_DRIVE_IO_BUS/07_OUTBOX_PUBLISHED/",
+        "folder_id": "1YPUKvdgAQ7r-dnr5iuJ_3FH-eVuuuKlE"
+      }
+    }
+  },
+  "artifacts": [
+    {
+      "artifact_name": "job-20261202-real01.raw-extracted.json",
+      "stage": "extract",
+      "drive_file_id": "localfs:4452e7023f613c26116e3fb1",
+      "sha256": "57d0c90bc33ab2708e51bc2633955146f19e947d968f54d2d207eb565edea214",
+      "schema_ref": "https://book-factory.local/schemas/raw-extracted.schema.json",
+      "written_at": "2026-12-02T11:58:26Z",
+      "written_by": "AGENT_01"
+    },
+    {
+      "artifact_name": "job-20261202-real01.source-manifest.json",
+      "stage": "extract",
+      "drive_file_id": "localfs:16b0b69aa8f6d4cf74b0c30a",
+      "sha256": "7e1c72545c8881e0842426e5e1921154598965d603fa7ca0627bfd23ecd3997e",
+      "schema_ref": "https://book-factory.local/schemas/raw-extracted.schema.json#/$defs/source_manifest_document",
+      "written_at": "2026-12-02T11:58:26Z",
+      "written_by": "AGENT_01"
+    },
+    {
+      "artifact_name": "job-20261202-real01.extract.complete.json",
+      "stage": "extract",
+      "drive_file_id": "localfs:7a7b62aac631d1a359c33efe",
+      "sha256": "764322950fe97d9691d7117b59c0752c012453f6c4907373332f7c9c539dce76",
+      "schema_ref": null,
+      "written_at": "2026-12-02T11:58:26Z",
+      "written_by": "AGENT_01"
+    },
+    {
+      "artifact_name": "job-20261202-real01.validated-book.json",
+      "stage": "validate",
+      "drive_file_id": "localfs:1303a6f8aca61d2ec93984a0",
+      "sha256": "0ba4ba0deae95d8eabd1fd6b923ccbb73977e4898010137156bbe7a01730e72b",
+      "schema_ref": "https://book-factory.local/schemas/validated-book.schema.json",
+      "written_at": "2026-12-02T11:58:26Z",
+      "written_by": "AGENT_02"
+    },
+    {
+      "artifact_name": "job-20261202-real01.validate.complete.json",
+      "stage": "validate",
+      "drive_file_id": "localfs:9d14f1d75ca4b9626c913152",
+      "sha256": "8a0071a4aa67b761af3070ac5818f04892571330ed475a758a4f30c17758be82",
+      "schema_ref": null,
+      "written_at": "2026-12-02T11:58:26Z",
+      "written_by": "AGENT_02"
+    },
+    {
+      "artifact_name": "job-20261202-real01.composed-manifest.json",
+      "stage": "compose",
+      "drive_file_id": "localfs:eb1a0ef475ed1285881ab205",
+      "sha256": "a0cc572a39ebdd1d4f433cb0f69c882010be27be69be2a86bf0deb20b4e6ca5f",
+      "schema_ref": null,
+      "written_at": "2026-12-02T11:58:27Z",
+      "written_by": "AGENT_03"
+    },
+    {
+      "artifact_name": "job-20261202-real01.compose.complete.json",
+      "stage": "compose",
+      "drive_file_id": "localfs:376f3524775cc49c4a545a2c",
+      "sha256": "6e7c546eb5cf94d1fd4c85312fb853099a884c81d9569e5575b089559b54a64a",
+      "schema_ref": null,
+      "written_at": "2026-12-02T11:58:27Z",
+      "written_by": "AGENT_03"
+    },
+    {
+      "artifact_name": "job-20261202-real01.full-colour.pdf",
+      "stage": "render",
+      "drive_file_id": "localfs:99eff60b3ba863f4577c0a5b",
+      "sha256": "14ccd9494b459a9c611c31f568df1dc2bf4548f7e1081bf4f8987e5089560f4c",
+      "schema_ref": null,
+      "written_at": "2026-12-02T11:58:28Z",
+      "written_by": "AGENT_04"
+    },
+    {
+      "artifact_name": "job-20261202-real01.ink-saving.pdf",
+      "stage": "render",
+      "drive_file_id": "localfs:fc76af43fa305acb3af964db",
+      "sha256": "347205bc4eae458d3dfe9ba28c7ca7cb80464773337a7e1419bfe7f48f5e4e7b",
+      "schema_ref": null,
+      "written_at": "2026-12-02T11:58:28Z",
+      "written_by": "AGENT_04"
+    },
+    {
+      "artifact_name": "job-20261202-real01.render-manifest.json",
+      "stage": "render",
+      "drive_file_id": "localfs:1b7fa7d8a59dc87c57c0f39b",
+      "sha256": "440e5cae3ecabf52fe3a06e59b538459cac3d0f281dac36c93e65e49b1e30252",
+      "schema_ref": null,
+      "written_at": "2026-12-02T11:58:28Z",
+      "written_by": "AGENT_04"
+    },
+    {
+      "artifact_name": "job-20261202-real01.render.complete.json",
+      "stage": "render",
+      "drive_file_id": "localfs:175c7c3587251032673eecb5",
+      "sha256": "7e4e57372934c481533d1bc05ebb1ea52f1bc0e4fd72234e8edfcc6368ae42a2",
+      "schema_ref": null,
+      "written_at": "2026-12-02T11:58:28Z",
+      "written_by": "AGENT_04"
+    },
+    {
+      "artifact_name": "job-20261202-real01.qa-report.json",
+      "stage": "qa",
+      "drive_file_id": "localfs:846a4da9a0dd9d2c927779cc",
+      "sha256": "b0983a02ba75750bba18a2e9d2f50d304a925400b73f49c1873d3891b0310cd1",
+      "schema_ref": "https://book-factory.local/schemas/qa-report.schema.json",
+      "written_at": "2026-12-02T11:58:33Z",
+      "written_by": "AGENT_06"
+    },
+    {
+      "artifact_name": "job-20261202-real01.qa.complete.json",
+      "stage": "qa",
+      "drive_file_id": "localfs:5e6c2b27f10f996cb94f8ec4",
+      "sha256": "0e888a4a45b4d86f24f1583e0b060195c0ab238ffc13bb5bb1e840ebcc043855",
+      "schema_ref": null,
+      "written_at": "2026-12-02T11:58:33Z",
+      "written_by": "AGENT_06"
+    },
+    {
+      "artifact_name": "job-20261202-real01/job-20261202-real01.full-colour.pdf",
+      "stage": "publish",
+      "drive_file_id": "localfs:3b649334f535657771d52aee",
+      "sha256": "14ccd9494b459a9c611c31f568df1dc2bf4548f7e1081bf4f8987e5089560f4c",
+      "schema_ref": null,
+      "written_at": "2026-12-02T11:58:34Z",
+      "written_by": "AGENT_05"
+    },
+    {
+      "artifact_name": "job-20261202-real01/job-20261202-real01.ink-saving.pdf",
+      "stage": "publish",
+      "drive_file_id": "localfs:bb76d5f51b4bafefdc16d018",
+      "sha256": "347205bc4eae458d3dfe9ba28c7ca7cb80464773337a7e1419bfe7f48f5e4e7b",
+      "schema_ref": null,
+      "written_at": "2026-12-02T11:58:34Z",
+      "written_by": "AGENT_05"
+    },
+    {
+      "artifact_name": "job-20261202-real01/job-20261202-real01.qa-report.json",
+      "stage": "publish",
+      "drive_file_id": "localfs:f978fb2927576a22f093e990",
+      "sha256": "b0983a02ba75750bba18a2e9d2f50d304a925400b73f49c1873d3891b0310cd1",
+      "schema_ref": "https://book-factory.local/schemas/qa-report.schema.json",
+      "written_at": "2026-12-02T11:58:34Z",
+      "written_by": "AGENT_05"
+    },
+    {
+      "artifact_name": "job-20261202-real01/job-20261202-real01.validated-book.json",
+      "stage": "publish",
+      "drive_file_id": "localfs:7927a693d96c2e0884d5d59b",
+      "sha256": "0ba4ba0deae95d8eabd1fd6b923ccbb73977e4898010137156bbe7a01730e72b",
+      "schema_ref": "https://book-factory.local/schemas/validated-book.schema.json",
+      "written_at": "2026-12-02T11:58:34Z",
+      "written_by": "AGENT_05"
+    },
+    {
+      "artifact_name": "job-20261202-real01/job-20261202-real01.raw-extracted.json",
+      "stage": "publish",
+      "drive_file_id": "localfs:6acdf1e7a070fbe8d5328ec3",
+      "sha256": "57d0c90bc33ab2708e51bc2633955146f19e947d968f54d2d207eb565edea214",
+      "schema_ref": "https://book-factory.local/schemas/raw-extracted.schema.json",
+      "written_at": "2026-12-02T11:58:34Z",
+      "written_by": "AGENT_05"
+    },
+    {
+      "artifact_name": "job-20261202-real01/job-20261202-real01.source-manifest.json",
+      "stage": "publish",
+      "drive_file_id": "localfs:a0b192469e850445a2d4140f",
+      "sha256": "7e1c72545c8881e0842426e5e1921154598965d603fa7ca0627bfd23ecd3997e",
+      "schema_ref": null,
+      "written_at": "2026-12-02T11:58:34Z",
+      "written_by": "AGENT_05"
+    },
+    {
+      "artifact_name": "job-20261202-real01/job-20261202-real01.composed-manifest.json",
+      "stage": "publish",
+      "drive_file_id": "localfs:22fbfba267742d62eb58cbc4",
+      "sha256": "a0cc572a39ebdd1d4f433cb0f69c882010be27be69be2a86bf0deb20b4e6ca5f",
+      "schema_ref": null,
+      "written_at": "2026-12-02T11:58:34Z",
+      "written_by": "AGENT_05"
+    },
+    {
+      "artifact_name": "job-20261202-real01/job-20261202-real01.render-manifest.json",
+      "stage": "publish",
+      "drive_file_id": "localfs:9edf01914605fd63f0cb5d9c",
+      "sha256": "440e5cae3ecabf52fe3a06e59b538459cac3d0f281dac36c93e65e49b1e30252",
+      "schema_ref": null,
+      "written_at": "2026-12-02T11:58:34Z",
+      "written_by": "AGENT_05"
+    },
+    {
+      "artifact_name": "job-20261202-real01/job-20261202-real01.sample.pdf",
+      "stage": "publish",
+      "drive_file_id": "localfs:ba96f9d4dd650f38021aa7eb",
+      "sha256": "e6ee9b17350d28e1d177fefd4d136bcb768415bc9a6b72d13522d7eb3be6600b",
+      "schema_ref": null,
+      "written_at": "2026-12-02T11:58:34Z",
+      "written_by": "AGENT_05"
+    },
+    {
+      "artifact_name": "job-20261202-real01/job-20261202-real01.book-metadata.json",
+      "stage": "publish",
+      "drive_file_id": "localfs:c5dc253f02bc2b2368fafa4b",
+      "sha256": "62e7046af465e828d0ed786bc262530ab73e4f735d48087f34d52d93be979b29",
+      "schema_ref": null,
+      "written_at": "2026-12-02T11:58:34Z",
+      "written_by": "AGENT_05"
+    },
+    {
+      "artifact_name": "job-20261202-real01/job-20261202-real01.release.json",
+      "stage": "publish",
+      "drive_file_id": "localfs:11b750bb655ed27720aa5d33",
+      "sha256": "327f45a030668742fb56ec2c4dcb220d528512b23c914eedc2c2913fbd81788c",
+      "schema_ref": null,
+      "written_at": "2026-12-02T11:58:34Z",
+      "written_by": "AGENT_05"
+    },
+    {
+      "artifact_name": "job-20261202-real01.publish.complete.json",
+      "stage": "publish",
+      "drive_file_id": "localfs:056554dde74f01c8f115524c",
+      "sha256": "732f086a6ab33f6bf851f6b17310121bcb623ead48ca63b57de58d3e12ed89f1",
+      "schema_ref": null,
+      "written_at": "2026-12-02T11:58:34Z",
+      "written_by": "AGENT_05"
+    }
+  ],
+  "versions": {
+    "dataset_hash": "b405a194f9e740c2bd4ba5d65096a3688377ef6110e07c39f8c2896dd6ac6fe9",
+    "theme_pack_id": "theme-polybees-academic",
+    "theme_pack_version": "1.0.0",
+    "theme_hash": "ad282185add8b15dbe8e174a8e92d997b58c3fd5a3c5247108e551b60f5f0a4b",
+    "composed_hash": "64880e113cc6f9ee8c638af5113e673d77639918e2a5376c4a1ad2870749fae6",
+    "rendered_hash": {
+      "full-colour": "14ccd9494b459a9c611c31f568df1dc2bf4548f7e1081bf4f8987e5089560f4c",
+      "ink-saving": "347205bc4eae458d3dfe9ba28c7ca7cb80464773337a7e1419bfe7f48f5e4e7b"
+    }
+  },
+  "lock": null,
+  "retries": {
+    "extract": {
+      "count": 0,
+      "max_attempts": 3,
+      "last_error_code": null,
+      "last_error_at": "2026-12-02T11:58:26Z"
+    },
+    "validate": {
+      "count": 0,
+      "max_attempts": 3,
+      "last_error_code": null,
+      "last_error_at": "2026-12-02T11:58:26Z"
+    },
+    "compose": {
+      "count": 0,
+      "max_attempts": 3,
+      "last_error_code": null,
+      "last_error_at": "2026-12-02T11:58:26Z"
+    },
+    "render": {
+      "count": 0,
+      "max_attempts": 3,
+      "last_error_code": null,
+      "last_error_at": "2026-12-02T11:58:26Z"
+    },
+    "qa": {
+      "count": 0,
+      "max_attempts": 3,
+      "last_error_code": null,
+      "last_error_at": "2026-12-02T11:58:26Z"
+    }
+  },
+  "qa": {
+    "gate_status": "PASS",
+    "report_artifact": "job-20261202-real01.qa-report.json",
+    "checked_at": "2026-12-02T11:58:33Z"
+  },
+  "history": [
+    {
+      "at": "2026-12-02T11:58:26Z",
+      "actor": "AGENT_05",
+      "to_state": "CREATED",
+      "note": "minted from 01_INBOX_RAW/job-20261202-real01; request fingerprint 07de7e05e20a725b…; schema mode strict"
+    },
+    {
+      "at": "2026-12-02T11:58:26Z",
+      "actor": "AGENT_05",
+      "from_state": "CREATED",
+      "to_state": "QUEUED_EXTRACT",
+      "note": "[job_folder_sealed] job folder 01_INBOX_RAW/job-20261202-real01 sealed (3 source file(s)); announced to AGENT_01"
+    },
+    {
+      "at": "2026-12-02T11:58:26Z",
+      "actor": "AGENT_01",
+      "from_state": "QUEUED_EXTRACT",
+      "to_state": "EXTRACTING",
+      "note": "[lease_acquired] lease granted to AGENT_01 until 2026-12-02T12:13:26Z (token b98a96…)"
+    },
+    {
+      "at": "2026-12-02T11:58:26Z",
+      "actor": "AGENT_01",
+      "to_state": "EXTRACTING",
+      "note": "[@book-factory/tray1-extractor@1.0.0] 38 blocks from 4 file(s) (heading:8 paragraph:12 list_item:8 table:3 image:1 caption:2 footnote_ref:1 quote:3); dataset_hash b405a194f9e7…"
+    },
+    {
+      "at": "2026-12-02T11:58:26Z",
+      "actor": "AGENT_01",
+      "from_state": "EXTRACTING",
+      "to_state": "EXTRACTED",
+      "note": "[stage_sentinel_written] extract sentinel verified (3 artifact(s) sha256-checked); dataset_hash b405a194f9e7… matches intake"
+    },
+    {
+      "at": "2026-12-02T11:58:26Z",
+      "actor": "AGENT_05",
+      "from_state": "EXTRACTED",
+      "to_state": "QUEUED_VALIDATE",
+      "note": "[handoff] extract sentinel present"
+    },
+    {
+      "at": "2026-12-02T11:58:26Z",
+      "actor": "AGENT_02",
+      "from_state": "QUEUED_VALIDATE",
+      "to_state": "VALIDATING",
+      "note": "[lease_acquired] lease granted to AGENT_02 until 2026-12-02T12:13:26Z (token 39e80a…)"
+    },
+    {
+      "at": "2026-12-02T11:58:26Z",
+      "actor": "AGENT_02",
+      "to_state": "VALIDATING",
+      "note": "[@book-factory/tray1-editorial@1.0.0] 2 chapters / 3 sections / 15 blocks / 3 exercises (3 keys resolved) / 1 footnotes / 1 cues; theme theme-polybees-academic; schema strict"
+    },
+    {
+      "at": "2026-12-02T11:58:26Z",
+      "actor": "AGENT_02",
+      "from_state": "VALIDATING",
+      "to_state": "VALIDATED",
+      "note": "[stage_sentinel_written] validate sentinel verified (1 artifact(s) sha256-checked); lineage verified; theme theme-polybees-academic@1.0.0"
+    },
+    {
+      "at": "2026-12-02T11:58:26Z",
+      "actor": "AGENT_05",
+      "from_state": "VALIDATED",
+      "to_state": "QUEUED_COMPOSE",
+      "note": "[handoff] validate sentinel present; theme theme-polybees-academic@1.0.0 resolved (theme_hash ad282185add8…)"
+    },
+    {
+      "at": "2026-12-02T11:58:26Z",
+      "actor": "AGENT_03",
+      "from_state": "QUEUED_COMPOSE",
+      "to_state": "COMPOSING",
+      "note": "[lease_acquired] lease granted to AGENT_03 until 2026-12-02T12:13:26Z (token 14ee21…)"
+    },
+    {
+      "at": "2026-12-02T11:58:27Z",
+      "actor": "AGENT_03",
+      "to_state": "COMPOSING",
+      "note": "[@book-factory/tray2-designer@1.0.0] bundle 13 files, composed_hash 64880e113cc6…, est. 10 pp, overrides {}, 0 warning(s)"
+    },
+    {
+      "at": "2026-12-02T11:58:27Z",
+      "actor": "AGENT_03",
+      "from_state": "COMPOSING",
+      "to_state": "COMPOSED",
+      "note": "[stage_sentinel_written] compose sentinel verified (14 artifact(s) sha256-checked); composed_hash 64880e113cc6… over 13 bundle files"
+    },
+    {
+      "at": "2026-12-02T11:58:27Z",
+      "actor": "AGENT_05",
+      "from_state": "COMPOSED",
+      "to_state": "QUEUED_RENDER",
+      "note": "[handoff] compose sentinel present; composed_hash 64880e113cc6…"
+    },
+    {
+      "at": "2026-12-02T11:58:27Z",
+      "actor": "AGENT_04",
+      "from_state": "QUEUED_RENDER",
+      "to_state": "RENDERING",
+      "note": "[lease_acquired] lease granted to AGENT_04 until 2026-12-02T12:13:27Z (token 768a79…)"
+    },
+    {
+      "at": "2026-12-02T11:58:28Z",
+      "actor": "AGENT_04",
+      "to_state": "RENDERING",
+      "note": "[@book-factory/tray2-renderer@1.0.0] rendered 10 pp x 2 editions (Paged.js 0.4.3, Chromium 158.0.8127.0); fix iterations 2; fonts 5"
+    },
+    {
+      "at": "2026-12-02T11:58:28Z",
+      "actor": "AGENT_04",
+      "from_state": "RENDERING",
+      "to_state": "RENDERED",
+      "note": "[stage_sentinel_written] render sentinel verified (3 artifact(s) sha256-checked); rendered_hash full-colour 14ccd9494b45…, ink-saving 347205bc4eae…"
+    },
+    {
+      "at": "2026-12-02T11:58:28Z",
+      "actor": "AGENT_05",
+      "from_state": "RENDERED",
+      "to_state": "QUEUED_QA",
+      "note": "[handoff] render sentinel present"
+    },
+    {
+      "at": "2026-12-02T11:58:28Z",
+      "actor": "AGENT_06",
+      "from_state": "QUEUED_QA",
+      "to_state": "QA_RUNNING",
+      "note": "[lease_acquired] lease granted to AGENT_06 until 2026-12-02T12:13:28Z (token 23bfd2…)"
+    },
+    {
+      "at": "2026-12-02T11:58:33Z",
+      "actor": "AGENT_06",
+      "to_state": "QA_RUNNING",
+      "note": "QA battery complete on full-colour(10p) + ink-saving(10p): gate PASS, 0 blocker(s), 1 warning(s), profile short_book"
+    },
+    {
+      "at": "2026-12-02T11:58:33Z",
+      "actor": "AGENT_06",
+      "from_state": "QA_RUNNING",
+      "to_state": "QA_PASSED",
+      "note": "[gate_verdict] gate PASS: 0 blocker(s) [-], 1 warning(s); report sha256 b0983a02ba75…"
+    },
+    {
+      "at": "2026-12-02T11:58:33Z",
+      "actor": "AGENT_05",
+      "from_state": "QA_PASSED",
+      "to_state": "PUBLISHING",
+      "note": "[handoff] qa sentinel present; release approved by AGENT_06 automated preflight gate at 2026-12-02T11:58:33Z"
+    },
+    {
+      "at": "2026-12-02T11:58:34Z",
+      "actor": "AGENT_05",
+      "from_state": "PUBLISHING",
+      "to_state": "PUBLISHED",
+      "note": "[publish_sentinel_written] outbox bundle complete: 11 artifacts (9 governed + 2 storefront) in 07_OUTBOX_PUBLISHED/job-20261202-real01/; publish sentinel written last; build 07de7e05e20a725b…"
+    }
+  ]
+}

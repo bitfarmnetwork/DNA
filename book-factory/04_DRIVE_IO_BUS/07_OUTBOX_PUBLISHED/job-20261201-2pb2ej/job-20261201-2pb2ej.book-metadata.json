@@ -1,0 +1,185 @@
+{
+  "metadata_version": "1.0.0",
+  "job_id": "job-20261201-2pb2ej",
+  "sku": "SKU-20261201-2N9AE1",
+  "isbn": null,
+  "title": "Fractions Around Us — Grade 3 Workbook (Draft 2)",
+  "subtitle": "A hands-on workbook for curious young mathematicians",
+  "localized_title": {
+    "en-GB": "Fractions Around Us — Grade 3 Workbook (Draft 2)"
+  },
+  "author": "Amara Okafor",
+  "publisher": "Polybees Learning Press",
+  "language": "en-GB",
+  "target_age": {
+    "min_years": 7,
+    "max_years": 9
+  },
+  "grade_group": "primary-lower",
+  "trim": {
+    "preset": "A4"
+  },
+  "page_count": 16,
+  "editions": [
+    {
+      "edition": "full-colour",
+      "file": "job-20261201-2pb2ej.full-colour.pdf",
+      "sha256": "0cd0f1332c4e5515620b9702f569655ef5274d4d31b5c28078b38729f363b3aa",
+      "bytes": 162169,
+      "page_count": 16,
+      "color_mode": "rgb-full"
+    },
+    {
+      "edition": "ink-saving",
+      "file": "job-20261201-2pb2ej.ink-saving.pdf",
+      "sha256": "8d1ab0f81b6b1437dc397247bc8435b07cb3d571abf14499473bdc42222265c7",
+      "bytes": 186017,
+      "page_count": 16,
+      "color_mode": "grayscale"
+    }
+  ],
+  "sample": {
+    "file": "job-20261201-2pb2ej.sample.pdf",
+    "sha256": "0fdf4180c02577642dc76c32033c8676d2d94e9f16edf8e29c5ddd0c3dc4f138",
+    "bytes": 58179,
+    "page_count": 7,
+    "pages_included": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "dropped_out_of_sample_links": 11,
+    "audit": {
+      "verdict": "PASS",
+      "intent": "screen",
+      "image_dpi_threshold": 150,
+      "checks": {
+        "fonts": "PASS",
+        "images": "PASS",
+        "overflow": "PASS",
+        "orphan_headings": "PASS",
+        "blank_pages": "PASS",
+        "pagination": "PASS",
+        "hyperlinks": "PASS",
+        "metadata": "PASS",
+        "color_mode": "PASS",
+        "bleed_crop": "PASS",
+        "visual_diff": "PASS",
+        "toc_accuracy": "PASS"
+      }
+    }
+  },
+  "toc": [
+    {
+      "level": 1,
+      "title": "What Is a Fraction?"
+    },
+    {
+      "level": 2,
+      "title": "Equal Parts of a Whole"
+    },
+    {
+      "level": 2,
+      "title": "Naming Fractions"
+    },
+    {
+      "level": 1,
+      "title": "Comparing Fractions"
+    },
+    {
+      "level": 2,
+      "title": "Same Denominator, Different Numerators"
+    },
+    {
+      "level": 2,
+      "title": "Unit Fractions"
+    },
+    {
+      "level": 1,
+      "title": "Fractions on a Number Line"
+    },
+    {
+      "level": 2,
+      "title": "Marking Halves and Quarters"
+    },
+    {
+      "level": 2,
+      "title": "Equivalent Fractions"
+    },
+    {
+      "level": 1,
+      "title": "Fractions in Everyday Life"
+    },
+    {
+      "level": 2,
+      "title": "Sharing Food Fairly"
+    },
+    {
+      "level": 2,
+      "title": "Measuring and Cooking"
+    },
+    {
+      "level": 1,
+      "title": "Review and Assessment"
+    },
+    {
+      "level": 2,
+      "title": "Putting It All Together"
+    }
+  ],
+  "theme": {
+    "theme_pack_id": "theme-e2e-specimen",
+    "theme_pack_version": "1.0.0",
+    "theme_hash": "67f010a664592338613c3f76462749b40acfef4752df4db796f14d066775781a"
+  },
+  "lineage": {
+    "dataset_hash": "9ae1f244902f4fa8a1119f17563d719c67ce5aa60f4fd67f659faa1c62e03ce4",
+    "composed_hash": "3cd96204f38d1cb09af0bf6dc971fa55011a858382a598d664d8cbb016e881fb",
+    "rendered_hash": {
+      "full-colour": "0cd0f1332c4e5515620b9702f569655ef5274d4d31b5c28078b38729f363b3aa",
+      "ink-saving": "8d1ab0f81b6b1437dc397247bc8435b07cb3d571abf14499473bdc42222265c7"
+    },
+    "request_fingerprint": "e6e98b882fe69e5d2516da472fb56259ca666ba76ca700da80e3adcc98b33afc",
+    "build_fingerprint": "94bd5a7965cc2d7c849548b237be36bdaeaf840e4e0eadec645361085987e403"
+  },
+  "qa": {
+    "gate_status": "PASS",
+    "checked_at": "2026-12-01T22:22:17Z",
+    "report_sha256": "316bbb811d852e18fe96d894daaca7a30fec31a93451cd3ad1e321a64180e5c1",
+    "stress_profile": "standard",
+    "warnings": 1
+  },
+  "published_at": "2026-12-01T22:22:17Z",
+  "storefront": {
+    "r2": {
+      "objects": {
+        "full-colour": "books/SKU-20261201-2N9AE1/job-20261201-2pb2ej/full-colour.pdf",
+        "ink-saving": "books/SKU-20261201-2N9AE1/job-20261201-2pb2ej/ink-saving.pdf",
+        "sample": "books/SKU-20261201-2N9AE1/job-20261201-2pb2ej/sample.pdf",
+        "metadata": "books/SKU-20261201-2N9AE1/job-20261201-2pb2ej/book-metadata.json"
+      }
+    },
+    "d1": {
+      "table": "books",
+      "row": {
+        "sku": "SKU-20261201-2N9AE1",
+        "job_id": "job-20261201-2pb2ej",
+        "title": "Fractions Around Us — Grade 3 Workbook (Draft 2)",
+        "author": "Amara Okafor",
+        "language": "en-GB",
+        "grade_group": "primary-lower",
+        "trim": "A4",
+        "page_count": 16,
+        "full_colour_key": "books/SKU-20261201-2N9AE1/job-20261201-2pb2ej/full-colour.pdf",
+        "ink_saving_key": "books/SKU-20261201-2N9AE1/job-20261201-2pb2ej/ink-saving.pdf",
+        "sample_key": "books/SKU-20261201-2N9AE1/job-20261201-2pb2ej/sample.pdf",
+        "sha256_full_colour": "0cd0f1332c4e5515620b9702f569655ef5274d4d31b5c28078b38729f363b3aa",
+        "published_at": "2026-12-01T22:22:17Z"
+      }
+    }
+  }
+}

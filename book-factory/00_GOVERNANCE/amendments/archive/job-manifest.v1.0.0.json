@@ -1,0 +1,167 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://book-factory.local/schemas/job-manifest.schema.json",
+  "title": "Job Manifest Contract",
+  "description": "Registry document for one production job. Created and state-owned by AGENT_05 at 03_PIPELINE_PACKAGES/tray3-orchestrator/jobs/{job_id}.job-manifest.json. Tracks Google Drive folder/file IDs across 04_DRIVE_IO_BUS, active Tray/Agent lock status, version hashes (dataset + theme), retry counters, and audit timestamps. Stage agents mutate ONLY their scoped fields (lock, retries, artifacts, history append); AGENT_05 exclusively mutates state, stage routing, and drive IDs.",
+  "type": "object",
+  "required": ["manifest_version", "job_id", "created_at", "updated_at", "state", "priority", "drive", "artifacts", "versions", "retries", "history"],
+  "additionalProperties": false,
+  "properties": {
+    "manifest_version": { "const": "1.0.0" },
+    "job_id": { "$ref": "#/$defs/job_id" },
+    "created_at": { "$ref": "#/$defs/iso8601_utc" },
+    "updated_at": { "$ref": "#/$defs/iso8601_utc" },
+    "state": { "$ref": "#/$defs/job_state" },
+    "priority": { "enum": ["low", "normal", "high", "rush"], "description": "Queue scheduling weight; source: ingest-hints.json or AGENT_05 default normal." },
+    "review_decision": {
+      "type": ["string", "null"],
+      "enum": ["reextract", "revalidate", "recompose", "rerender", "reqa", "cancel", null],
+      "description": "Set by human operator when leaving MANUAL_REVIEW."
+    },
+    "drive": {
+      "type": "object",
+      "required": ["root_folder_id", "bus"],
+      "additionalProperties": false,
+      "properties": {
+        "root_folder_id": { "type": "string", "minLength": 10, "description": "Drive File ID of /book-factory/." },
+        "bus": {
+          "type": "object",
+          "required": ["inbox_raw", "stage_extracted", "stage_validated", "stage_composed", "stage_rendered", "stage_qa_reports", "outbox_published"],
+          "additionalProperties": false,
+          "properties": {
+            "inbox_raw": { "$ref": "#/$defs/drive_folder_pointer" },
+            "stage_extracted": { "$ref": "#/$defs/drive_folder_pointer" },
+            "stage_validated": { "$ref": "#/$defs/drive_folder_pointer" },
+            "stage_composed": { "$ref": "#/$defs/drive_folder_pointer" },
+            "stage_rendered": { "$ref": "#/$defs/drive_folder_pointer" },
+            "stage_qa_reports": { "$ref": "#/$defs/drive_folder_pointer" },
+            "outbox_published": { "$ref": "#/$defs/drive_folder_pointer" }
+          }
+        }
+      }
+    },
+    "artifacts": {
+      "type": "array",
+      "description": "Append-only registry of every artifact produced for this job.",
+      "items": {
+        "type": "object",
+        "required": ["artifact_name", "stage", "drive_file_id", "sha256", "written_at", "written_by"],
+        "additionalProperties": false,
+        "properties": {
+          "artifact_name": { "type": "string", "minLength": 1, "description": "File name as it appears in the stage folder." },
+          "stage": { "enum": ["extract", "validate", "compose", "render", "qa", "publish"] },
+          "drive_file_id": { "type": "string", "minLength": 10 },
+          "sha256": { "$ref": "#/$defs/sha256" },
+          "schema_ref": { "type": ["string", "null"], "description": "$id of the governing schema, when the artifact is schema-bound." },
+          "written_at": { "$ref": "#/$defs/iso8601_utc" },
+          "written_by": { "$ref": "#/$defs/agent_id" }
+        }
+      }
+    },
+    "versions": {
+      "type": "object",
+      "required": ["dataset_hash", "theme_pack_id", "theme_pack_version", "theme_hash", "composed_hash", "rendered_hash"],
+      "additionalProperties": false,
+      "properties": {
+        "dataset_hash": { "type": ["string", "null"], "pattern": "^([a-f0-9]{64}|null)$", "description": "sha256 per raw-extracted source-manifest integrity block; null until extraction completes." },
+        "theme_pack_id": { "type": ["string", "null"], "pattern": "^(theme-[a-z0-9-]+|null)$" },
+        "theme_pack_version": { "type": ["string", "null"] },
+        "theme_hash": { "type": ["string", "null"], "pattern": "^([a-f0-9]{64}|null)$", "description": "sha256(canonical theme.json) + sha256(character-manifest.json), concatenated then hashed; null until AGENT_03 records it." },
+        "composed_hash": { "type": ["string", "null"], "pattern": "^([a-f0-9]{64}|null)$" },
+        "rendered_hash": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "full-colour": { "type": ["string", "null"], "pattern": "^([a-f0-9]{64}|null)$" },
+            "ink-saving": { "type": ["string", "null"], "pattern": "^([a-f0-9]{64}|null)$" }
+          }
+        }
+      }
+    },
+    "lock": { "$ref": "#/$defs/lock" },
+    "retries": {
+      "type": "object",
+      "required": ["extract", "validate", "compose", "render", "qa"],
+      "additionalProperties": false,
+      "patternProperties": {
+        "^(extract|validate|compose|render|qa)$": { "$ref": "#/$defs/retry_state" }
+      }
+    },
+    "qa": {
+      "type": ["object", "null"],
+      "additionalProperties": false,
+      "properties": {
+        "gate_status": { "enum": ["PASS", "FAIL_RETRYABLE", "FAIL_MANUAL", null] },
+        "report_artifact": { "type": ["string", "null"], "description": "File name of the qa-report in 06_STAGE_QA_REPORTS." },
+        "checked_at": { "type": ["string", "null"], "$ref": "#/$defs/iso8601_utc" }
+      }
+    },
+    "history": {
+      "type": "array",
+      "description": "Append-only audit trail. Never rewritten, never truncated.",
+      "items": {
+        "type": "object",
+        "required": ["at", "actor", "to_state", "note"],
+        "additionalProperties": false,
+        "properties": {
+          "at": { "$ref": "#/$defs/iso8601_utc" },
+          "actor": { "$ref": "#/$defs/agent_id" },
+          "from_state": { "type": ["string", "null"], "$ref": "#/$defs/job_state" },
+          "to_state": { "type": ["string", "null"], "$ref": "#/$defs/job_state" },
+          "note": { "type": "string", "minLength": 1 }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "job_id": { "type": "string", "pattern": "^job-[0-9]{8}-[a-z0-9]{6}$" },
+    "iso8601_utc": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$" },
+    "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "agent_id": { "enum": ["AGENT_01", "AGENT_02", "AGENT_03", "AGENT_04", "AGENT_05", "AGENT_06", "MASTER_ORCHESTRATOR", "HUMAN_OPERATOR"] },
+    "job_state": {
+      "enum": [
+        "CREATED", "QUEUED_EXTRACT", "EXTRACTING", "EXTRACTED", "EXTRACT_FAILED",
+        "QUEUED_VALIDATE", "VALIDATING", "VALIDATED", "VALIDATE_FAILED",
+        "QUEUED_COMPOSE", "COMPOSING", "COMPOSED", "COMPOSE_FAILED",
+        "QUEUED_RENDER", "RENDERING", "RENDERED", "RENDER_FAILED",
+        "QUEUED_QA", "QA_RUNNING", "QA_PASSED", "QA_FAILED_RETRYABLE", "QA_FAILED_MANUAL",
+        "PUBLISHING", "PUBLISHED", "MANUAL_REVIEW", "QUARANTINED", "CANCELLED"
+      ],
+      "description": "Mirrors 00_GOVERNANCE/STATE_MACHINE.json state ids v1.0.0 exactly."
+    },
+    "drive_folder_pointer": {
+      "type": "object",
+      "required": ["path", "folder_id"],
+      "additionalProperties": false,
+      "properties": {
+        "path": { "type": "string", "pattern": "^04_DRIVE_IO_BUS\\/[0-9]{2}_[A-Z_]+\\/?$", "description": "Root-relative bus folder path." },
+        "folder_id": { "type": "string", "minLength": 10, "description": "Google Drive Folder ID." }
+      }
+    },
+    "lock": {
+      "type": ["object", "null"],
+      "description": "Active stage lease; null when unlocked.",
+      "required": ["owner_agent", "acquired_at", "lease_expires_at", "token"],
+      "additionalProperties": false,
+      "properties": {
+        "owner_agent": { "type": ["string", "null"], "$ref": "#/$defs/agent_id" },
+        "acquired_at": { "$ref": "#/$defs/iso8601_utc" },
+        "lease_expires_at": { "$ref": "#/$defs/iso8601_utc" },
+        "token": { "type": "string", "minLength": 8, "description": "Random lease token; write operations must present it." },
+        "stage": { "type": ["string", "null"], "enum": ["extract", "validate", "compose", "render", "qa", "publish", null] }
+      }
+    },
+    "retry_state": {
+      "type": "object",
+      "required": ["count", "max_attempts", "last_error_code", "last_error_at"],
+      "additionalProperties": false,
+      "properties": {
+        "count": { "type": "integer", "minimum": 0, "maximum": 10 },
+        "max_attempts": { "type": "integer", "const": 3, "description": "Governance default; change requires amendment." },
+        "last_error_code": { "type": ["string", "null"], "pattern": "^E[0-9]{3}[A-Z]?$" },
+        "last_error_at": { "type": ["string", "null"], "$ref": "#/$defs/iso8601_utc" },
+        "next_retry_at": { "type": ["string", "null"], "$ref": "#/$defs/iso8601_utc" }
+      }
+    }
+  }
+}

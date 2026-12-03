@@ -1,0 +1,152 @@
+{
+  "updated_at": "2026-12-02T15:31:11.736Z",
+  "folders_created_total": 36,
+  "uploaded_verified_prev_turn": 12,
+  "uploaded_verified_this_turn": 16,
+  "uploaded_verified_cumulative": 28,
+  "rate_limited_not_sent_last_batch": 8,
+  "remaining_new_uploads": 6,
+  "remaining_inplace_updates": 6,
+  "remaining_total": 12,
+  "toUpdate": [
+    {
+      "rel": "01_SCHEMA_CONTRACTS/qa-report.schema.json",
+      "id": "1YiC09J0K_AUTG2EobXYT3RHovleilT1K",
+      "bytes": 19270,
+      "md5": "6c55f6cb84fb7adcdaa5efaa980cd4d4",
+      "sha256": "47333de2ddca3714eebe3d1ce0f0cbb1d649082f4c1c74af184c32df758d7492",
+      "isSentinel": false
+    },
+    {
+      "rel": "03_PIPELINE_PACKAGES/tray3-orchestrator/jobs/job-20261201-2pb2ej.job-manifest.json",
+      "id": "19qpeq6TObEG_gdI0CAcJIYZweEqHlRGB",
+      "bytes": 24868,
+      "md5": "56c9a51bc6cced40e43f6758725cb90d",
+      "sha256": "0e2e590547e25966ce745934d22c4e962e1a0239eaa38a427fd62ebd9bb5572d",
+      "isSentinel": false
+    },
+    {
+      "rel": "03_PIPELINE_PACKAGES/tray3-orchestrator/jobs/job-20261201-kby9tm.job-manifest.json",
+      "id": "1Iu9MDcpflItyecKJxX3BmA_4ljDCf92h",
+      "bytes": 18568,
+      "md5": "e1ff2643ecf99e6296e9c2b84642d83e",
+      "sha256": "6a38c850412be7c87cf9643d65f4ddadbd0a93133e0f3ef0100d65ec1120f4f4",
+      "isSentinel": false
+    },
+    {
+      "rel": "03_PIPELINE_PACKAGES/tray3-orchestrator/logs/orchestrator.log",
+      "id": "1liZtcvyVDNfDcqQDJKQR_zWOZBohhUou",
+      "bytes": 39730,
+      "md5": "c1865a8afc7e5bfe62e303c6033bc433",
+      "sha256": "715c7a3117b4805ad9f9123530c7c10163b04ab15126e852544a4ef696f47acc",
+      "isSentinel": false
+    },
+    {
+      "rel": "04_DRIVE_IO_BUS/07_OUTBOX_PUBLISHED/job-20261201-2pb2ej.publish.complete.json",
+      "id": "1u65g0gIXrEh-dXgJ2IjVwOVsayhuDSGw",
+      "bytes": 2550,
+      "md5": "b9b25ef389adbde61faaf3cf8dc4b959",
+      "sha256": "bf0fff0722cfe75508d03ad0c70fef35f63b20ed56e87b584ae73734ea594831",
+      "isSentinel": true
+    },
+    {
+      "rel": "04_DRIVE_IO_BUS/07_OUTBOX_PUBLISHED/job-20261201-kby9tm.publish.complete.json",
+      "id": "1FOzRzsQFEACrmvuW44I1x9PyLZU8cz84",
+      "bytes": 2550,
+      "md5": "fe5f6ddda9037df305e5d25a58425e75",
+      "sha256": "c1653542a38abdc6511e17f98f2530ee1963655ff55cacd3440c6ffad8629fb1",
+      "isSentinel": true
+    }
+  ],
+  "toUpload": [
+    {
+      "rel": "04_DRIVE_IO_BUS/02_STAGE_EXTRACTED/job-20261202-real01.extract.complete.json",
+      "parentRel": "04_DRIVE_IO_BUS/02_STAGE_EXTRACTED",
+      "name": "job-20261202-real01.extract.complete.json",
+      "bytes": 820,
+      "md5": "ab3695e450bc753d524218533e323a3d",
+      "sha256": "764322950fe97d9691d7117b59c0752c012453f6c4907373332f7c9c539dce76",
+      "isSentinel": true,
+      "parentId": "1Q2Ul1yJ5nDc_m886KeBIBO_KJqu2CLY3"
+    },
+    {
+      "rel": "04_DRIVE_IO_BUS/03_STAGE_VALIDATED/job-20261202-real01.validate.complete.json",
+      "parentRel": "04_DRIVE_IO_BUS/03_STAGE_VALIDATED",
+      "name": "job-20261202-real01.validate.complete.json",
+      "bytes": 452,
+      "md5": "a9615ce8ffa08db2283aa38c74d9b9fb",
+      "sha256": "8a0071a4aa67b761af3070ac5818f04892571330ed475a758a4f30c17758be82",
+      "isSentinel": true,
+      "parentId": "1ke_iLSjw0-oQNjsBXieD0tseSbZHhxKO"
+    },
+    {
+      "rel": "04_DRIVE_IO_BUS/04_STAGE_COMPOSED/job-20261202-real01.compose.complete.json",
+      "parentRel": "04_DRIVE_IO_BUS/04_STAGE_COMPOSED",
+      "name": "job-20261202-real01.compose.complete.json",
+      "bytes": 2934,
+      "md5": "7af48ab517d80dff63cf16b385967b7e",
+      "sha256": "6e7c546eb5cf94d1fd4c85312fb853099a884c81d9569e5575b089559b54a64a",
+      "isSentinel": true,
+      "parentId": "1fGQewMhthjy3BFnOH-8oEHNA-5_d4Fo9"
+    },
+    {
+      "rel": "04_DRIVE_IO_BUS/05_STAGE_RENDERED/job-20261202-real01.render.complete.json",
+      "parentRel": "04_DRIVE_IO_BUS/05_STAGE_RENDERED",
+      "name": "job-20261202-real01.render.complete.json",
+      "bytes": 752,
+      "md5": "ec2f96fffac1df3f0758dff9ab1533ab",
+      "sha256": "7e4e57372934c481533d1bc05ebb1ea52f1bc0e4fd72234e8edfcc6368ae42a2",
+      "isSentinel": true,
+      "parentId": "1dh6NYmfhycB152hI_E7bp5Nw0dHJupam"
+    },
+    {
+      "rel": "04_DRIVE_IO_BUS/06_STAGE_QA_REPORTS/job-20261202-real01.qa.complete.json",
+      "parentRel": "04_DRIVE_IO_BUS/06_STAGE_QA_REPORTS",
+      "name": "job-20261202-real01.qa.complete.json",
+      "bytes": 4797,
+      "md5": "1ce736f1ea7089be54f94410bae3e204",
+      "sha256": "0e888a4a45b4d86f24f1583e0b060195c0ab238ffc13bb5bb1e840ebcc043855",
+      "isSentinel": true,
+      "parentId": "1Fi8UUIIt1OD4sR5EvUsIuPp3aYNdTZJ-"
+    },
+    {
+      "rel": "04_DRIVE_IO_BUS/07_OUTBOX_PUBLISHED/job-20261202-real01.publish.complete.json",
+      "parentRel": "04_DRIVE_IO_BUS/07_OUTBOX_PUBLISHED",
+      "name": "job-20261202-real01.publish.complete.json",
+      "bytes": 2550,
+      "md5": "8e0a077b3326f1a8fc0b8e91e2ac9410",
+      "sha256": "732f086a6ab33f6bf851f6b17310121bcb623ead48ca63b57de58d3e12ed89f1",
+      "isSentinel": true,
+      "parentId": "1YPUKvdgAQ7r-dnr5iuJ_3FH-eVuuuKlE"
+    }
+  ],
+  "updatedDone": [
+    "02_THEME_PACKS/_template-theme-pack/editions/ink-saving.css",
+    "02_THEME_PACKS/_template-theme-pack/layouts/layout.html",
+    "02_THEME_PACKS/_template-theme-pack/layouts/paged.css",
+    "03_PIPELINE_PACKAGES/tray1-extractor/README.md",
+    "03_PIPELINE_PACKAGES/tray1-editorial/README.md",
+    "03_PIPELINE_PACKAGES/tray2-designer/README.md",
+    "03_PIPELINE_PACKAGES/tray2-renderer/README.md",
+    "02_THEME_PACKS/_template-theme-pack/theme.json",
+    "03_PIPELINE_PACKAGES/tray3-orchestrator/bin/bookfactory.mjs",
+    "03_PIPELINE_PACKAGES/tray3-orchestrator/builds/d0bf5c9aa6ac8268fed5373aa7e6191d1d74ef78bce1ba0e3c678b1bcd316706.build.json",
+    "03_PIPELINE_PACKAGES/tray3-orchestrator/builds/e6e98b882fe69e5d2516da472fb56259ca666ba76ca700da80e3adcc98b33afc.build.json",
+    "03_PIPELINE_PACKAGES/tray3-orchestrator/config/orchestrator.config.json",
+    "03_PIPELINE_PACKAGES/tray3-orchestrator/intake/index.json",
+    "00_GOVERNANCE/ARCHITECTURE.md",
+    "01_SCHEMA_CONTRACTS/job-manifest.schema.json",
+    "03_PIPELINE_PACKAGES/tray3-orchestrator/package.json",
+    "03_PIPELINE_PACKAGES/tray3-orchestrator/README.md",
+    "03_PIPELINE_PACKAGES/tray3-orchestrator/src/index.mjs",
+    "03_PIPELINE_PACKAGES/tray3-orchestrator/src/workers.mjs",
+    "04_DRIVE_IO_BUS/07_OUTBOX_PUBLISHED/job-20261201-2pb2ej/job-20261201-2pb2ej.release.json",
+    "04_DRIVE_IO_BUS/07_OUTBOX_PUBLISHED/job-20261201-kby9tm/job-20261201-kby9tm.release.json",
+    "03_PIPELINE_PACKAGES/tray3-orchestrator/src/pipeline.mjs",
+    "03_PIPELINE_PACKAGES/tray3-orchestrator/src/release.mjs",
+    "03_PIPELINE_PACKAGES/tray3-orchestrator/test/e2e/pipeline.test.mjs",
+    "03_PIPELINE_PACKAGES/tray3-orchestrator/test/harness/reference-workers/agent03-designer.mjs",
+    "01_SCHEMA_CONTRACTS/validated-book.schema.json"
+  ],
+  "pendingPlaceholders": {}
+}

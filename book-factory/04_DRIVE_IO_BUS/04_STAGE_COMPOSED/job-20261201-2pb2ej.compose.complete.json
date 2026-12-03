@@ -1,0 +1,38 @@
+{
+  "job_id": "job-20261201-2pb2ej",
+  "stage": "compose",
+  "artifacts": [
+    "job-20261201-2pb2ej/assets/characters/celebrating-outline.svg",
+    "job-20261201-2pb2ej/assets/characters/celebrating.svg",
+    "job-20261201-2pb2ej/assets/figures/Grade3_Fractions_Workbook_v2-fraction-bars.png",
+    "job-20261201-2pb2ej/assets/fonts/Inter-400.woff2",
+    "job-20261201-2pb2ej/assets/fonts/Inter-700.woff2",
+    "job-20261201-2pb2ej/assets/fonts/JetBrainsMono-400.woff2",
+    "job-20261201-2pb2ej/assets/fonts/SourceSerif4-400.woff2",
+    "job-20261201-2pb2ej/assets/fonts/SourceSerif4-700.woff2",
+    "job-20261201-2pb2ej/book.html",
+    "job-20261201-2pb2ej/editions/full-colour.css",
+    "job-20261201-2pb2ej/editions/ink-saving.css",
+    "job-20261201-2pb2ej/paged.css",
+    "job-20261201-2pb2ej.composed-manifest.json"
+  ],
+  "sha256": {
+    "job-20261201-2pb2ej/assets/characters/celebrating-outline.svg": "b1ecbfe054aa590e0104fd2ea1faad646f35b18e2184981c9e5c894ce85ffc56",
+    "job-20261201-2pb2ej/assets/characters/celebrating.svg": "16ef9c534171352b7e24d1ad5be46ab1074658676a74df5d72389383a0bb63b8",
+    "job-20261201-2pb2ej/assets/figures/Grade3_Fractions_Workbook_v2-fraction-bars.png": "ce5987087aca0559974c63a97832e20bed232d0e533e516c6676a17c3c735f94",
+    "job-20261201-2pb2ej/assets/fonts/Inter-400.woff2": "8909904ab6c872eb994093482a88a28eca2cd95912d7b6fecd72103b0dc07edc",
+    "job-20261201-2pb2ej/assets/fonts/Inter-700.woff2": "6f56409fd3d64bb85f7d070bce20749db2d66b6d63cec586cc22d1c761be2491",
+    "job-20261201-2pb2ej/assets/fonts/JetBrainsMono-400.woff2": "14425ba9c695763c1547f48a206b7aa60350a33ae23de09f0407877f3fcd89eb",
+    "job-20261201-2pb2ej/assets/fonts/SourceSerif4-400.woff2": "02194deb92d3975dd30e11a3824a1f1db32b48c93654e60560cb81ce8e7b5f95",
+    "job-20261201-2pb2ej/assets/fonts/SourceSerif4-700.woff2": "7691c51bc286a9014db0048277d2c3f2ad0a90b533dc8adfb16cb22a95390d39",
+    "job-20261201-2pb2ej/book.html": "618f93872d2723fe0a71260e3dd3ce687beb1b79dd1ef7e4e48dd9bf63143bb4",
+    "job-20261201-2pb2ej/editions/full-colour.css": "5be5f75e02d87459498d9e81c5af5913a469215e5e2a9f2fe76addf1add11737",
+    "job-20261201-2pb2ej/editions/ink-saving.css": "c7f63f8c3498beea41df359136977bcc4b6dc781ba47adfaef984ffae690ad59",
+    "job-20261201-2pb2ej/paged.css": "2744e8aff91d3f657fd335b50e03bcb586e515d507c0e8b4d2b13aa77b3d146e",
+    "job-20261201-2pb2ej.composed-manifest.json": "7526bd70537eac0c3cd2db16b7fe5655b805cb20dff5233b7f723e9994c3c3d0"
+  },
+  "written_at": "2026-12-01T22:22:13Z",
+  "producer": "AGENT_03",
+  "simulated": true,
+  "harness": "reference-workers@1.0.0"
+}

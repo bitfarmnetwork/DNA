@@ -1,0 +1,145 @@
+{
+  "manifest_version": "1.0.0",
+  "theme_id": "theme-template-neutral",
+  "synced_with": {
+    "schema": "https://book-factory.local/schemas/theme-pack.schema.json#/$defs/character_manifest_sheet"
+  },
+  "cue_definitions": [
+    {
+      "cue": "happy",
+      "meaning": "Warm open smiling expression.",
+      "usage": "Positive reinforcement: after correct-answer moments, encouragement notes, friendly section openers.",
+      "mandatory": true
+    },
+    {
+      "cue": "thinking",
+      "meaning": "Hand-on-chin pondering pose.",
+      "usage": "Concept introductions, problem prompts, questions that invite the reader to pause and reason.",
+      "mandatory": true
+    },
+    {
+      "cue": "celebrating",
+      "meaning": "Arms-raised cheer.",
+      "usage": "Exercise completion, end-of-chapter milestones, achievement pages.",
+      "mandatory": true
+    },
+    {
+      "cue": "explaining",
+      "meaning": "Pointing/guiding gesture.",
+      "usage": "Worked examples, tip callouts, step-by-step demonstrations.",
+      "mandatory": true
+    },
+    {
+      "cue": "warning",
+      "meaning": "Cautionary raised-palm pose.",
+      "usage": "Warning callouts, common-mistake notes, safety or accuracy reminders.",
+      "mandatory": true
+    },
+    {
+      "cue": "badge_star",
+      "meaning": "Star badge mark (non-character emblem).",
+      "usage": "Achievement badges, answer-key closers, reward markers.",
+      "mandatory": true
+    }
+  ],
+  "asset_requirements": {
+    "preferred_format": "svg",
+    "svg_rules": {
+      "view_box_required": true,
+      "max_file_bytes": 150000,
+      "no_raster_embeds": true
+    },
+    "png_rules": {
+      "canvas_px": 512,
+      "background": "transparent"
+    },
+    "outline_rules": {
+      "suffix": "-outline",
+      "required_for_ink_saving": true,
+      "stroke_pt": 0.75
+    },
+    "naming_convention": "characters/{cue}.svg | characters/{cue}-outline.svg | characters/{cue}@512.png"
+  },
+  "cue_assets": {
+    "happy": {
+      "primary": "characters/happy.svg",
+      "ink_saving_variant": "characters/happy-outline.svg",
+      "raster_fallback": "characters/happy@512.png",
+      "width_px": 512,
+      "height_px": 512,
+      "bounding_box": null,
+      "sha256": null,
+      "status": "AWAITING_ASSET",
+      "license": null,
+      "source": null
+    },
+    "thinking": {
+      "primary": "characters/thinking.svg",
+      "ink_saving_variant": "characters/thinking-outline.svg",
+      "raster_fallback": "characters/thinking@512.png",
+      "width_px": 512,
+      "height_px": 512,
+      "bounding_box": null,
+      "sha256": null,
+      "status": "AWAITING_ASSET",
+      "license": null,
+      "source": null
+    },
+    "celebrating": {
+      "primary": "characters/celebrating.svg",
+      "ink_saving_variant": "characters/celebrating-outline.svg",
+      "raster_fallback": "characters/celebrating@512.png",
+      "width_px": 512,
+      "height_px": 512,
+      "bounding_box": null,
+      "sha256": null,
+      "status": "AWAITING_ASSET",
+      "license": null,
+      "source": null
+    },
+    "explaining": {
+      "primary": "characters/explaining.svg",
+      "ink_saving_variant": "characters/explaining-outline.svg",
+      "raster_fallback": "characters/explaining@512.png",
+      "width_px": 512,
+      "height_px": 512,
+      "bounding_box": null,
+      "sha256": null,
+      "status": "AWAITING_ASSET",
+      "license": null,
+      "source": null
+    },
+    "warning": {
+      "primary": "characters/warning.svg",
+      "ink_saving_variant": "characters/warning-outline.svg",
+      "raster_fallback": "characters/warning@512.png",
+      "width_px": 512,
+      "height_px": 512,
+      "bounding_box": null,
+      "sha256": null,
+      "status": "AWAITING_ASSET",
+      "license": null,
+      "source": null
+    },
+    "badge_star": {
+      "primary": "characters/badge_star.svg",
+      "ink_saving_variant": "characters/badge_star-outline.svg",
+      "raster_fallback": "characters/badge_star@512.png",
+      "width_px": 512,
+      "height_px": 512,
+      "bounding_box": null,
+      "sha256": null,
+      "status": "AWAITING_ASSET",
+      "license": null,
+      "source": null
+    }
+  },
+  "integrity_rules": [
+    "Every cue MUST resolve to a READY asset before AGENT_03 may compose a book that references it; AWAITING_ASSET cues fall back per the fallback chain (primary svg -> ink_saving_variant omitted -> raster_fallback -> skip with structural warning).",
+    "On asset drop, set status = READY, fill sha256 of the primary file, and record license and source; unlicensed assets must keep status = FAILED_VALIDATION.",
+    "Bounding box coordinates, when supplied, must be copied into theme.json character_library bounding_box so AGENT_03 can apply optical alignment.",
+    "SVG files must declare a viewBox, contain no embedded raster images, and stay under asset_requirements.svg_rules.max_file_bytes.",
+    "PNG files must be 512x512 with a fully transparent background; 300 DPI at 25 mm print size is the minimum effective resolution.",
+    "Outline variants must share the geometry of their primary asset with fills removed and 0.75pt strokes applied, so full-colour and ink-saving editions page-match."
+  ]
+}

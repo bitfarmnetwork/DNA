@@ -1,0 +1,191 @@
+{
+  "release_version": "1.0.0",
+  "job_id": "job-20261201-kby9tm",
+  "release_channel": "verification",
+  "bundle_profile": "governance-v1+storefront",
+  "schema_mode": "compat[S-02]",
+  "schema_compat_patches": [
+    {
+      "id": "S-02",
+      "schema": "https://book-factory.local/schemas/validated-book.schema.json",
+      "title": "validated-book $defs/block is unsatisfiable: additionalProperties:false only sees the 4 base properties, so every typed field declared inside oneOf (text, level, variant, ...) is rejected"
+    }
+  ],
+  "book": {
+    "title": "Fractions Around Us \u2014 Grade 3 Workbook",
+    "subtitle": "A hands-on workbook for curious young mathematicians",
+    "author": "Amara Okafor",
+    "publisher": "Polybees Learning Press",
+    "sku": "SKU-20261201-2M1D7A",
+    "isbn": null,
+    "language": "en-GB",
+    "grade_group": "primary-lower",
+    "trim": {
+      "preset": "A4"
+    }
+  },
+  "editions": {
+    "full-colour": {
+      "file": "job-20261201-kby9tm.full-colour.pdf",
+      "sha256": "501f219c7b73d6ed2480651e9bf7f6d79ab12e73627f76f148cd1a99cbbfd89b",
+      "page_count": 16
+    },
+    "ink-saving": {
+      "file": "job-20261201-kby9tm.ink-saving.pdf",
+      "sha256": "3270fa1723d30a7e633ce3795d817181239e6cc3b1a1b1a25f26a7009621d993",
+      "page_count": 16
+    }
+  },
+  "qa_gate": {
+    "report": "job-20261201-kby9tm.qa-report.json",
+    "report_sha256": "7a68122c6b748c480c720bee41204909a9acb72700a4d495fbd7d76c9a8b6492",
+    "gate_status": "PASS",
+    "checked_at": "2026-12-01T22:22:05Z",
+    "release_approved": true,
+    "approved_by": "AGENT_06 automated preflight gate",
+    "approved_at": "2026-12-01T22:22:05Z",
+    "stress_profile": "standard",
+    "total_warnings": 1
+  },
+  "approval_timestamp": "2026-12-01T22:22:05Z",
+  "versions": {
+    "dataset_hash": "1d7a161500a62959f102f746ca60fbce748087d2f91d21d2303ec284a0c0d7d7",
+    "theme_pack_id": "theme-e2e-specimen",
+    "theme_pack_version": "1.0.0",
+    "theme_hash": "67f010a664592338613c3f76462749b40acfef4752df4db796f14d066775781a",
+    "composed_hash": "fb70166e96b2f26fac8f08dfea0b8238545493bc40aec0523b649fc95d1d3b4b",
+    "rendered_hash": {
+      "full-colour": "501f219c7b73d6ed2480651e9bf7f6d79ab12e73627f76f148cd1a99cbbfd89b",
+      "ink-saving": "3270fa1723d30a7e633ce3795d817181239e6cc3b1a1b1a25f26a7009621d993"
+    }
+  },
+  "fingerprints": {
+    "request": "d0bf5c9aa6ac8268fed5373aa7e6191d1d74ef78bce1ba0e3c678b1bcd316706",
+    "build": "d0bf5c9aa6ac8268fed5373aa7e6191d1d74ef78bce1ba0e3c678b1bcd316706",
+    "components": {
+      "fingerprint_version": "1.0.0",
+      "raw_dataset": "1d7a161500a62959f102f746ca60fbce748087d2f91d21d2303ec284a0c0d7d7",
+      "theme_pack": {
+        "theme_id": "theme-e2e-specimen",
+        "version": "1.0.0",
+        "theme_hash": "67f010a664592338613c3f76462749b40acfef4752df4db796f14d066775781a",
+        "tree_hash": "8b747d71b870229cfee97551dc5e87b788aea86d36701d1b4aa9e1b13b6da6c1"
+      },
+      "css_overrides": null,
+      "template_version": {
+        "theme_version": "1.0.0",
+        "layout_hash": "e11b4d3a0b777a41321b72d13dc08be6b146074b703be464f424599f33485583",
+        "pipeline_release": "bookfactory-pipeline@1.0.0"
+      }
+    }
+  },
+  "artifacts": [
+    {
+      "name": "job-20261201-kby9tm.full-colour.pdf",
+      "sha256": "501f219c7b73d6ed2480651e9bf7f6d79ab12e73627f76f148cd1a99cbbfd89b",
+      "bytes": 171139,
+      "governed": true
+    },
+    {
+      "name": "job-20261201-kby9tm.ink-saving.pdf",
+      "sha256": "3270fa1723d30a7e633ce3795d817181239e6cc3b1a1b1a25f26a7009621d993",
+      "bytes": 193147,
+      "governed": true
+    },
+    {
+      "name": "job-20261201-kby9tm.qa-report.json",
+      "sha256": "7a68122c6b748c480c720bee41204909a9acb72700a4d495fbd7d76c9a8b6492",
+      "bytes": 5419,
+      "governed": true
+    },
+    {
+      "name": "job-20261201-kby9tm.validated-book.json",
+      "sha256": "22f6f7eec98e2751c834e8dc1eb89c122af8710b48370d7310bd5497dbd931f2",
+      "bytes": 41751,
+      "governed": true
+    },
+    {
+      "name": "job-20261201-kby9tm.raw-extracted.json",
+      "sha256": "4aa9394ab2e197dc7031231a1add5331c7b50ca44dffc28db6075a414407022b",
+      "bytes": 57159,
+      "governed": true
+    },
+    {
+      "name": "job-20261201-kby9tm.source-manifest.json",
+      "sha256": "7a85312896414f58d099bf80aac7b7fb4455eaa2a9eca22cbefeb87010403e93",
+      "bytes": 2185,
+      "governed": true
+    },
+    {
+      "name": "job-20261201-kby9tm.composed-manifest.json",
+      "sha256": "57ed3ae06bafe0fba5267519b3b17453c813253e96a93ab790c6775a5c7f362a",
+      "bytes": 3702,
+      "governed": true
+    },
+    {
+      "name": "job-20261201-kby9tm.render-manifest.json",
+      "sha256": "f01347b9563402922ac39ebee4cb48c1bfbd0e38dd94c3a1cb327ca25a426305",
+      "bytes": 2508,
+      "governed": true
+    },
+    {
+      "name": "job-20261201-kby9tm.sample.pdf",
+      "sha256": "f9ca60255493c459a9ee27b9a0ac290e576843195d9f51f3e51c5d5399e20948",
+      "bytes": 67536,
+      "governed": false
+    },
+    {
+      "name": "job-20261201-kby9tm.book-metadata.json",
+      "sha256": "5565958cf631bf3b261bc8f8b37e90211b07ddf207fe545cd54f1d31d3fb8ba2",
+      "bytes": 5140,
+      "governed": false
+    }
+  ],
+  "storefront_derivatives": {
+    "sample": {
+      "file": "job-20261201-kby9tm.sample.pdf",
+      "sha256": "f9ca60255493c459a9ee27b9a0ac290e576843195d9f51f3e51c5d5399e20948",
+      "bytes": 67536,
+      "page_count": 7,
+      "pages_included": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "dropped_out_of_sample_links": 11,
+      "audit": {
+        "verdict": "PASS",
+        "intent": "screen",
+        "image_dpi_threshold": 150,
+        "checks": {
+          "fonts": "PASS",
+          "images": "PASS",
+          "overflow": "PASS",
+          "orphan_headings": "PASS",
+          "blank_pages": "PASS",
+          "pagination": "PASS",
+          "hyperlinks": "PASS",
+          "metadata": "PASS",
+          "color_mode": "PASS",
+          "bleed_crop": "PASS",
+          "visual_diff": "PASS",
+          "toc_accuracy": "PASS"
+        }
+      }
+    },
+    "book_metadata": {
+      "file": "job-20261201-kby9tm.book-metadata.json",
+      "sha256": "5565958cf631bf3b261bc8f8b37e90211b07ddf207fe545cd54f1d31d3fb8ba2"
+    }
+  },
+  "revision": {
+    "supersedes_job_id": null,
+    "dataset_reference": "1d7a161500a62959f102f746ca60fbce748087d2f91d21d2303ec284a0c0d7d7"
+  },
+  "published_by": "AGENT_05",
+  "published_at": "2026-12-01T22:22:05Z"
+}

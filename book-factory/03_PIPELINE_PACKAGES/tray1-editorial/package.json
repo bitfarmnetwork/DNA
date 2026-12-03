@@ -1,0 +1,23 @@
+{
+  "name": "@book-factory/tray1-editorial",
+  "version": "1.0.0",
+  "description": "AGENT_02 - Editorial Intelligence & Content Architect. Transforms raw-extracted block streams into strict validated-book hierarchies, TOC, typed blocks, paired footnotes, exercise answer keys, character cues, and lineage.",
+  "type": "module",
+  "main": "src/index.mjs",
+  "bin": {
+    "tray1-editorial": "bin/tray1-editorial.mjs"
+  },
+  "exports": {
+    ".": "./src/index.mjs",
+    "./*": "./src/*"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test --test-concurrency=1 'test/*.test.mjs'"
+  },
+  "dependencies": {
+    "@book-factory/bus-protocol": "file:../tray3-orchestrator/lib/bus-protocol"
+  }
+}

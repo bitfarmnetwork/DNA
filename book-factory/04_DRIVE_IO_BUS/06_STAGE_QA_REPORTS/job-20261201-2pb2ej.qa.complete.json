@@ -1,0 +1,41 @@
+{
+  "job_id": "job-20261201-2pb2ej",
+  "stage": "qa",
+  "artifacts": [
+    "job-20261201-2pb2ej.qa-report.json",
+    "job-20261201-2pb2ej.visual-diffs/full-colour-p0001.snapshot.png",
+    "job-20261201-2pb2ej.visual-diffs/full-colour-p0004.snapshot.png",
+    "job-20261201-2pb2ej.visual-diffs/full-colour-p0005.snapshot.png",
+    "job-20261201-2pb2ej.visual-diffs/full-colour-p0006.snapshot.png",
+    "job-20261201-2pb2ej.visual-diffs/full-colour-p0011.snapshot.png",
+    "job-20261201-2pb2ej.visual-diffs/full-colour-p0016.snapshot.png",
+    "job-20261201-2pb2ej.visual-diffs/ink-saving-p0001.snapshot.png",
+    "job-20261201-2pb2ej.visual-diffs/ink-saving-p0004.snapshot.png",
+    "job-20261201-2pb2ej.visual-diffs/ink-saving-p0005.snapshot.png",
+    "job-20261201-2pb2ej.visual-diffs/ink-saving-p0006.snapshot.png",
+    "job-20261201-2pb2ej.visual-diffs/ink-saving-p0011.snapshot.png",
+    "job-20261201-2pb2ej.visual-diffs/ink-saving-p0016.snapshot.png",
+    "job-20261201-2pb2ej.visual-diffs/index.txt"
+  ],
+  "sha256": {
+    "job-20261201-2pb2ej.qa-report.json": "316bbb811d852e18fe96d894daaca7a30fec31a93451cd3ad1e321a64180e5c1",
+    "job-20261201-2pb2ej.visual-diffs/full-colour-p0001.snapshot.png": "88d253784238d69a00ed114d5de712a6526d05dfcd39956916ad3708b28cf239",
+    "job-20261201-2pb2ej.visual-diffs/full-colour-p0004.snapshot.png": "51b15fa512413baa70eac470f58035b11271d74b7a9fa4afa53adf8bcdb68dd6",
+    "job-20261201-2pb2ej.visual-diffs/full-colour-p0005.snapshot.png": "bf533f182d5c51179dbedb8c42fe2c7bf0df0b4664a93d8ec7676753cf064915",
+    "job-20261201-2pb2ej.visual-diffs/full-colour-p0006.snapshot.png": "27fe2702a90d5691c1c6cbbc7a0e6f5cd897dd6dae738897bd8d45d401df9e62",
+    "job-20261201-2pb2ej.visual-diffs/full-colour-p0011.snapshot.png": "a1f82686eb3003825b3682087ee42e5da6457fa5bf995c3b8e1a88763f0f9c91",
+    "job-20261201-2pb2ej.visual-diffs/full-colour-p0016.snapshot.png": "419d9c383905020785b3ff58f7b46b9b9e935362168dcfcf90b7a15779483238",
+    "job-20261201-2pb2ej.visual-diffs/ink-saving-p0001.snapshot.png": "45f4c320e969f02bc5d43523489e429f63aa8dae3a447fb452918476c92dae5c",
+    "job-20261201-2pb2ej.visual-diffs/ink-saving-p0004.snapshot.png": "f24628ff1b6c4977d799e2c4cdda3565aef1203c397e319af7f2613f250c0405",
+    "job-20261201-2pb2ej.visual-diffs/ink-saving-p0005.snapshot.png": "9c0e2e1247cd69fb00eacc40b0f6658d74e9545f6994b5dedad0d4765a27ac18",
+    "job-20261201-2pb2ej.visual-diffs/ink-saving-p0006.snapshot.png": "90257fefe162db13fd4ed00fc972f13fcd0dc3882bc084739cafa2a5a12ade7a",
+    "job-20261201-2pb2ej.visual-diffs/ink-saving-p0011.snapshot.png": "85607f807167f54c2c067f322915a0266d66f7724c03d508f6b71d6616e1dc4d",
+    "job-20261201-2pb2ej.visual-diffs/ink-saving-p0016.snapshot.png": "b4766fc0cc67eb140032ea6f6f5c980444346d8a545668839f892fa77d087cd7",
+    "job-20261201-2pb2ej.visual-diffs/index.txt": "c18b37fd626aa253befd9fbffb567610aa98d10f6f52d5eb1281338be4339e41"
+  },
+  "written_at": "2026-12-01T22:22:17Z",
+  "producer": "AGENT_06",
+  "gate_status": "PASS",
+  "report_sha256": "316bbb811d852e18fe96d894daaca7a30fec31a93451cd3ad1e321a64180e5c1",
+  "qa_version": "1.0.0"
+}

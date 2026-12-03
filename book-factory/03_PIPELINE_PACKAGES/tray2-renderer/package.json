@@ -1,0 +1,26 @@
+{
+  "name": "@book-factory/tray2-renderer",
+  "version": "1.0.0",
+  "description": "AGENT_04 - PDF Print Engine Specialist. Renders composed Paged Media bundles via Playwright Chromium + Paged.js 0.4.3 with 3-iteration self-probe fix loop, TrimBox/BleedBox geometry, embedded fonts, and edition parity.",
+  "type": "module",
+  "main": "src/index.mjs",
+  "bin": {
+    "tray2-renderer": "bin/tray2-renderer.mjs"
+  },
+  "exports": {
+    ".": "./src/index.mjs",
+    "./*": "./src/*"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test --test-concurrency=1 'test/*.test.mjs'"
+  },
+  "dependencies": {
+    "@book-factory/bus-protocol": "file:../tray3-orchestrator/lib/bus-protocol",
+    "pagedjs": "0.4.3",
+    "pdf-lib": "1.17.1",
+    "playwright": "1.65.2"
+  }
+}

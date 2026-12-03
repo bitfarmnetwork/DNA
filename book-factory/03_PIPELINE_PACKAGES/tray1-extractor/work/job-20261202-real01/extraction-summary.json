@@ -1,0 +1,19 @@
+{
+  "total_blocks": 38,
+  "counts": {
+    "heading": 8,
+    "paragraph": 12,
+    "list_item": 8,
+    "table": 3,
+    "image": 1,
+    "caption": 2,
+    "footnote_ref": 1,
+    "quote": 3,
+    "code": 0,
+    "page_break": 0,
+    "other": 0
+  },
+  "duplicates_exact": 0,
+  "duplicates_near": 0,
+  "warnings": []
+}

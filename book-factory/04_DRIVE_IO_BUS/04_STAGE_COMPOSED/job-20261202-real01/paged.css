@@ -1,0 +1,183 @@
+/*
+  BOOK FACTORY — Master Paged Media stylesheet (Theme Pack template v1.0.1)
+  Ratified under GOV-AMEND-001: folds T-01/T-05 (literal @page dimensions rewritten
+  per book by AGENT_03), T-03 (@page chapter-start:first opener suppression with
+  running heads on continuation pages), T-04 (flex dotted TOC leader + target-counter
+  without leader()), T-06 (cover safe area), and T-09 (figure image bounds).
+  Owned by AGENT_03 (values/tuning), consumed by AGENT_04 (Paged.js rendering).
+  All colours resolve to tokens defined by the edition stylesheets
+  (editions/full-colour.css, editions/ink-saving.css).
+*/
+
+:root {
+  /* Trim + margins: AGENT_03 sets these per book_metadata.trim_size and
+     theme.json print.margins before handing the bundle to AGENT_04. */
+  --trim-width: 210mm;            /* A4 default; overridden per trim size   */
+  --trim-height: 297mm;
+  --margin-inner: 20mm;
+  --margin-outer: 15mm;
+  --margin-top: 18mm;
+  --margin-bottom: 18mm;
+
+  /* Typography: resolved from theme.json typography + target_group preset. */
+  --font-display: "Source Serif 4", Georgia, 'Times New Roman', serif;
+  --font-body: "Inter", 'Helvetica Neue', Arial, sans-serif;
+  --font-mono: "JetBrains Mono", 'Courier New', monospace;
+  --font-size-base: 11pt;
+  --line-height-base: 1.5;
+  --scale-heading: 1.5;
+  --paragraph-spacing: 0.8em;
+
+  /* Colour tokens: edition stylesheets are the source of truth. */
+  --color-primary: #1F4E79;
+  --color-secondary: #2E7D5B;
+  --color-accent: #E8A33D;
+  --color-surface: #F5F2EA;
+  --color-ink: #1C1B1A;
+}
+
+/* ===================== PAGE MASTERS (T-01 / T-05 literal mm; rewritten per book by AGENT_03) ===================== */
+
+@page {
+  size: 210mm 297mm;
+  margin: 18mm 15mm 18mm 20mm;
+
+  @top-left { content: string(book-title); font-family: var(--font-body); font-size: 8pt; color: var(--color-primary); }
+  @top-right { content: string(chapter-title); font-family: var(--font-body); font-size: 8pt; color: var(--color-primary); }
+  @bottom-center { content: counter(page); font-family: var(--font-body); font-size: 9pt; color: var(--color-ink); }
+}
+
+/* Duplex mirroring: verso pages swap inner/outer margins. */
+@page :left {
+  margin-left: 15mm;
+  margin-right: 20mm;
+}
+@page :right {
+  margin-left: 20mm;
+  margin-right: 15mm;
+}
+
+/* Cover: full-bleed, no running heads, no page number. */
+@page cover {
+  margin: 0;
+  @top-left { content: none; }
+  @top-right { content: none; }
+  @bottom-center { content: none; }
+}
+
+/* Front matter: lowercase roman numerals, no running heads. */
+@page front-matter {
+  @top-left { content: none; }
+  @top-right { content: none; }
+  @bottom-center { content: counter(page, lower-roman); font-family: var(--font-body); font-size: 9pt; color: var(--color-ink); }
+}
+
+/* Chapter pages (T-03): running heads active on continuation pages, suppressed on opener (:first). */
+@page chapter-start {
+  @top-left { content: string(book-title); font-family: var(--font-body); font-size: 8pt; color: var(--color-primary); }
+  @top-right { content: string(chapter-title); font-family: var(--font-body); font-size: 8pt; color: var(--color-primary); }
+}
+@page chapter-start:first {
+  @top-left { content: none; }
+  @top-right { content: none; }
+}
+
+/* ===================== STRUCTURE ===================== */
+
+.running-book-title { string-set: book-title content(); position: absolute; visibility: hidden; }
+
+.page.cover { page: cover; break-after: page; }
+.page.cover .cover-inner {
+  padding: 36mm 20mm 18mm 25mm;
+  box-sizing: border-box;
+}
+.page.cover .cover-inner > * { margin: 0 0 0.6em; }
+.cover-title { font-size: 34pt; line-height: 1.15; }
+
+.front-matter { page: front-matter; }
+.front-matter.title-page { break-after: page; }
+.front-matter.copyright-page { break-after: page; }
+.front-matter.toc { break-after: page; }
+
+.chapter { page: chapter-start; break-before: page; }
+.back-matter.answer-keys { break-before: page; }
+
+/* ===================== TYPOGRAPHY ===================== */
+
+body {
+  font-family: var(--font-body);
+  font-size: var(--font-size-base);
+  line-height: var(--line-height-base);
+  color: var(--color-ink);
+  orphans: 2;
+  widows: 2;
+  hyphens: auto;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  color: var(--color-primary);
+  break-after: avoid;
+  break-inside: avoid;
+}
+
+h1.chapter-title { font-size: calc(var(--font-size-base) * var(--scale-heading) * 1.35); string-set: chapter-title content(); margin: 0 0 1.2em; }
+h2.section-title { font-size: calc(var(--font-size-base) * var(--scale-heading)); margin: 1.6em 0 0.6em; }
+h3 { font-size: calc(var(--font-size-base) * var(--scale-heading) * 0.78); }
+h4 { font-size: calc(var(--font-size-base) * var(--scale-heading) * 0.64); }
+
+p { margin: 0 0 var(--paragraph-spacing, 0.8em); text-align: justify; }
+
+/* ===================== COMPONENTS ===================== */
+
+.callout {
+  break-inside: avoid;
+  border: 0.75pt solid var(--color-secondary);
+  background: var(--color-surface);
+  padding: 0.9em 1.1em;
+  margin: 1.2em 0;
+  border-radius: 4pt;
+}
+.callout--warning { border-color: var(--color-accent); }
+.callout--key_concept { border-left: 3pt solid var(--color-primary); }
+
+.exercise-grid {
+  break-inside: avoid;
+  border: 0.75pt solid var(--color-secondary);
+  background: var(--color-surface);
+  padding: 1em;
+  margin: 1.4em 0;
+}
+.exercise-grid .exercise-item { margin-bottom: 0.8em; }
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  break-inside: avoid;
+  font-size: 0.92em;
+}
+table caption { caption-side: top; text-align: left; font-style: italic; padding-bottom: 0.4em; }
+table th, table td { border: 0.5pt solid var(--color-primary); padding: 0.35em 0.55em; text-align: left; }
+table th { background: var(--color-surface); color: var(--color-primary); }
+
+/* T-09: constrain figure images to the content box. */
+figure { break-inside: avoid; margin: 1.2em 0; text-align: center; }
+figure img { display: block; margin: 0 auto; height: auto; max-width: 100%; }
+figcaption { font-size: 0.85em; color: var(--color-ink); margin-top: 0.4em; }
+
+.character-figure { text-align: left; margin: 0.8em 0; }
+.character-figure img, .character-figure svg { height: 18mm; width: auto; }
+
+aside.footnote { font-size: 0.82em; border-top: 0.5pt solid var(--color-primary); padding-top: 0.3em; margin-top: 0.6em; }
+a { color: var(--color-primary); }
+sup.footnote-ref { font-size: 0.7em; }
+sup.footnote-ref a { color: var(--color-primary); text-decoration: none; }
+
+/* T-04: flex dotted leader + target-counter(attr(href), page) without unsupported leader(). */
+.toc .toc-entry { display: flex; margin: 0.15em 0; }
+.toc .toc-level-1 { font-weight: 700; margin-top: 0.6em; }
+.toc .toc-level-2 { margin-left: 1.2em; }
+.toc .toc-level-3 { margin-left: 2.4em; font-size: 0.92em; }
+.toc a { display: flex; flex: 1; align-items: baseline; text-decoration: none; color: var(--color-ink); }
+.toc .toc-leader { flex: 1; border-bottom: 0.6pt dotted currentColor; margin: 0 0.35em; }
+.toc a::after { content: target-counter(attr(href), page); }

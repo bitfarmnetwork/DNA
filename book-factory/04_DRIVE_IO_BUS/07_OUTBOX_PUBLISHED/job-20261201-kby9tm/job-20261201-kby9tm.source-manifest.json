@@ -1,0 +1,57 @@
+{
+  "manifest_version": "1.0.0",
+  "job_id": "job-20261201-kby9tm",
+  "generated_by": "AGENT_01",
+  "generated_at": "2026-12-01T22:22:00Z",
+  "files": [
+    {
+      "file_id": "1PnXZnfGZubyCktckmaZ2JvvkBI2OlEIf",
+      "file_name": "Grade3_Fractions_Workbook.docx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "size_bytes": 8239,
+      "sha256": "cb3d83987e5da2504fc147e368a389bf147fd2e3336705d124a1e463c5b4f418",
+      "drive_path": "01_INBOX_RAW/upload-grade3-fractions-2026-12-01/Grade3_Fractions_Workbook.docx",
+      "ingested_at": "2026-12-01T22:22:00Z",
+      "role": "primary",
+      "page_count": null,
+      "extracted_assets": [
+        {
+          "asset_path": "assets/Grade3_Fractions_Workbook-fraction-bars.png",
+          "derived_from": "word/media/fraction-bars.png",
+          "mime_type": "image/png",
+          "sha256": "363d2a26791da79c73b4c76e69b25fc2ab0b2c471dc975a5137d49688c1d7983",
+          "size_bytes": 10423
+        }
+      ]
+    },
+    {
+      "file_id": "1QbkerB2nHZW_az4AW5aDHyZkvGBT8meg",
+      "file_name": "answers.csv",
+      "mime_type": "text/csv",
+      "size_bytes": 448,
+      "sha256": "4ef6c67c48d8d98b34ecf9a2ab2c9778038068d7802c0fc211e64b3dc67f8062",
+      "drive_path": "01_INBOX_RAW/upload-grade3-fractions-2026-12-01/answers.csv",
+      "ingested_at": "2026-12-01T22:22:00Z",
+      "role": "primary",
+      "sheet_names": [
+        "answers"
+      ]
+    },
+    {
+      "file_id": "1VHDOgvnDQfXbxAGjexpwJX1qIIezbQo9",
+      "file_name": "ingest-hints.json",
+      "mime_type": "application/json",
+      "size_bytes": 207,
+      "sha256": "9debd96a5b8f82d2f6947918c9eb2c528bc6996239629542e98827046f36bcee",
+      "drive_path": "01_INBOX_RAW/upload-grade3-fractions-2026-12-01/ingest-hints.json",
+      "ingested_at": "2026-12-01T22:22:00Z",
+      "role": "auxiliary"
+    }
+  ],
+  "integrity": {
+    "algorithm": "sha256",
+    "canonicalization": "lexicographic by file_name",
+    "dataset_hash": "1d7a161500a62959f102f746ca60fbce748087d2f91d21d2303ec284a0c0d7d7",
+    "dataset_hash_formula": "sha256(\"\\n\".join(sorted(f\"{file_name}:{sha256}\" for each entry in files)))"
+  }
+}

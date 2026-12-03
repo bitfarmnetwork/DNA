@@ -1,0 +1,48 @@
+{
+  "remediation_version": "1.0.0",
+  "job_id": "job-20261201-2pb2ej",
+  "attempt": 1,
+  "issued_at": "2026-12-01T22:22:12Z",
+  "issued_by": "AGENT_05",
+  "route": "AGENT_03",
+  "source": {
+    "qa_report": "job-20261201-2pb2ej.qa-report.json",
+    "qa_report_sha256": "8c8e847831778f6decf65673d825b0d537300d11222490ade3e78ded3c5904db",
+    "gate_status": "FAIL_RETRYABLE",
+    "checked_at": "2026-12-01T22:22:12Z"
+  },
+  "layout_overrides": {
+    "figure_max_width_mm": 101,
+    "overflow_wrap": "anywhere",
+    "table_font_scale": 0.9,
+    "figure_max_width_pct": 100
+  },
+  "render_directives": {},
+  "rationale": [
+    {
+      "code": "QAC-003",
+      "edition": "full-colour",
+      "action": "figure_max_width_mm -> 101 (raises effective DPI to >= 300)",
+      "evidence": "p.6: 1200x450px image drawn at 174.9x65.6 mm = 174.2 DPI (< 300)"
+    },
+    {
+      "code": "QAC-004",
+      "edition": "full-colour",
+      "action": "overflow_wrap -> anywhere (long tokens wrap inside the content box)",
+      "evidence": "p.7 1 text element(s) extend 54.3 pt into the beyond trim (right): \"FRACTIONSTRIPACTIVITYWORKSHEETFRACTIONSTRIPACTIVITYWORKSHEE…\""
+    },
+    {
+      "code": "QAC-004",
+      "edition": "full-colour",
+      "action": "table_font_scale -> 0.9",
+      "evidence": "p.7 1 text element(s) extend 54.3 pt into the beyond trim (right): \"FRACTIONSTRIPACTIVITYWORKSHEETFRACTIONSTRIPACTIVITYWORKSHEE…\""
+    },
+    {
+      "code": "QAC-004",
+      "edition": "full-colour",
+      "action": "figures/tables constrained to 100% of the content box",
+      "evidence": "p.7 1 text element(s) extend 54.3 pt into the beyond trim (right): \"FRACTIONSTRIPACTIVITYWORKSHEETFRACTIONSTRIPACTIVITYWORKSHEE…\""
+    }
+  ],
+  "history": []
+}

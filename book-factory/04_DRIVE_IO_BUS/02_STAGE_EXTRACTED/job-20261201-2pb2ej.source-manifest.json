@@ -1,0 +1,57 @@
+{
+  "manifest_version": "1.0.0",
+  "job_id": "job-20261201-2pb2ej",
+  "generated_by": "AGENT_01",
+  "generated_at": "2026-12-01T22:22:07Z",
+  "files": [
+    {
+      "file_id": "1S-bw_6nE3oGQaSrM2yRnTb9f9U7UUDcu",
+      "file_name": "Grade3_Fractions_Workbook_v2.docx",
+      "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "size_bytes": 8094,
+      "sha256": "8bf211b3ac4c7b1a7f5e2b64dd0f6f0b88ea7c4c90f8df1cd8584cb28322db40",
+      "drive_path": "01_INBOX_RAW/upload-grade3-fractions-draft2-2026-12-01/Grade3_Fractions_Workbook_v2.docx",
+      "ingested_at": "2026-12-01T22:22:07Z",
+      "role": "primary",
+      "page_count": null,
+      "extracted_assets": [
+        {
+          "asset_path": "assets/Grade3_Fractions_Workbook_v2-fraction-bars.png",
+          "derived_from": "word/media/fraction-bars.png",
+          "mime_type": "image/png",
+          "sha256": "ce5987087aca0559974c63a97832e20bed232d0e533e516c6676a17c3c735f94",
+          "size_bytes": 3448
+        }
+      ]
+    },
+    {
+      "file_id": "1uooDH_9sq2dwR_3iIzCk0sOKQSjGw5vg",
+      "file_name": "answers.csv",
+      "mime_type": "text/csv",
+      "size_bytes": 448,
+      "sha256": "4ef6c67c48d8d98b34ecf9a2ab2c9778038068d7802c0fc211e64b3dc67f8062",
+      "drive_path": "01_INBOX_RAW/upload-grade3-fractions-draft2-2026-12-01/answers.csv",
+      "ingested_at": "2026-12-01T22:22:07Z",
+      "role": "primary",
+      "sheet_names": [
+        "answers"
+      ]
+    },
+    {
+      "file_id": "1g3uREs7XeB3c04tRQATU8SG8ngeLR3Qh",
+      "file_name": "ingest-hints.json",
+      "mime_type": "application/json",
+      "size_bytes": 219,
+      "sha256": "ec9eef58e8a22633358808fd77ddf90685a3f989ebde93122b112b3d5e0f2b87",
+      "drive_path": "01_INBOX_RAW/upload-grade3-fractions-draft2-2026-12-01/ingest-hints.json",
+      "ingested_at": "2026-12-01T22:22:07Z",
+      "role": "auxiliary"
+    }
+  ],
+  "integrity": {
+    "algorithm": "sha256",
+    "canonicalization": "lexicographic by file_name",
+    "dataset_hash": "9ae1f244902f4fa8a1119f17563d719c67ce5aa60f4fd67f659faa1c62e03ce4",
+    "dataset_hash_formula": "sha256(\"\\n\".join(sorted(f\"{file_name}:{sha256}\" for each entry in files)))"
+  }
+}

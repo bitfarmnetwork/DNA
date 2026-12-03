@@ -1,0 +1,88 @@
+{
+  "config_version": "1.0.0",
+  "pipeline_release": "bookfactory-pipeline@1.0.0",
+  "drive": {
+    "root_folder_id": "1Ck60KiBphFIUYijXvnI5SdvVycKxDXlK",
+    "folders": {
+      "00_GOVERNANCE": "1yrqBBGLrVVI-wLHbNqv1x6OXDC5yrsj0",
+      "01_SCHEMA_CONTRACTS": "1m6SJMr8qc16revHzMAcAh0Lv8nOgTgrJ",
+      "02_THEME_PACKS": "12RfLVvXBRHcsmAnn4FzOE47xI2qM5SdP",
+      "03_PIPELINE_PACKAGES": "1eLTrfekd9IjdHnNsQhqPrnzpyQMKyp9_",
+      "03_PIPELINE_PACKAGES/tray3-orchestrator": "16E1r1q_c8ZhtVyeDahgNagfPSLS7U7bM",
+      "03_PIPELINE_PACKAGES/tray3-qa": "1L8QLwNpxEs_mxv5q9qn0FR9vPt8hlUU4",
+      "04_DRIVE_IO_BUS": "1R_5tEKp6ZgV6Q9cYAmtbdIQ4jUaRScHo",
+      "04_DRIVE_IO_BUS/01_INBOX_RAW": "1WWbU7mUqKN849B_UBi34u3k7NaWfOhar",
+      "04_DRIVE_IO_BUS/02_STAGE_EXTRACTED": "1Q2Ul1yJ5nDc_m886KeBIBO_KJqu2CLY3",
+      "04_DRIVE_IO_BUS/03_STAGE_VALIDATED": "1ke_iLSjw0-oQNjsBXieD0tseSbZHhxKO",
+      "04_DRIVE_IO_BUS/04_STAGE_COMPOSED": "1fGQewMhthjy3BFnOH-8oEHNA-5_d4Fo9",
+      "04_DRIVE_IO_BUS/05_STAGE_RENDERED": "1dh6NYmfhycB152hI_E7bp5Nw0dHJupam",
+      "04_DRIVE_IO_BUS/06_STAGE_QA_REPORTS": "1Fi8UUIIt1OD4sR5EvUsIuPp3aYNdTZJ-",
+      "04_DRIVE_IO_BUS/07_OUTBOX_PUBLISHED": "1YPUKvdgAQ7r-dnr5iuJ_3FH-eVuuuKlE"
+    }
+  },
+  "defaults": {
+    "priority": "normal",
+    "theme_pack_id": "theme-template-neutral",
+    "theme_roots": [
+      "02_THEME_PACKS"
+    ]
+  },
+  "policy": {
+    "poll_interval_seconds": 30,
+    "concurrency_per_agent": 1,
+    "stage_backoff_minutes": [
+      5,
+      15,
+      45
+    ],
+    "stage_max_attempts": 3,
+    "internal_retry": {
+      "attempts": 3,
+      "backoff_seconds": 60
+    },
+    "accepted_extensions": [
+      ".docx",
+      ".pdf",
+      ".csv",
+      ".xlsx",
+      ".json",
+      ".md"
+    ],
+    "dedup": {
+      "skip_if_published": true,
+      "skip_if_in_flight": true
+    },
+    "release": {
+      "bundle_profile": "governance-v1+storefront",
+      "sample": {
+        "fraction": 0.1,
+        "min_body_pages": 3,
+        "max_body_pages": 12
+      },
+      "channel": "production",
+      "r2_key_prefix": "books"
+    }
+  },
+  "remediation_bounds": {
+    "font_scale": [
+      0.88,
+      1.0
+    ],
+    "font_scale_step": 0.04,
+    "line_height_delta": [
+      -0.1,
+      0.0
+    ],
+    "paragraph_spacing_scale": [
+      0.75,
+      1.0
+    ],
+    "table_font_scale": [
+      0.8,
+      1.0
+    ],
+    "figure_max_width_mm_min": 20
+  },
+  "schema_compat": [],
+  "schema_compat_note": "S-02: ratified validated-book.schema.json $defs/block is unsatisfiable (additionalProperties:false vs oneOf-declared fields). In-memory patch additionalProperties->unevaluatedProperties until governance amendment v1.0.1. Set [] for strict mode."
+}

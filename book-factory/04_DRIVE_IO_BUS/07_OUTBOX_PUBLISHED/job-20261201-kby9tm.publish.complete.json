@@ -1,0 +1,37 @@
+{
+  "job_id": "job-20261201-kby9tm",
+  "stage": "publish",
+  "artifacts": [
+    "job-20261201-kby9tm/job-20261201-kby9tm.full-colour.pdf",
+    "job-20261201-kby9tm/job-20261201-kby9tm.ink-saving.pdf",
+    "job-20261201-kby9tm/job-20261201-kby9tm.qa-report.json",
+    "job-20261201-kby9tm/job-20261201-kby9tm.validated-book.json",
+    "job-20261201-kby9tm/job-20261201-kby9tm.raw-extracted.json",
+    "job-20261201-kby9tm/job-20261201-kby9tm.source-manifest.json",
+    "job-20261201-kby9tm/job-20261201-kby9tm.composed-manifest.json",
+    "job-20261201-kby9tm/job-20261201-kby9tm.render-manifest.json",
+    "job-20261201-kby9tm/job-20261201-kby9tm.sample.pdf",
+    "job-20261201-kby9tm/job-20261201-kby9tm.book-metadata.json",
+    "job-20261201-kby9tm/job-20261201-kby9tm.release.json"
+  ],
+  "sha256": {
+    "job-20261201-kby9tm/job-20261201-kby9tm.full-colour.pdf": "501f219c7b73d6ed2480651e9bf7f6d79ab12e73627f76f148cd1a99cbbfd89b",
+    "job-20261201-kby9tm/job-20261201-kby9tm.ink-saving.pdf": "3270fa1723d30a7e633ce3795d817181239e6cc3b1a1b1a25f26a7009621d993",
+    "job-20261201-kby9tm/job-20261201-kby9tm.qa-report.json": "7a68122c6b748c480c720bee41204909a9acb72700a4d495fbd7d76c9a8b6492",
+    "job-20261201-kby9tm/job-20261201-kby9tm.validated-book.json": "22f6f7eec98e2751c834e8dc1eb89c122af8710b48370d7310bd5497dbd931f2",
+    "job-20261201-kby9tm/job-20261201-kby9tm.raw-extracted.json": "4aa9394ab2e197dc7031231a1add5331c7b50ca44dffc28db6075a414407022b",
+    "job-20261201-kby9tm/job-20261201-kby9tm.source-manifest.json": "7a85312896414f58d099bf80aac7b7fb4455eaa2a9eca22cbefeb87010403e93",
+    "job-20261201-kby9tm/job-20261201-kby9tm.composed-manifest.json": "57ed3ae06bafe0fba5267519b3b17453c813253e96a93ab790c6775a5c7f362a",
+    "job-20261201-kby9tm/job-20261201-kby9tm.render-manifest.json": "f01347b9563402922ac39ebee4cb48c1bfbd0e38dd94c3a1cb327ca25a426305",
+    "job-20261201-kby9tm/job-20261201-kby9tm.sample.pdf": "f9ca60255493c459a9ee27b9a0ac290e576843195d9f51f3e51c5d5399e20948",
+    "job-20261201-kby9tm/job-20261201-kby9tm.book-metadata.json": "5565958cf631bf3b261bc8f8b37e90211b07ddf207fe545cd54f1d31d3fb8ba2",
+    "job-20261201-kby9tm/job-20261201-kby9tm.release.json": "95661bce0940244e6223db64c914df82e2cb9ffc37384f96b6509fc52581bb1d"
+  },
+  "written_at": "2026-12-01T22:22:06Z",
+  "producer": "AGENT_05",
+  "release_sha256": "95661bce0940244e6223db64c914df82e2cb9ffc37384f96b6509fc52581bb1d",
+  "gate_status": "PASS",
+  "bundle_profile": "governance-v1+storefront",
+  "governed_artifacts": 9,
+  "storefront_artifacts": 2
+}

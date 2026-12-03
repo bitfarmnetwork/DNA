@@ -1,0 +1,32 @@
+/*
+  BOOK FACTORY — Edition override: FULL-COLOUR (theme-baby-dragon-v1@1.0.0)
+  Palette: Deep Blue #1E3FB9 | Turquoise #20D6C6 | Crystal Green #4FF5A0 | Crystal Gold #FFD86A
+*/
+
+:root {
+  --color-primary: #1E3FB9;
+  --color-secondary: #20D6C6;
+  --color-accent: #FFD86A;
+  --color-highlight: #4FF5A0;
+  --color-surface: #F2FBF9;
+  --color-ink: #13203B;
+
+  --paragraph-spacing: 0.8em;
+  --table-stripe: rgba(30, 63, 185, 0.06);
+  --character-render-mode: full;
+}
+
+.page.cover,
+.callout,
+.exercise-grid,
+table th {
+  print-color-adjust: exact;
+  -webkit-print-color-adjust: exact;
+}
+
+table tbody tr:nth-child(even) td { background: var(--table-stripe); }
+
+.character-figure img,
+.character-figure svg {
+  filter: none;
+}

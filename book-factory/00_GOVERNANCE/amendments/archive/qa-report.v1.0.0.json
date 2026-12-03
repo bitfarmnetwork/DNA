@@ -1,0 +1,269 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://book-factory.local/schemas/qa-report.schema.json",
+  "title": "QA Report Contract",
+  "description": "Output contract for AGENT_06 (QA, Validation & Print Compliance Engineer), consumed by AGENT_05 as the publication gatekeeper. One report covers both print editions. Gate derivation rule: any check with status FAIL on any edition forces at least FAIL_RETRYABLE (FAIL_MANUAL when the defect is content/structural); PASS requires every check PASS on both editions and total_warnings <= 3. Draft 2020-12; strict.",
+  "type": "object",
+  "required": ["report_version", "job_id", "produced_by", "checked_at", "stress_profile", "editions", "summary", "signoff"],
+  "additionalProperties": false,
+  "properties": {
+    "report_version": { "const": "1.0.0" },
+    "job_id": { "$ref": "#/$defs/job_id" },
+    "produced_by": { "const": "AGENT_06" },
+    "checked_at": { "$ref": "#/$defs/iso8601_utc" },
+    "stress_profile": {
+      "enum": ["short_book", "standard", "long_book"],
+      "description": "short_book < 16 pages: full battery + every-page visual diff. standard 16-300 pages: full battery + sampled visual diff (every 5th page). long_book > 300 pages: full battery + visual diff every 10th page + pagination spot checks."
+    },
+    "editions": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 2,
+      "items": { "$ref": "#/$defs/edition_report" }
+    },
+    "summary": {
+      "type": "object",
+      "required": ["gate_status", "total_blockers", "total_warnings", "blockers", "warnings"],
+      "additionalProperties": false,
+      "properties": {
+        "gate_status": { "enum": ["PASS", "FAIL_RETRYABLE", "FAIL_MANUAL"] },
+        "total_blockers": { "type": "integer", "minimum": 0 },
+        "total_warnings": { "type": "integer", "minimum": 0 },
+        "blockers": { "type": "array", "items": { "$ref": "#/$defs/finding" } },
+        "warnings": { "type": "array", "items": { "$ref": "#/$defs/finding" } }
+      }
+    },
+    "signoff": {
+      "type": "object",
+      "required": ["release_approved", "approved_by", "approved_at"],
+      "additionalProperties": false,
+      "properties": {
+        "release_approved": { "type": "boolean", "description": "true only when gate_status = PASS. For FAIL_* verdicts this is false and the report is advisory evidence for the routed agent." },
+        "approved_by": { "type": ["string", "null"], "maxLength": 80 },
+        "approved_at": { "type": ["string", "null"], "$ref": "#/$defs/iso8601_utc" }
+      }
+    }
+  },
+  "$defs": {
+    "job_id": { "type": "string", "pattern": "^job-[0-9]{8}-[a-z0-9]{6}$" },
+    "iso8601_utc": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$" },
+    "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "check_status": { "enum": ["PASS", "WARN", "FAIL"] },
+    "finding": {
+      "type": "object",
+      "required": ["code", "detail"],
+      "additionalProperties": false,
+      "properties": {
+        "code": { "type": "string", "pattern": "^QAC-[0-9]{3}$", "description": "QAC-001 page count mismatch, QAC-002 font not embedded, QAC-003 image below DPI floor, QAC-004 text overflow, QAC-005 orphan heading, QAC-006 unintended blank page, QAC-007 broken hyperlink, QAC-008 metadata missing, QAC-009 visual diff below threshold, QAC-010 color mode violation, QAC-011 bleed/crop non-conformance, QAC-012 TOC page number mismatch." },
+        "edition": { "enum": ["full-colour", "ink-saving", null] },
+        "detail": { "type": "string", "minLength": 1 },
+        "evidence": { "type": ["string", "null"], "description": "Page number, file name, or measured value supporting the finding." },
+        "remediation_hint": { "type": ["string", "null"], "maxLength": 300 },
+        "reroute_to": { "enum": ["AGENT_02", "AGENT_03", "AGENT_04", null], "description": "Downstream agent that must fix the defect; null for manual findings." }
+      }
+    },
+    "edition_report": {
+      "type": "object",
+      "required": ["edition_id", "pdf_file_name", "pdf_sha256", "page_count", "checks"],
+      "additionalProperties": false,
+      "properties": {
+        "edition_id": { "enum": ["full-colour", "ink-saving"] },
+        "pdf_file_name": { "type": "string", "pattern": "^[A-Za-z0-9._-]+\\.(full-colour|ink-saving)\\.pdf$" },
+        "pdf_sha256": { "$ref": "#/$defs/sha256" },
+        "page_count": { "type": "integer", "minimum": 1 },
+        "checks": {
+          "type": "object",
+          "required": ["fonts", "images", "overflow", "orphan_headings", "blank_pages", "pagination", "hyperlinks", "metadata", "color_mode", "bleed_crop", "visual_diff", "toc_accuracy"],
+          "additionalProperties": false,
+          "properties": {
+            "fonts": {
+              "type": "object",
+              "required": ["status", "embedded_count", "expected_count", "missing"],
+              "additionalProperties": false,
+              "properties": {
+                "status": { "$ref": "#/$defs/check_status" },
+                "embedded_count": { "type": "integer", "minimum": 0 },
+                "expected_count": { "type": "integer", "minimum": 0 },
+                "missing": { "type": "array", "items": { "type": "string" } },
+                "subset_only": { "type": "boolean", "description": "True when fonts are validly subset-embedded (acceptable)." }
+              }
+            },
+            "images": {
+              "type": "object",
+              "required": ["status", "total_images", "threshold_dpi", "min_dpi_observed", "violations"],
+              "additionalProperties": false,
+              "properties": {
+                "status": { "$ref": "#/$defs/check_status" },
+                "total_images": { "type": "integer", "minimum": 0 },
+                "threshold_dpi": { "const": 300 },
+                "min_dpi_observed": { "type": ["number", "null"] },
+                "violations": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "required": ["page", "detail"],
+                    "additionalProperties": false,
+                    "properties": {
+                      "page": { "type": "integer", "minimum": 1 },
+                      "detail": { "type": "string", "minLength": 1 }
+                    }
+                  }
+                }
+              }
+            },
+            "overflow": {
+              "type": "object",
+              "required": ["status", "violation_count", "instances"],
+              "additionalProperties": false,
+              "properties": {
+                "status": { "$ref": "#/$defs/check_status" },
+                "violation_count": { "type": "integer", "minimum": 0 },
+                "instances": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "required": ["page", "detail"],
+                    "additionalProperties": false,
+                    "properties": {
+                      "page": { "type": "integer", "minimum": 1 },
+                      "region": { "type": ["string", "null"], "maxLength": 80 },
+                      "detail": { "type": "string", "minLength": 1 }
+                    }
+                  }
+                }
+              }
+            },
+            "orphan_headings": {
+              "type": "object",
+              "required": ["status", "count", "instances"],
+              "additionalProperties": false,
+              "properties": {
+                "status": { "$ref": "#/$defs/check_status" },
+                "count": { "type": "integer", "minimum": 0 },
+                "instances": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "required": ["page", "heading_text"],
+                    "additionalProperties": false,
+                    "properties": {
+                      "page": { "type": "integer", "minimum": 1 },
+                      "heading_text": { "type": "string", "minLength": 1 }
+                    }
+                  }
+                }
+              }
+            },
+            "blank_pages": {
+              "type": "object",
+              "required": ["status", "count", "pages"],
+              "additionalProperties": false,
+              "properties": {
+                "status": { "$ref": "#/$defs/check_status" },
+                "count": { "type": "integer", "minimum": 0, "description": "Unintended blank pages only." },
+                "pages": { "type": "array", "items": { "type": "integer", "minimum": 1 } }
+              }
+            },
+            "pagination": {
+              "type": "object",
+              "required": ["status", "actual_page_count", "expected_page_count", "delta"],
+              "additionalProperties": false,
+              "properties": {
+                "status": { "$ref": "#/$defs/check_status" },
+                "actual_page_count": { "type": "integer", "minimum": 1 },
+                "expected_page_count": { "type": ["integer", "null"], "description": "From composed manifest estimate; null when not pre-computed." },
+                "delta": { "type": "integer", "minimum": -100000, "maximum": 100000 }
+              }
+            },
+            "hyperlinks": {
+              "type": "object",
+              "required": ["status", "total", "broken"],
+              "additionalProperties": false,
+              "properties": {
+                "status": { "$ref": "#/$defs/check_status" },
+                "total": { "type": "integer", "minimum": 0 },
+                "broken": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "required": ["page", "detail"],
+                    "additionalProperties": false,
+                    "properties": {
+                      "page": { "type": "integer", "minimum": 1 },
+                      "detail": { "type": "string", "minLength": 1 }
+                    }
+                  }
+                }
+              }
+            },
+            "metadata": {
+              "type": "object",
+              "required": ["status", "title_present", "author_present"],
+              "additionalProperties": false,
+              "properties": {
+                "status": { "$ref": "#/$defs/check_status" },
+                "title_present": { "type": "boolean" },
+                "author_present": { "type": "boolean" },
+                "pdf_version": { "type": ["string", "null"] },
+                "producer": { "type": ["string", "null"] }
+              }
+            },
+            "color_mode": {
+              "type": "object",
+              "required": ["status", "expected", "detected"],
+              "additionalProperties": false,
+              "properties": {
+                "status": { "$ref": "#/$defs/check_status" },
+                "expected": { "enum": ["rgb-full", "grayscale"] },
+                "detected": { "type": "string", "minLength": 1, "description": "e.g. 'rgb-full', 'grayscale', 'mixed: 3 pages contain chroma'." }
+              }
+            },
+            "bleed_crop": {
+              "type": "object",
+              "required": ["status", "bleed_mm", "crop_marks"],
+              "additionalProperties": false,
+              "properties": {
+                "status": { "$ref": "#/$defs/check_status" },
+                "bleed_mm": { "type": "number", "minimum": 0 },
+                "crop_marks": { "type": "boolean" }
+              }
+            },
+            "visual_diff": {
+              "type": "object",
+              "required": ["status", "baseline", "score_min_observed", "threshold"],
+              "additionalProperties": false,
+              "properties": {
+                "status": { "$ref": "#/$defs/check_status" },
+                "baseline": { "type": ["string", "null"], "description": "Golden baseline set identifier, e.g. 'theme-template-neutral@1.0.0-golden'." },
+                "score_min_observed": { "type": ["number", "null"], "minimum": 0, "maximum": 1, "description": "Lowest per-page similarity score (1.0 = pixel-identical)." },
+                "threshold": { "const": 0.995 },
+                "diff_artifacts": { "type": "array", "items": { "type": "string" }, "description": "File names of archived diff images in 06_STAGE_QA_REPORTS." }
+              }
+            },
+            "toc_accuracy": {
+              "type": "object",
+              "required": ["status", "entries_checked", "mismatches"],
+              "additionalProperties": false,
+              "properties": {
+                "status": { "$ref": "#/$defs/check_status" },
+                "entries_checked": { "type": "integer", "minimum": 0 },
+                "mismatches": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "required": ["detail"],
+                    "additionalProperties": false,
+                    "properties": {
+                      "toc_id": { "type": ["string", "null"] },
+                      "detail": { "type": "string", "minLength": 1 }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

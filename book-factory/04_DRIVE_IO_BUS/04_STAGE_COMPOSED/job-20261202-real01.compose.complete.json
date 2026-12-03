@@ -1,0 +1,41 @@
+{
+  "job_id": "job-20261202-real01",
+  "stage": "compose",
+  "artifacts": [
+    "job-20261202-real01/assets/characters/warning-outline.svg",
+    "job-20261202-real01/assets/characters/warning.svg",
+    "job-20261202-real01/assets/figures/01-curriculum-ratio-bars.gray.png",
+    "job-20261202-real01/assets/figures/01-curriculum-ratio-bars.png",
+    "job-20261202-real01/assets/fonts/Inter-400.woff2",
+    "job-20261202-real01/assets/fonts/Inter-700.woff2",
+    "job-20261202-real01/assets/fonts/JetBrainsMono-400.woff2",
+    "job-20261202-real01/assets/fonts/SourceSerif4-400.woff2",
+    "job-20261202-real01/assets/fonts/SourceSerif4-700.woff2",
+    "job-20261202-real01/book.html",
+    "job-20261202-real01/editions/full-colour.css",
+    "job-20261202-real01/editions/ink-saving.css",
+    "job-20261202-real01/paged.css",
+    "job-20261202-real01.composed-manifest.json"
+  ],
+  "sha256": {
+    "job-20261202-real01/assets/characters/warning-outline.svg": "d30e9d0f493994191e516d2d08aa2f500bb0f772aa82b9e2a171ba34db3751a1",
+    "job-20261202-real01/assets/characters/warning.svg": "3aa7e173de180548cd9f2221775871ae7577195be19227e37cdd55e59cbe8df1",
+    "job-20261202-real01/assets/figures/01-curriculum-ratio-bars.gray.png": "6d39dda312b07ffbd58ad8ff7b33d3673eaee6a57cdec46d303923614525dd15",
+    "job-20261202-real01/assets/figures/01-curriculum-ratio-bars.png": "33272b1611d8dd93d69a88a17fa47caef0f2c63f8b8ae8080a294d8d63d041ab",
+    "job-20261202-real01/assets/fonts/Inter-400.woff2": "8909904ab6c872eb994093482a88a28eca2cd95912d7b6fecd72103b0dc07edc",
+    "job-20261202-real01/assets/fonts/Inter-700.woff2": "6f56409fd3d64bb85f7d070bce20749db2d66b6d63cec586cc22d1c761be2491",
+    "job-20261202-real01/assets/fonts/JetBrainsMono-400.woff2": "14425ba9c695763c1547f48a206b7aa60350a33ae23de09f0407877f3fcd89eb",
+    "job-20261202-real01/assets/fonts/SourceSerif4-400.woff2": "02194deb92d3975dd30e11a3824a1f1db32b48c93654e60560cb81ce8e7b5f95",
+    "job-20261202-real01/assets/fonts/SourceSerif4-700.woff2": "7691c51bc286a9014db0048277d2c3f2ad0a90b533dc8adfb16cb22a95390d39",
+    "job-20261202-real01/book.html": "40ac6188413cf2296dab91e8330331e55996f04ca57b0bdb09f3325eed2a4c84",
+    "job-20261202-real01/editions/full-colour.css": "5be5f75e02d87459498d9e81c5af5913a469215e5e2a9f2fe76addf1add11737",
+    "job-20261202-real01/editions/ink-saving.css": "5b3b005aed5cce27d9668817cb7736d45c90bbe769fa2620e709bf3e49d84cc3",
+    "job-20261202-real01/paged.css": "6b492a7de5ebda93566703d3f2dc6902ed1b34c775464ded0ff30e7f1ed3627a",
+    "job-20261202-real01.composed-manifest.json": "a0cc572a39ebdd1d4f433cb0f69c882010be27be69be2a86bf0deb20b4e6ca5f"
+  },
+  "written_at": "2026-12-02T11:58:27Z",
+  "producer": "AGENT_03",
+  "engine": "@book-factory/tray2-designer@1.0.0",
+  "composed_hash": "64880e113cc6f9ee8c638af5113e673d77639918e2a5376c4a1ad2870749fae6",
+  "theme_hash": "ad282185add8b15dbe8e174a8e92d997b58c3fd5a3c5247108e551b60f5f0a4b"
+}

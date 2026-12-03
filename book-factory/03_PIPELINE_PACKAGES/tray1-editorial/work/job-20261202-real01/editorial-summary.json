@@ -1,0 +1,45 @@
+{
+  "language_policy": "en-GB single-language body; spelling variant enforced per en-GB",
+  "counts": {
+    "chapters": 2,
+    "sections": 3,
+    "blocks": 15,
+    "exercises": 3,
+    "footnotes": 1,
+    "character_cues": 1
+  },
+  "structural_warnings": [
+    {
+      "code": "W005",
+      "detail": "character_cue (explaining) at key_concept blk-01-curriculum-000010 dropped: density cap (<= 1 per 400 words)",
+      "location": "Section 1: Comparing Quantities Multiplicatively"
+    },
+    {
+      "code": "W006",
+      "detail": "table caption synthesized: \"Table — Chapter 1: Foundations of Ratio and Proportion, 1\"",
+      "location": "blk-01-curriculum-000013"
+    },
+    {
+      "code": "W005",
+      "detail": "character_cue (celebrating) at exercise ex-0001 dropped: density cap (<= 1 per 400 words)",
+      "location": "Section 1: Comparing Quantities Multiplicatively"
+    },
+    {
+      "code": "W005",
+      "detail": "character_cue (celebrating) at exercise ex-0002 dropped: density cap (<= 1 per 400 words)",
+      "location": "Section 2: Unit Rates and Measurement"
+    },
+    {
+      "code": "W006",
+      "detail": "table caption synthesized: \"Table — Chapter 2: Percentages and Proportional Change, 2\"",
+      "location": "blk-02-supplement-000004"
+    },
+    {
+      "code": "W005",
+      "detail": "character_cue (celebrating) at exercise ex-0003 dropped: density cap (<= 1 per 400 words)",
+      "location": "Section 1: Fractions, Decimals, and Percentages"
+    }
+  ],
+  "duplicate_sections_merged": 0,
+  "missing_sections_renumbered": 0
+}

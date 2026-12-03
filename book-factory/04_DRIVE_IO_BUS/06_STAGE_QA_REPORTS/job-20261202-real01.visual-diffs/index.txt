@@ -1,0 +1,32 @@
+# job-20261202-real01 visual regression & comparison index (AGENT_06 tray3-qa 1.0.0)
+checked_at	2026-12-02T11:58:33Z
+stress_profile	short_book
+baseline	absent (score-only; snapshots archived as candidate baseline)
+threshold	0.995	dpi	150
+sampled_pages	full-colour	1,2,3,4,5,6,7,8,9,10
+sampled_pages	ink-saving	1,2,3,4,5,6,7,8,9,10
+color_sample	full-colour	1,2,3,4,5,6,7,8,9,10
+color_sample	ink-saving	1,2,3,4,5,6,7,8,9,10
+external_links	full-colour	-
+external_links	ink-saving	-
+# edition	page	result
+full-colour	p1	snapshot	baseline=absent
+full-colour	p2	snapshot	baseline=absent
+full-colour	p3	snapshot	baseline=absent
+full-colour	p4	snapshot	baseline=absent
+full-colour	p5	snapshot	baseline=absent
+full-colour	p6	snapshot	baseline=absent
+full-colour	p7	snapshot	baseline=absent
+full-colour	p8	snapshot	baseline=absent
+full-colour	p9	snapshot	baseline=absent
+full-colour	p10	snapshot	baseline=absent
+ink-saving	p1	snapshot	baseline=absent
+ink-saving	p2	snapshot	baseline=absent
+ink-saving	p3	snapshot	baseline=absent
+ink-saving	p4	snapshot	baseline=absent
+ink-saving	p5	snapshot	baseline=absent
+ink-saving	p6	snapshot	baseline=absent
+ink-saving	p7	snapshot	baseline=absent
+ink-saving	p8	snapshot	baseline=absent
+ink-saving	p9	snapshot	baseline=absent
+ink-saving	p10	snapshot	baseline=absent

@@ -1,0 +1,21 @@
+{
+  "job_id": "job-20261202-real01",
+  "stage": "render",
+  "artifacts": [
+    "job-20261202-real01.full-colour.pdf",
+    "job-20261202-real01.ink-saving.pdf",
+    "job-20261202-real01.render-manifest.json"
+  ],
+  "sha256": {
+    "job-20261202-real01.full-colour.pdf": "14ccd9494b459a9c611c31f568df1dc2bf4548f7e1081bf4f8987e5089560f4c",
+    "job-20261202-real01.ink-saving.pdf": "347205bc4eae458d3dfe9ba28c7ca7cb80464773337a7e1419bfe7f48f5e4e7b",
+    "job-20261202-real01.render-manifest.json": "440e5cae3ecabf52fe3a06e59b538459cac3d0f281dac36c93e65e49b1e30252"
+  },
+  "written_at": "2026-12-02T11:58:28Z",
+  "producer": "AGENT_04",
+  "engine": "@book-factory/tray2-renderer@1.0.0",
+  "page_counts": {
+    "full-colour": 10,
+    "ink-saving": 10
+  }
+}

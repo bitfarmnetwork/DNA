@@ -1,0 +1,179 @@
+{
+  "manifest_version": "1.0.1",
+  "theme_id": "theme-crystal-fox-v1",
+  "synced_with": {
+    "schema": "https://book-factory.local/schemas/theme-pack.schema.json#/$defs/character_manifest_sheet"
+  },
+  "cue_definitions": [
+    {
+      "cue": "happy",
+      "meaning": "Friendly waving greeting expression.",
+      "usage": "Positive reinforcement, section openers, welcoming study prompts.",
+      "mandatory": true
+    },
+    {
+      "cue": "thinking",
+      "meaning": "Pondering pose with crystal thought bubble.",
+      "usage": "Concept introductions, reasoning challenges, reflection prompts.",
+      "mandatory": true
+    },
+    {
+      "cue": "celebrating",
+      "meaning": "Joyful leaping cheer with star sparkles.",
+      "usage": "Chapter completion, milestone celebrations, mastery checkpoints.",
+      "mandatory": true
+    },
+    {
+      "cue": "explaining",
+      "meaning": "Attentive open-book reading and guiding pose.",
+      "usage": "Worked examples, guided explanations, study tips.",
+      "mandatory": true
+    },
+    {
+      "cue": "warning",
+      "meaning": "Focused writing and careful study-note pose.",
+      "usage": "Common-mistake alerts, precision reminders, key exam cautions.",
+      "mandatory": true
+    },
+    {
+      "cue": "badge_star",
+      "meaning": "Crystal discovery and exploration emblem pose.",
+      "usage": "Achievement badges, bonus discovery challenges, answer-key closers.",
+      "mandatory": true
+    }
+  ],
+  "asset_requirements": {
+    "preferred_format": "png",
+    "svg_rules": {
+      "view_box_required": true,
+      "max_file_bytes": 150000,
+      "no_raster_embeds": true
+    },
+    "png_rules": {
+      "canvas_px": 512,
+      "background": "transparent"
+    },
+    "outline_rules": {
+      "suffix": "lineart/",
+      "required_for_ink_saving": true,
+      "stroke_pt": 0.75
+    },
+    "naming_convention": "characters/colour/{cue}.png | characters/lineart/{cue}.png"
+  },
+  "cue_assets": {
+    "happy": {
+      "primary": "characters/colour/happy.png",
+      "ink_saving_variant": "characters/lineart/happy.png",
+      "raster_fallback": "characters/colour/happy.png",
+      "width_px": 512,
+      "height_px": 512,
+      "bounding_box": {
+        "x": 39,
+        "y": 32,
+        "width": 433,
+        "height": 448
+      },
+      "sha256": "4abd885243895b98245180d8eecf553d4b09568078ac9d782011ca1efb71f7d3",
+      "ink_saving_sha256": "eecdcf79e9e72d7855029112a11326ba91637d263ed6ff620e92789f5ea8f881",
+      "status": "READY",
+      "license": "Book Factory Proprietary Mascot Pack (GOV-AMEND-002)",
+      "source": "Crystal Fox 6-pose mascot sheet (1152x864 RGB, GOV-AMEND-002 Phase 2 ingestion) — pose 'waving' -> cue 'happy'"
+    },
+    "thinking": {
+      "primary": "characters/colour/thinking.png",
+      "ink_saving_variant": "characters/lineart/thinking.png",
+      "raster_fallback": "characters/colour/thinking.png",
+      "width_px": 512,
+      "height_px": 512,
+      "bounding_box": {
+        "x": 47,
+        "y": 32,
+        "width": 417,
+        "height": 447
+      },
+      "sha256": "38168a33f8820ba5e9fd606d42fa2b8f7131ab8ad7810f3d48c242d965f2a91c",
+      "ink_saving_sha256": "d7c200038a6471058fa782e263518df7ca3a6b6c3e3a7e15cfbe744bc8d9daa3",
+      "status": "READY",
+      "license": "Book Factory Proprietary Mascot Pack (GOV-AMEND-002)",
+      "source": "Crystal Fox 6-pose mascot sheet (1152x864 RGB, GOV-AMEND-002 Phase 2 ingestion) — pose 'thinking' -> cue 'thinking'"
+    },
+    "celebrating": {
+      "primary": "characters/colour/celebrating.png",
+      "ink_saving_variant": "characters/lineart/celebrating.png",
+      "raster_fallback": "characters/colour/celebrating.png",
+      "width_px": 512,
+      "height_px": 512,
+      "bounding_box": {
+        "x": 32,
+        "y": 36,
+        "width": 448,
+        "height": 439
+      },
+      "sha256": "9aaa175622e04a2864dd8f0e83e18b30a3ab58a2a61bb696bb7f79287e5da891",
+      "ink_saving_sha256": "4ade7095c719708f8837ef8f7645351e85b45fc43d7a8ae6ee529d3dd6f6e593",
+      "status": "READY",
+      "license": "Book Factory Proprietary Mascot Pack (GOV-AMEND-002)",
+      "source": "Crystal Fox 6-pose mascot sheet (1152x864 RGB, GOV-AMEND-002 Phase 2 ingestion) — pose 'celebrating' -> cue 'celebrating'"
+    },
+    "explaining": {
+      "primary": "characters/colour/explaining.png",
+      "ink_saving_variant": "characters/lineart/explaining.png",
+      "raster_fallback": "characters/colour/explaining.png",
+      "width_px": 512,
+      "height_px": 512,
+      "bounding_box": {
+        "x": 34,
+        "y": 32,
+        "width": 444,
+        "height": 448
+      },
+      "sha256": "369f00b41641ed3a6a45bc58de5b1a412c51b11d0dce2499ca1ab7a9e048ecd5",
+      "ink_saving_sha256": "ac65cd29e1ab706eb55b6015401a99212d89e57551d729c663432612abb81379",
+      "status": "READY",
+      "license": "Book Factory Proprietary Mascot Pack (GOV-AMEND-002)",
+      "source": "Crystal Fox 6-pose mascot sheet (1152x864 RGB, GOV-AMEND-002 Phase 2 ingestion) — pose 'reading' -> cue 'explaining'"
+    },
+    "warning": {
+      "primary": "characters/colour/warning.png",
+      "ink_saving_variant": "characters/lineart/warning.png",
+      "raster_fallback": "characters/colour/warning.png",
+      "width_px": 512,
+      "height_px": 512,
+      "bounding_box": {
+        "x": 32,
+        "y": 88,
+        "width": 448,
+        "height": 336
+      },
+      "sha256": "99eaf97d356b3ad7183903fce85bbb174f8aa5ce229a03117abc9ac67fc20200",
+      "ink_saving_sha256": "d107978ecadc0ccd55c82a1ada63841eac4d4d6a34004df595c70123debe549b",
+      "status": "READY",
+      "license": "Book Factory Proprietary Mascot Pack (GOV-AMEND-002)",
+      "source": "Crystal Fox 6-pose mascot sheet (1152x864 RGB, GOV-AMEND-002 Phase 2 ingestion) — pose 'writing' -> cue 'warning'"
+    },
+    "badge_star": {
+      "primary": "characters/colour/badge_star.png",
+      "ink_saving_variant": "characters/lineart/badge_star.png",
+      "raster_fallback": "characters/colour/badge_star.png",
+      "width_px": 512,
+      "height_px": 512,
+      "bounding_box": {
+        "x": 32,
+        "y": 85,
+        "width": 448,
+        "height": 341
+      },
+      "sha256": "e54152bba1c10668451f13a57bec060209a75a5ba4309d84440fa11bdea5f503",
+      "ink_saving_sha256": "cc7020e0ae2ef9d96b440bc180d9866999cec7b6f257d90c383be627291176ef",
+      "status": "READY",
+      "license": "Book Factory Proprietary Mascot Pack (GOV-AMEND-002)",
+      "source": "Crystal Fox 6-pose mascot sheet (1152x864 RGB, GOV-AMEND-002 Phase 2 ingestion) — pose 'exploring' -> cue 'badge_star'"
+    }
+  },
+  "integrity_rules": [
+    "Every cue MUST resolve to a READY 512x512 transparent PNG asset in characters/colour/{cue}.png and a pure-grayscale (R=G=B) 512x512 transparent line-art variant in characters/lineart/{cue}.png.",
+    "Both sha256 (primary colour PNG) and ink_saving_sha256 (lineart PNG) MUST match on-disk file bytes prior to composition.",
+    "Bounding box coordinates MUST match between theme.json character_library and character-manifest.json cue_assets so full-colour and ink-saving editions maintain identical pagination.",
+    "At <= 25 mm print width, 512x512 PNG assets exceed 500 effective DPI (>= 300 DPI QAC-003 print threshold)."
+  ]
+}

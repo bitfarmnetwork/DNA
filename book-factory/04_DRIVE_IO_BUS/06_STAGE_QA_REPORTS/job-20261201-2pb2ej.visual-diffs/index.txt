@@ -1,0 +1,24 @@
+# job-20261201-2pb2ej visual regression & comparison index (AGENT_06 tray3-qa 1.0.0)
+checked_at	2026-12-01T22:22:17Z
+stress_profile	standard
+baseline	absent (score-only; snapshots archived as candidate baseline)
+threshold	0.995	dpi	150
+sampled_pages	full-colour	1,4,5,6,11,16
+sampled_pages	ink-saving	1,4,5,6,11,16
+color_sample	full-colour	1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16
+color_sample	ink-saving	1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16
+external_links	full-colour	-
+external_links	ink-saving	-
+# edition	page	result
+full-colour	p1	snapshot	baseline=absent
+full-colour	p4	snapshot	baseline=absent
+full-colour	p5	snapshot	baseline=absent
+full-colour	p6	snapshot	baseline=absent
+full-colour	p11	snapshot	baseline=absent
+full-colour	p16	snapshot	baseline=absent
+ink-saving	p1	snapshot	baseline=absent
+ink-saving	p4	snapshot	baseline=absent
+ink-saving	p5	snapshot	baseline=absent
+ink-saving	p6	snapshot	baseline=absent
+ink-saving	p11	snapshot	baseline=absent
+ink-saving	p16	snapshot	baseline=absent

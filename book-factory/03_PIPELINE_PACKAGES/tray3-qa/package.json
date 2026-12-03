@@ -1,0 +1,29 @@
+{
+  "name": "@book-factory/tray3-qa",
+  "version": "1.0.0",
+  "description": "AGENT_06 - QA, Validation & Print Compliance Engineer. Automated PDF preflight battery (QAC-001..012), visual regression (pixelmatch), stress profiles, and publication gate for the Book Factory pipeline.",
+  "type": "module",
+  "main": "src/index.mjs",
+  "bin": {
+    "tray3-qa": "bin/tray3-qa.mjs"
+  },
+  "exports": {
+    ".": "./src/index.mjs",
+    "./*": "./src/*"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test --test-concurrency=1 'test/unit/*.test.mjs'",
+    "test:stress": "node --test --test-concurrency=1 'test/stress/*.test.mjs'"
+  },
+  "dependencies": {
+    "@book-factory/bus-protocol": "file:../tray3-orchestrator/lib/bus-protocol",
+    "pdf-lib": "1.17.1",
+    "pdfjs-dist": "6.5.438",
+    "playwright": "1.65.2",
+    "pixelmatch": "8.0.0",
+    "pngjs": "7.0.0"
+  }
+}

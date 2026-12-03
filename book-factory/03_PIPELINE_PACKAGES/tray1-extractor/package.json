@@ -1,0 +1,29 @@
+{
+  "name": "@book-factory/tray1-extractor",
+  "version": "1.0.0",
+  "description": "AGENT_01 - Data Architect & Extraction Engineer. Lossless multi-format ingestion (DOCX, PDF, XLSX, CSV, JSON, MD), magic-byte MIME verification, provenance tracking, deduplication, and dataset_hash registration.",
+  "type": "module",
+  "main": "src/index.mjs",
+  "bin": {
+    "tray1-extractor": "bin/tray1-extractor.mjs"
+  },
+  "exports": {
+    ".": "./src/index.mjs",
+    "./*": "./src/*"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test --test-concurrency=1 'test/*.test.mjs'"
+  },
+  "dependencies": {
+    "@book-factory/bus-protocol": "file:../tray3-orchestrator/lib/bus-protocol",
+    "fflate": "0.8.2",
+    "marked": "15.0.7",
+    "pdfjs-dist": "6.5.438"
+  },
+  "devDependencies": {
+    "pdf-lib": "1.17.1"
+  }
+}

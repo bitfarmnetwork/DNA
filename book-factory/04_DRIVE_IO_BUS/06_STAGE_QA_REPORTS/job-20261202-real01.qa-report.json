@@ -1,0 +1,206 @@
+{
+  "report_version": "1.0.0",
+  "job_id": "job-20261202-real01",
+  "produced_by": "AGENT_06",
+  "checked_at": "2026-12-02T11:58:33Z",
+  "stress_profile": "short_book",
+  "editions": [
+    {
+      "edition_id": "full-colour",
+      "pdf_file_name": "job-20261202-real01.full-colour.pdf",
+      "pdf_sha256": "14ccd9494b459a9c611c31f568df1dc2bf4548f7e1081bf4f8987e5089560f4c",
+      "page_count": 10,
+      "checks": {
+        "fonts": {
+          "status": "PASS",
+          "embedded_count": 2,
+          "expected_count": 2,
+          "missing": [],
+          "subset_only": true
+        },
+        "images": {
+          "status": "PASS",
+          "total_images": 1,
+          "threshold_dpi": 300,
+          "min_dpi_observed": 348.6,
+          "violations": []
+        },
+        "overflow": {
+          "status": "PASS",
+          "violation_count": 0,
+          "instances": []
+        },
+        "orphan_headings": {
+          "status": "PASS",
+          "count": 0,
+          "instances": []
+        },
+        "blank_pages": {
+          "status": "PASS",
+          "count": 0,
+          "pages": []
+        },
+        "pagination": {
+          "status": "PASS",
+          "actual_page_count": 10,
+          "expected_page_count": 10,
+          "delta": 0
+        },
+        "hyperlinks": {
+          "status": "PASS",
+          "total": 6,
+          "broken": []
+        },
+        "metadata": {
+          "status": "PASS",
+          "title_present": true,
+          "author_present": true,
+          "pdf_version": "1.7",
+          "producer": "Paged.js 0.4.3 + Chromium 158.0.8127.0 + pdf-lib 1.17.1"
+        },
+        "color_mode": {
+          "status": "PASS",
+          "expected": "rgb-full",
+          "detected": "rgb-full"
+        },
+        "bleed_crop": {
+          "status": "PASS",
+          "bleed_mm": 2.95,
+          "crop_marks": false
+        },
+        "visual_diff": {
+          "status": "WARN",
+          "baseline": null,
+          "score_min_observed": null,
+          "threshold": 0.995,
+          "diff_artifacts": [
+            "full-colour-p0001.snapshot.png",
+            "full-colour-p0002.snapshot.png",
+            "full-colour-p0003.snapshot.png",
+            "full-colour-p0004.snapshot.png",
+            "full-colour-p0005.snapshot.png",
+            "full-colour-p0006.snapshot.png",
+            "full-colour-p0007.snapshot.png",
+            "full-colour-p0008.snapshot.png",
+            "full-colour-p0009.snapshot.png",
+            "full-colour-p0010.snapshot.png"
+          ]
+        },
+        "toc_accuracy": {
+          "status": "PASS",
+          "entries_checked": 5,
+          "mismatches": []
+        }
+      }
+    },
+    {
+      "edition_id": "ink-saving",
+      "pdf_file_name": "job-20261202-real01.ink-saving.pdf",
+      "pdf_sha256": "347205bc4eae458d3dfe9ba28c7ca7cb80464773337a7e1419bfe7f48f5e4e7b",
+      "page_count": 10,
+      "checks": {
+        "fonts": {
+          "status": "PASS",
+          "embedded_count": 2,
+          "expected_count": 2,
+          "missing": [],
+          "subset_only": true
+        },
+        "images": {
+          "status": "PASS",
+          "total_images": 1,
+          "threshold_dpi": 300,
+          "min_dpi_observed": 348.6,
+          "violations": []
+        },
+        "overflow": {
+          "status": "PASS",
+          "violation_count": 0,
+          "instances": []
+        },
+        "orphan_headings": {
+          "status": "PASS",
+          "count": 0,
+          "instances": []
+        },
+        "blank_pages": {
+          "status": "PASS",
+          "count": 0,
+          "pages": []
+        },
+        "pagination": {
+          "status": "PASS",
+          "actual_page_count": 10,
+          "expected_page_count": 10,
+          "delta": 0
+        },
+        "hyperlinks": {
+          "status": "PASS",
+          "total": 6,
+          "broken": []
+        },
+        "metadata": {
+          "status": "PASS",
+          "title_present": true,
+          "author_present": true,
+          "pdf_version": "1.7",
+          "producer": "Paged.js 0.4.3 + Chromium 158.0.8127.0 + pdf-lib 1.17.1"
+        },
+        "color_mode": {
+          "status": "PASS",
+          "expected": "grayscale",
+          "detected": "grayscale"
+        },
+        "bleed_crop": {
+          "status": "PASS",
+          "bleed_mm": 2.95,
+          "crop_marks": false
+        },
+        "visual_diff": {
+          "status": "WARN",
+          "baseline": null,
+          "score_min_observed": null,
+          "threshold": 0.995,
+          "diff_artifacts": [
+            "ink-saving-p0001.snapshot.png",
+            "ink-saving-p0002.snapshot.png",
+            "ink-saving-p0003.snapshot.png",
+            "ink-saving-p0004.snapshot.png",
+            "ink-saving-p0005.snapshot.png",
+            "ink-saving-p0006.snapshot.png",
+            "ink-saving-p0007.snapshot.png",
+            "ink-saving-p0008.snapshot.png",
+            "ink-saving-p0009.snapshot.png",
+            "ink-saving-p0010.snapshot.png"
+          ]
+        },
+        "toc_accuracy": {
+          "status": "PASS",
+          "entries_checked": 5,
+          "mismatches": []
+        }
+      }
+    }
+  ],
+  "summary": {
+    "gate_status": "PASS",
+    "total_blockers": 0,
+    "total_warnings": 1,
+    "blockers": [],
+    "warnings": [
+      {
+        "code": "QAC-009",
+        "edition": null,
+        "detail": "No golden or lineage baseline for this theme/dataset: visual regression recorded score-only (never fails on missing baselines)",
+        "evidence": "10 page snapshot(s) archived as candidate baseline",
+        "remediation_hint": null,
+        "reroute_to": null
+      }
+    ]
+  },
+  "signoff": {
+    "release_approved": true,
+    "approved_by": "AGENT_06 automated preflight gate",
+    "approved_at": "2026-12-02T11:58:33Z"
+  }
+}

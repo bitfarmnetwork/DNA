@@ -1,0 +1,261 @@
+{
+  "schema_version": "1.0.1",
+  "theme_id": "theme-baby-dragon-v1",
+  "theme_name": "Baby Dragon Crystal Edition",
+  "version": "1.0.0",
+  "description": "Phase 2 Mascot Theme Pack featuring the Baby Dragon 6-pose raster library (Deep Blue #1E3FB9, Turquoise #20D6C6, Crystal Green #4FF5A0, Crystal Gold #FFD86A), transparent 512x512 ink-saving lineart variants, SIL OFL 1.1 embedded WOFF2 fonts, and Paged.js v1.0.1 print layouts.",
+  "target_group": "primary-lower",
+  "target_group_presets": {
+    "preschool": {
+      "base_font_size_pt": 14,
+      "line_height": 1.6,
+      "paragraph_spacing_em": 0.9,
+      "heading_scale": 1.7,
+      "margin_profile": "generous"
+    },
+    "primary-lower": {
+      "base_font_size_pt": 12,
+      "line_height": 1.55,
+      "paragraph_spacing_em": 0.8,
+      "heading_scale": 1.6,
+      "margin_profile": "generous"
+    },
+    "primary-upper": {
+      "base_font_size_pt": 11,
+      "line_height": 1.5,
+      "paragraph_spacing_em": 0.7,
+      "heading_scale": 1.5,
+      "margin_profile": "standard"
+    },
+    "general": {
+      "base_font_size_pt": 10.5,
+      "line_height": 1.45,
+      "paragraph_spacing_em": 0.6,
+      "heading_scale": 1.4,
+      "margin_profile": "compact"
+    }
+  },
+  "typography": {
+    "display_font": {
+      "family": "Source Serif 4",
+      "fallback_stack": "Georgia, 'Times New Roman', serif",
+      "weight": 700,
+      "style": "normal",
+      "embed": true,
+      "license": "SIL OFL 1.1",
+      "drive_file_id": null
+    },
+    "body_font": {
+      "family": "Inter",
+      "fallback_stack": "'Helvetica Neue', Arial, sans-serif",
+      "weight": 400,
+      "style": "normal",
+      "embed": true,
+      "license": "SIL OFL 1.1",
+      "drive_file_id": null
+    },
+    "mono_font": {
+      "family": "JetBrains Mono",
+      "fallback_stack": "'Courier New', monospace",
+      "weight": 400,
+      "style": "normal",
+      "embed": true,
+      "license": "SIL OFL 1.1",
+      "drive_file_id": null
+    },
+    "base_font_size_pt": 12,
+    "line_height": 1.55,
+    "heading_scale_ratio": 1.6,
+    "paragraph_spacing_em": 0.8
+  },
+  "colors": {
+    "primary": {
+      "hex": "#1E3FB9",
+      "usage": "Deep Sapphire Blue — chapter openers, display headings, structural rules, TOC leaders"
+    },
+    "secondary": {
+      "hex": "#20D6C6",
+      "usage": "Dragon Turquoise — callout frames, exercise headers (paired with Crystal Green #4FF5A0)"
+    },
+    "accent": {
+      "hex": "#FFD86A",
+      "usage": "Crystal Gold — achievement badges, highlights, character cue anchors"
+    },
+    "surface": {
+      "hex": "#F2FBF9",
+      "usage": "Soft Crystal Mint-Ice — callout and exercise surface tint, table stripe fills"
+    },
+    "ink": {
+      "hex": "#13203B",
+      "usage": "Deep Dragon Slate-Navy body text ink"
+    },
+    "ink_saving_mapping": {
+      "primary": {
+        "strategy": "solid_black",
+        "target_hex": "#000000",
+        "line_weight_pt": null,
+        "notes": "Structure colour flattens to pure black to preserve hierarchy on mono printers."
+      },
+      "secondary": {
+        "strategy": "grayscale",
+        "target_hex": "#3D3D3D",
+        "line_weight_pt": null,
+        "notes": "Mid-grey keeps callout frames distinguishable without toner-heavy fills."
+      },
+      "accent": {
+        "strategy": "outline",
+        "target_hex": "#000000",
+        "line_weight_pt": 0.75,
+        "notes": "Accent elements render as 0.75pt outlines instead of solid fills."
+      },
+      "surface": {
+        "strategy": "drop",
+        "target_hex": "#FFFFFF",
+        "line_weight_pt": null,
+        "notes": "Background fills are removed entirely to save ink."
+      },
+      "ink": {
+        "strategy": "identity",
+        "target_hex": "#000000",
+        "line_weight_pt": null,
+        "notes": "Body ink is already near-black; normalise to pure black."
+      }
+    }
+  },
+  "print": {
+    "default_trim": "A4",
+    "trims": {
+      "A4": {
+        "width_mm": 210,
+        "height_mm": 297
+      },
+      "A5": {
+        "width_mm": 148,
+        "height_mm": 210
+      },
+      "Letter": {
+        "width_mm": 215.9,
+        "height_mm": 279.4
+      },
+      "Custom": null
+    },
+    "margins": {
+      "inner_mm": 20,
+      "outer_mm": 15,
+      "top_mm": 18,
+      "bottom_mm": 18
+    },
+    "bleed_mm": 3,
+    "crop_marks": false,
+    "duplex": true
+  },
+  "editions": {
+    "full_colour": {
+      "stylesheet": "editions/full-colour.css",
+      "color_mode": "rgb-full"
+    },
+    "ink_saving": {
+      "stylesheet": "editions/ink-saving.css",
+      "color_mode": "grayscale",
+      "character_rendering": "outline"
+    }
+  },
+  "character_library": {
+    "happy": {
+      "asset_path": "characters/colour/happy.png",
+      "ink_saving_asset_path": "characters/lineart/happy.png",
+      "format": "png",
+      "width_px": 512,
+      "height_px": 512,
+      "sha256": "a3a36ef0670d07a238ac9fa812eacbfa2c59c007556b2f973ce2c1e1e92a59a5",
+      "ink_saving_sha256": "f997fe7bf0fb851f4c704ae6292a3138eab088e9fd6fd8db06e9b71b3a6120b5",
+      "bounding_box": {
+        "x": 40,
+        "y": 32,
+        "width": 432,
+        "height": 448
+      },
+      "description": "Baby Dragon Crystal Edition (waving pose): Friendly waving greeting expression."
+    },
+    "thinking": {
+      "asset_path": "characters/colour/thinking.png",
+      "ink_saving_asset_path": "characters/lineart/thinking.png",
+      "format": "png",
+      "width_px": 512,
+      "height_px": 512,
+      "sha256": "e0da93093e47f884c7735fce908aa274cacc7dc64ccbb7ab7832b9c092f42437",
+      "ink_saving_sha256": "74a5f7a0db1db2c97b89d529ba9ccd9ae5cd18657823641d8f8dbbea480dc2c2",
+      "bounding_box": {
+        "x": 56,
+        "y": 32,
+        "width": 400,
+        "height": 448
+      },
+      "description": "Baby Dragon Crystal Edition (thinking pose): Pondering pose with crystal thought bubble."
+    },
+    "celebrating": {
+      "asset_path": "characters/colour/celebrating.png",
+      "ink_saving_asset_path": "characters/lineart/celebrating.png",
+      "format": "png",
+      "width_px": 512,
+      "height_px": 512,
+      "sha256": "b55538ab8186e80087e8fe68f9af3a1b14057f67fc8af9834156dbd43e9b6afa",
+      "ink_saving_sha256": "2f702ca42448b0869880e3786a2b71784aca6cc308e17bfc41a2e62bc401e59f",
+      "bounding_box": {
+        "x": 51,
+        "y": 32,
+        "width": 409,
+        "height": 448
+      },
+      "description": "Baby Dragon Crystal Edition (celebrating pose): Joyful leaping cheer with star sparkles."
+    },
+    "explaining": {
+      "asset_path": "characters/colour/explaining.png",
+      "ink_saving_asset_path": "characters/lineart/explaining.png",
+      "format": "png",
+      "width_px": 512,
+      "height_px": 512,
+      "sha256": "33501773363c9abc9eadba6cff538528985bbc269279c643cadda1bc8f7e1ef1",
+      "ink_saving_sha256": "8018e8d6396c2605ac7c4ea0537de9c0401fcef85a81766b77482bb5be96a4a4",
+      "bounding_box": {
+        "x": 32,
+        "y": 42,
+        "width": 448,
+        "height": 429
+      },
+      "description": "Baby Dragon Crystal Edition (reading pose): Attentive open-book reading and guiding pose."
+    },
+    "warning": {
+      "asset_path": "characters/colour/warning.png",
+      "ink_saving_asset_path": "characters/lineart/warning.png",
+      "format": "png",
+      "width_px": 512,
+      "height_px": 512,
+      "sha256": "8968e7c766a5351decc4956415f2f59b0d8c1a90a4c791c493f4c92195f04feb",
+      "ink_saving_sha256": "96b34f18d634056acbe8fc2cd160472003676c04d2a5fdf7f727f0482843a278",
+      "bounding_box": {
+        "x": 32,
+        "y": 52,
+        "width": 448,
+        "height": 409
+      },
+      "description": "Baby Dragon Crystal Edition (writing pose): Focused writing and careful study-note pose."
+    },
+    "badge_star": {
+      "asset_path": "characters/colour/badge_star.png",
+      "ink_saving_asset_path": "characters/lineart/badge_star.png",
+      "format": "png",
+      "width_px": 512,
+      "height_px": 512,
+      "sha256": "3698321b94a43fca713eaa56ed6030693791ddedbb9f41c0dda197d062d728e6",
+      "ink_saving_sha256": "50ff80b2b91c5de27e187e3677acfb93650fe50b163f374bdfb593a2056d5e23",
+      "bounding_box": {
+        "x": 32,
+        "y": 63,
+        "width": 448,
+        "height": 385
+      },
+      "description": "Baby Dragon Crystal Edition (exploring pose): Crystal discovery and exploration emblem pose."
+    }
+  }
+}

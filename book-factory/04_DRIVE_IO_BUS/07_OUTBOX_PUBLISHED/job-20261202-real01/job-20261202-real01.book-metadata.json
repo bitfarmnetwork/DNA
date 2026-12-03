@@ -1,0 +1,149 @@
+{
+  "metadata_version": "1.0.0",
+  "job_id": "job-20261202-real01",
+  "sku": "SKU-20261202-12B405",
+  "isbn": "978-1-916542-08-2",
+  "title": "Proportional Reasoning & Percentages — Grade 6 Workbook",
+  "subtitle": "Mastering Proportional Thinking, Ratios, and Percentages",
+  "localized_title": {
+    "en-GB": "Proportional Reasoning & Percentages — Grade 6 Workbook"
+  },
+  "author": "Dr. Farah Al-Mansoor",
+  "publisher": "Polybees Learning Press",
+  "language": "en-GB",
+  "target_age": {
+    "min_years": 10,
+    "max_years": 12
+  },
+  "grade_group": "primary-upper",
+  "trim": {
+    "preset": "A4"
+  },
+  "page_count": 10,
+  "editions": [
+    {
+      "edition": "full-colour",
+      "file": "job-20261202-real01.full-colour.pdf",
+      "sha256": "14ccd9494b459a9c611c31f568df1dc2bf4548f7e1081bf4f8987e5089560f4c",
+      "bytes": 100433,
+      "page_count": 10,
+      "color_mode": "rgb-full"
+    },
+    {
+      "edition": "ink-saving",
+      "file": "job-20261202-real01.ink-saving.pdf",
+      "sha256": "347205bc4eae458d3dfe9ba28c7ca7cb80464773337a7e1419bfe7f48f5e4e7b",
+      "bytes": 126649,
+      "page_count": 10,
+      "color_mode": "grayscale"
+    }
+  ],
+  "sample": {
+    "file": "job-20261202-real01.sample.pdf",
+    "sha256": "e6ee9b17350d28e1d177fefd4d136bcb768415bc9a6b72d13522d7eb3be6600b",
+    "bytes": 56586,
+    "page_count": 7,
+    "pages_included": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "dropped_out_of_sample_links": 2,
+    "audit": {
+      "verdict": "PASS",
+      "intent": "screen",
+      "image_dpi_threshold": 150,
+      "checks": {
+        "fonts": "PASS",
+        "images": "PASS",
+        "overflow": "PASS",
+        "orphan_headings": "PASS",
+        "blank_pages": "PASS",
+        "pagination": "PASS",
+        "hyperlinks": "PASS",
+        "metadata": "PASS",
+        "color_mode": "PASS",
+        "bleed_crop": "PASS",
+        "visual_diff": "PASS",
+        "toc_accuracy": "PASS"
+      }
+    }
+  },
+  "toc": [
+    {
+      "level": 1,
+      "title": "Chapter 1: Foundations of Ratio and Proportion"
+    },
+    {
+      "level": 2,
+      "title": "Section 1: Comparing Quantities Multiplicatively"
+    },
+    {
+      "level": 2,
+      "title": "Section 2: Unit Rates and Measurement"
+    },
+    {
+      "level": 1,
+      "title": "Chapter 2: Percentages and Proportional Change"
+    },
+    {
+      "level": 2,
+      "title": "Section 1: Fractions, Decimals, and Percentages"
+    }
+  ],
+  "theme": {
+    "theme_pack_id": "theme-polybees-academic",
+    "theme_pack_version": "1.0.0",
+    "theme_hash": "ad282185add8b15dbe8e174a8e92d997b58c3fd5a3c5247108e551b60f5f0a4b"
+  },
+  "lineage": {
+    "dataset_hash": "b405a194f9e740c2bd4ba5d65096a3688377ef6110e07c39f8c2896dd6ac6fe9",
+    "composed_hash": "64880e113cc6f9ee8c638af5113e673d77639918e2a5376c4a1ad2870749fae6",
+    "rendered_hash": {
+      "full-colour": "14ccd9494b459a9c611c31f568df1dc2bf4548f7e1081bf4f8987e5089560f4c",
+      "ink-saving": "347205bc4eae458d3dfe9ba28c7ca7cb80464773337a7e1419bfe7f48f5e4e7b"
+    },
+    "request_fingerprint": "07de7e05e20a725b0ac7163a39d0ab68702e739bc5c01fb371525a222fde603e",
+    "build_fingerprint": "07de7e05e20a725b0ac7163a39d0ab68702e739bc5c01fb371525a222fde603e"
+  },
+  "qa": {
+    "gate_status": "PASS",
+    "checked_at": "2026-12-02T11:58:33Z",
+    "report_sha256": "b0983a02ba75750bba18a2e9d2f50d304a925400b73f49c1873d3891b0310cd1",
+    "stress_profile": "short_book",
+    "warnings": 1
+  },
+  "published_at": "2026-12-02T11:58:33Z",
+  "storefront": {
+    "r2": {
+      "objects": {
+        "full-colour": "books/SKU-20261202-12B405/job-20261202-real01/full-colour.pdf",
+        "ink-saving": "books/SKU-20261202-12B405/job-20261202-real01/ink-saving.pdf",
+        "sample": "books/SKU-20261202-12B405/job-20261202-real01/sample.pdf",
+        "metadata": "books/SKU-20261202-12B405/job-20261202-real01/book-metadata.json"
+      }
+    },
+    "d1": {
+      "table": "books",
+      "row": {
+        "sku": "SKU-20261202-12B405",
+        "job_id": "job-20261202-real01",
+        "title": "Proportional Reasoning & Percentages — Grade 6 Workbook",
+        "author": "Dr. Farah Al-Mansoor",
+        "language": "en-GB",
+        "grade_group": "primary-upper",
+        "trim": "A4",
+        "page_count": 10,
+        "full_colour_key": "books/SKU-20261202-12B405/job-20261202-real01/full-colour.pdf",
+        "ink_saving_key": "books/SKU-20261202-12B405/job-20261202-real01/ink-saving.pdf",
+        "sample_key": "books/SKU-20261202-12B405/job-20261202-real01/sample.pdf",
+        "sha256_full_colour": "14ccd9494b459a9c611c31f568df1dc2bf4548f7e1081bf4f8987e5089560f4c",
+        "published_at": "2026-12-02T11:58:33Z"
+      }
+    }
+  }
+}

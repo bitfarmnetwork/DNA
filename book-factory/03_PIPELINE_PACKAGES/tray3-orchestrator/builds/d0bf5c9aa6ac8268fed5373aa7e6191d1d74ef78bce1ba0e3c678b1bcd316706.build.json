@@ -1,0 +1,50 @@
+{
+  "build_registry_version": "1.0.0",
+  "request_fingerprint": "d0bf5c9aa6ac8268fed5373aa7e6191d1d74ef78bce1ba0e3c678b1bcd316706",
+  "components": {
+    "fingerprint_version": "1.0.0",
+    "raw_dataset": "1d7a161500a62959f102f746ca60fbce748087d2f91d21d2303ec284a0c0d7d7",
+    "theme_pack": {
+      "theme_id": "theme-e2e-specimen",
+      "version": "1.0.0",
+      "theme_hash": "67f010a664592338613c3f76462749b40acfef4752df4db796f14d066775781a",
+      "tree_hash": "8b747d71b870229cfee97551dc5e87b788aea86d36701d1b4aa9e1b13b6da6c1"
+    },
+    "css_overrides": null,
+    "template_version": {
+      "theme_version": "1.0.0",
+      "layout_hash": "e11b4d3a0b777a41321b72d13dc08be6b146074b703be464f424599f33485583",
+      "pipeline_release": "bookfactory-pipeline@1.0.0"
+    }
+  },
+  "job_id": "job-20261201-kby9tm",
+  "status": "PUBLISHED",
+  "created_at": "2026-12-01T22:22:00Z",
+  "supersedes_job_id": null,
+  "previous_jobs": [],
+  "build_fingerprint": "d0bf5c9aa6ac8268fed5373aa7e6191d1d74ef78bce1ba0e3c678b1bcd316706",
+  "build_components": {
+    "fingerprint_version": "1.0.0",
+    "raw_dataset": "1d7a161500a62959f102f746ca60fbce748087d2f91d21d2303ec284a0c0d7d7",
+    "theme_pack": {
+      "theme_id": "theme-e2e-specimen",
+      "version": "1.0.0",
+      "theme_hash": "67f010a664592338613c3f76462749b40acfef4752df4db796f14d066775781a",
+      "tree_hash": "8b747d71b870229cfee97551dc5e87b788aea86d36701d1b4aa9e1b13b6da6c1"
+    },
+    "css_overrides": null,
+    "template_version": {
+      "theme_version": "1.0.0",
+      "layout_hash": "e11b4d3a0b777a41321b72d13dc08be6b146074b703be464f424599f33485583",
+      "pipeline_release": "bookfactory-pipeline@1.0.0"
+    }
+  },
+  "published_at": "2026-12-01T22:22:05Z",
+  "outbox": "04_DRIVE_IO_BUS/07_OUTBOX_PUBLISHED/job-20261201-kby9tm/",
+  "edition_sha256": {
+    "full-colour": "501f219c7b73d6ed2480651e9bf7f6d79ab12e73627f76f148cd1a99cbbfd89b",
+    "ink-saving": "3270fa1723d30a7e633ce3795d817181239e6cc3b1a1b1a25f26a7009621d993"
+  },
+  "release_sha256": "95661bce0940244e6223db64c914df82e2cb9ffc37384f96b6509fc52581bb1d",
+  "release_channel": "verification"
+}

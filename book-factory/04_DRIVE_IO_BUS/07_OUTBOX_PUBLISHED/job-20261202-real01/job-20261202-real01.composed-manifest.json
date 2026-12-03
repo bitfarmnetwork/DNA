@@ -1,0 +1,138 @@
+{
+  "composed_manifest_version": "1.0.0",
+  "job_id": "job-20261202-real01",
+  "produced_by": "AGENT_03",
+  "engine": {
+    "name": "@book-factory/tray2-designer",
+    "version": "1.0.0"
+  },
+  "produced_at": "2026-12-02T11:58:27Z",
+  "theme": {
+    "theme_pack_id": "theme-polybees-academic",
+    "version": "1.0.0",
+    "theme_hash": "ad282185add8b15dbe8e174a8e92d997b58c3fd5a3c5247108e551b60f5f0a4b",
+    "folder": "02_THEME_PACKS/polybees-academic"
+  },
+  "theme_hash": "ad282185add8b15dbe8e174a8e92d997b58c3fd5a3c5247108e551b60f5f0a4b",
+  "files": [
+    {
+      "path": "assets/characters/warning-outline.svg",
+      "sha256": "d30e9d0f493994191e516d2d08aa2f500bb0f772aa82b9e2a171ba34db3751a1",
+      "bytes": 972
+    },
+    {
+      "path": "assets/characters/warning.svg",
+      "sha256": "3aa7e173de180548cd9f2221775871ae7577195be19227e37cdd55e59cbe8df1",
+      "bytes": 909
+    },
+    {
+      "path": "assets/figures/01-curriculum-ratio-bars.gray.png",
+      "sha256": "6d39dda312b07ffbd58ad8ff7b33d3673eaee6a57cdec46d303923614525dd15",
+      "bytes": 6374
+    },
+    {
+      "path": "assets/figures/01-curriculum-ratio-bars.png",
+      "sha256": "33272b1611d8dd93d69a88a17fa47caef0f2c63f8b8ae8080a294d8d63d041ab",
+      "bytes": 6413
+    },
+    {
+      "path": "assets/fonts/Inter-400.woff2",
+      "sha256": "8909904ab6c872eb994093482a88a28eca2cd95912d7b6fecd72103b0dc07edc",
+      "bytes": 23664
+    },
+    {
+      "path": "assets/fonts/Inter-700.woff2",
+      "sha256": "6f56409fd3d64bb85f7d070bce20749db2d66b6d63cec586cc22d1c761be2491",
+      "bytes": 24356
+    },
+    {
+      "path": "assets/fonts/JetBrainsMono-400.woff2",
+      "sha256": "14425ba9c695763c1547f48a206b7aa60350a33ae23de09f0407877f3fcd89eb",
+      "bytes": 21168
+    },
+    {
+      "path": "assets/fonts/SourceSerif4-400.woff2",
+      "sha256": "02194deb92d3975dd30e11a3824a1f1db32b48c93654e60560cb81ce8e7b5f95",
+      "bytes": 20088
+    },
+    {
+      "path": "assets/fonts/SourceSerif4-700.woff2",
+      "sha256": "7691c51bc286a9014db0048277d2c3f2ad0a90b533dc8adfb16cb22a95390d39",
+      "bytes": 21716
+    },
+    {
+      "path": "book.html",
+      "sha256": "40ac6188413cf2296dab91e8330331e55996f04ca57b0bdb09f3325eed2a4c84",
+      "bytes": 16779
+    },
+    {
+      "path": "editions/full-colour.css",
+      "sha256": "5be5f75e02d87459498d9e81c5af5913a469215e5e2a9f2fe76addf1add11737",
+      "bytes": 985
+    },
+    {
+      "path": "editions/ink-saving.css",
+      "sha256": "5b3b005aed5cce27d9668817cb7736d45c90bbe769fa2620e709bf3e49d84cc3",
+      "bytes": 2328
+    },
+    {
+      "path": "paged.css",
+      "sha256": "6b492a7de5ebda93566703d3f2dc6902ed1b34c775464ded0ff30e7f1ed3627a",
+      "bytes": 6999
+    }
+  ],
+  "composed_hash": "64880e113cc6f9ee8c638af5113e673d77639918e2a5376c4a1ad2870749fae6",
+  "composed_hash_formula": "sha256(\"\\n\".join(sorted(f\"{path}:{sha256}\")))",
+  "estimated_page_count": {
+    "full-colour": 10,
+    "ink-saving": 10
+  },
+  "geometry": {
+    "trim_mm": {
+      "width": 210,
+      "height": 297
+    },
+    "margins_mm": {
+      "inner": 20,
+      "outer": 15,
+      "top": 18,
+      "bottom": 18
+    },
+    "margin_profile": "standard",
+    "bleed_mm": 3,
+    "crop_marks": false,
+    "duplex": true
+  },
+  "typography": {
+    "base_font_size_pt": 11,
+    "line_height": 1.5,
+    "paragraph_spacing_em": 0.7,
+    "heading_scale": 1.5,
+    "font_scale": 1
+  },
+  "layout_overrides": {},
+  "remediation_attempt": null,
+  "template_patches": [
+    "T-01",
+    "T-02",
+    "T-03",
+    "T-04",
+    "T-06",
+    "T-07",
+    "T-08",
+    "T-09",
+    "T-10"
+  ],
+  "warnings": [],
+  "coverage": {
+    "validated_blocks": 15,
+    "emitted_blocks": 15,
+    "skipped_blocks": 0
+  },
+  "engine_hints": {
+    "renderer": "paged.js",
+    "edition_switch": "html[data-edition]",
+    "bleed_mm": 3,
+    "crop_marks": false
+  }
+}

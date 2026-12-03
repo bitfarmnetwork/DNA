@@ -1,0 +1,209 @@
+{
+  "verified_at": "2026-12-01T22:22:46Z",
+  "mirror": "/book-factory",
+  "drive_root": "1Ck60KiBphFIUYijXvnI5SdvVycKxDXlK",
+  "jobs": [
+    {
+      "job_id": "job-20261201-2pb2ej",
+      "state": "PUBLISHED",
+      "priority": "normal",
+      "manifest_schema_valid": true,
+      "history_entries": 35,
+      "transitions": 26,
+      "all_transitions_legal": true,
+      "history_continuous": true,
+      "state_path": "QUEUED_EXTRACT > EXTRACTING > EXTRACTED > QUEUED_VALIDATE > VALIDATING > VALIDATED > QUEUED_COMPOSE > COMPOSING > COMPOSED > QUEUED_RENDER > RENDERING > RENDERED > QUEUED_QA > QA_RUNNING > QA_FAILED_RETRYABLE > QUEUED_COMPOSE > COMPOSING > COMPOSED > QUEUED_RENDER > RENDERING > RENDERED > QUEUED_QA > QA_RUNNING > QA_PASSED > PUBLISHING > PUBLISHED",
+      "sentinels": {
+        "extract": "ok (3 artifacts sha256-verified)",
+        "validate": "ok (1 artifacts sha256-verified)",
+        "compose": "ok (13 artifacts sha256-verified)",
+        "render": "ok (3 artifacts sha256-verified)",
+        "qa": "ok (14 artifacts sha256-verified)",
+        "publish": "ok (11 artifacts sha256-verified)"
+      },
+      "validated_book": {
+        "strict": false,
+        "compat_S02": true,
+        "title": "Fractions Around Us — Grade 3 Workbook (Draft 2)",
+        "chapters": 5,
+        "exercises": 6
+      },
+      "raw_extracted_valid": true,
+      "source_manifest_valid": true,
+      "qa_report": {
+        "schema_valid": true,
+        "gate_status": "PASS",
+        "stress_profile": "standard",
+        "pages": "full-colour:16 ink-saving:16",
+        "warnings": [
+          "QAC-009"
+        ],
+        "checks": {
+          "full-colour": "11/12 PASS",
+          "ink-saving": "11/12 PASS"
+        }
+      },
+      "outbox": {
+        "files": 11,
+        "names": [
+          "book-metadata.json",
+          "composed-manifest.json",
+          "full-colour.pdf",
+          "ink-saving.pdf",
+          "qa-report.json",
+          "raw-extracted.json",
+          "release.json",
+          "render-manifest.json",
+          "sample.pdf",
+          "source-manifest.json",
+          "validated-book.json"
+        ]
+      },
+      "release": {
+        "governed_listed": 9,
+        "request_fingerprint": "e6e98b882fe69e5d2516da472fb56259ca666ba76ca700da80e3adcc98b33afc",
+        "build_fingerprint": "94bd5a7965cc2d7c849548b237be36bdaeaf840e4e0eadec645361085987e403",
+        "schema_mode": "compat[S-02]",
+        "supersedes": null
+      },
+      "remediation": {
+        "remediation_version": "1.0.0",
+        "job_id": "job-20261201-2pb2ej",
+        "attempt": 1,
+        "issued_at": "2026-12-01T22:22:12Z",
+        "issued_by": "AGENT_05",
+        "route": "AGENT_03",
+        "source": {
+          "qa_report": "job-20261201-2pb2ej.qa-report.json",
+          "qa_report_sha256": "8c8e847831778f6decf65673d825b0d537300d11222490ade3e78ded3c5904db",
+          "gate_status": "FAIL_RETRYABLE",
+          "checked_at": "2026-12-01T22:22:12Z"
+        },
+        "layout_overrides": {
+          "figure_max_width_mm": 101,
+          "overflow_wrap": "anywhere",
+          "table_font_scale": 0.9,
+          "figure_max_width_pct": 100
+        },
+        "render_directives": {},
+        "rationale": [
+          {
+            "code": "QAC-003",
+            "edition": "full-colour",
+            "action": "figure_max_width_mm -> 101 (raises effective DPI to >= 300)",
+            "evidence": "p.6: 1200x450px image drawn at 174.9x65.6 mm = 174.2 DPI (< 300)"
+          },
+          {
+            "code": "QAC-004",
+            "edition": "full-colour",
+            "action": "overflow_wrap -> anywhere (long tokens wrap inside the content box)",
+            "evidence": "p.7 1 text element(s) extend 54.3 pt into the beyond trim (right): \"FRACTIONSTRIPACTIVITYWORKSHEETFRACTIONSTRIPACTIVITYWORKSHEE…\""
+          },
+          {
+            "code": "QAC-004",
+            "edition": "full-colour",
+            "action": "table_font_scale -> 0.9",
+            "evidence": "p.7 1 text element(s) extend 54.3 pt into the beyond trim (right): \"FRACTIONSTRIPACTIVITYWORKSHEETFRACTIONSTRIPACTIVITYWORKSHEE…\""
+          },
+          {
+            "code": "QAC-004",
+            "edition": "full-colour",
+            "action": "figures/tables constrained to 100% of the content box",
+            "evidence": "p.7 1 text element(s) extend 54.3 pt into the beyond trim (right): \"FRACTIONSTRIPACTIVITYWORKSHEETFRACTIONSTRIPACTIVITYWORKSHEE…\""
+          }
+        ],
+        "history": []
+      },
+      "retries": {
+        "extract": 0,
+        "validate": 0,
+        "compose": 1,
+        "render": 0,
+        "qa": 0
+      },
+      "inbox_file_ids": [
+        "Grade3_Fractions_Workbook_v2.docx=1S-bw_6nE3oGQaSrM2yRnTb9f9U7UUDcu",
+        "answers.csv=1uooDH_9sq2dwR_3iIzCk0sOKQSjGw5vg",
+        "ingest-hints.json=1g3uREs7XeB3c04tRQATU8SG8ngeLR3Qh"
+      ]
+    },
+    {
+      "job_id": "job-20261201-kby9tm",
+      "state": "PUBLISHED",
+      "priority": "high",
+      "manifest_schema_valid": true,
+      "history_entries": 23,
+      "transitions": 17,
+      "all_transitions_legal": true,
+      "history_continuous": true,
+      "state_path": "QUEUED_EXTRACT > EXTRACTING > EXTRACTED > QUEUED_VALIDATE > VALIDATING > VALIDATED > QUEUED_COMPOSE > COMPOSING > COMPOSED > QUEUED_RENDER > RENDERING > RENDERED > QUEUED_QA > QA_RUNNING > QA_PASSED > PUBLISHING > PUBLISHED",
+      "sentinels": {
+        "extract": "ok (3 artifacts sha256-verified)",
+        "validate": "ok (1 artifacts sha256-verified)",
+        "compose": "ok (13 artifacts sha256-verified)",
+        "render": "ok (3 artifacts sha256-verified)",
+        "qa": "ok (14 artifacts sha256-verified)",
+        "publish": "ok (11 artifacts sha256-verified)"
+      },
+      "validated_book": {
+        "strict": false,
+        "compat_S02": true,
+        "title": "Fractions Around Us — Grade 3 Workbook",
+        "chapters": 5,
+        "exercises": 6
+      },
+      "raw_extracted_valid": true,
+      "source_manifest_valid": true,
+      "qa_report": {
+        "schema_valid": true,
+        "gate_status": "PASS",
+        "stress_profile": "standard",
+        "pages": "full-colour:16 ink-saving:16",
+        "warnings": [
+          "QAC-009"
+        ],
+        "checks": {
+          "full-colour": "11/12 PASS",
+          "ink-saving": "11/12 PASS"
+        }
+      },
+      "outbox": {
+        "files": 11,
+        "names": [
+          "book-metadata.json",
+          "composed-manifest.json",
+          "full-colour.pdf",
+          "ink-saving.pdf",
+          "qa-report.json",
+          "raw-extracted.json",
+          "release.json",
+          "render-manifest.json",
+          "sample.pdf",
+          "source-manifest.json",
+          "validated-book.json"
+        ]
+      },
+      "release": {
+        "governed_listed": 9,
+        "request_fingerprint": "d0bf5c9aa6ac8268fed5373aa7e6191d1d74ef78bce1ba0e3c678b1bcd316706",
+        "build_fingerprint": "d0bf5c9aa6ac8268fed5373aa7e6191d1d74ef78bce1ba0e3c678b1bcd316706",
+        "schema_mode": "compat[S-02]",
+        "supersedes": null
+      },
+      "remediation": null,
+      "retries": {
+        "extract": 0,
+        "validate": 0,
+        "compose": 0,
+        "render": 0,
+        "qa": 0
+      },
+      "inbox_file_ids": [
+        "Grade3_Fractions_Workbook.docx=1PnXZnfGZubyCktckmaZ2JvvkBI2OlEIf",
+        "answers.csv=1QbkerB2nHZW_az4AW5aDHyZkvGBT8meg",
+        "ingest-hints.json=1VHDOgvnDQfXbxAGjexpwJX1qIIezbQo9"
+      ]
+    }
+  ],
+  "partial_files": []
+}

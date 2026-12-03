@@ -1,0 +1,22 @@
+{
+  "job_id": "job-20261201-2pb2ej",
+  "stage": "render",
+  "artifacts": [
+    "job-20261201-2pb2ej.full-colour.pdf",
+    "job-20261201-2pb2ej.ink-saving.pdf",
+    "job-20261201-2pb2ej.render-manifest.json"
+  ],
+  "sha256": {
+    "job-20261201-2pb2ej.full-colour.pdf": "0cd0f1332c4e5515620b9702f569655ef5274d4d31b5c28078b38729f363b3aa",
+    "job-20261201-2pb2ej.ink-saving.pdf": "8d1ab0f81b6b1437dc397247bc8435b07cb3d571abf14499473bdc42222265c7",
+    "job-20261201-2pb2ej.render-manifest.json": "745ca43a26e8aa0f1557cf1cdf95cc81ba3f02c3b8503d36eeef17ba19f15865"
+  },
+  "written_at": "2026-12-01T22:22:14Z",
+  "producer": "AGENT_04",
+  "simulated": true,
+  "harness": "reference-workers@1.0.0",
+  "page_counts": {
+    "full-colour": 16,
+    "ink-saving": 16
+  }
+}

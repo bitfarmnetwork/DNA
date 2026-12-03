@@ -1,0 +1,1072 @@
+{
+  "schema_version": "1.0.0",
+  "job_id": "job-20261201-2pb2ej",
+  "produced_by": "AGENT_02",
+  "validated_at": "2026-12-01T22:22:07Z",
+  "book_metadata": {
+    "title": "Fractions Around Us — Grade 3 Workbook (Draft 2)",
+    "localized_title": {
+      "en-GB": "Fractions Around Us — Grade 3 Workbook (Draft 2)"
+    },
+    "language": "en-GB",
+    "subtitle": "A hands-on workbook for curious young mathematicians",
+    "author": "Amara Okafor",
+    "publisher": "Polybees Learning Press",
+    "target_age": {
+      "min_years": 7,
+      "max_years": 9
+    },
+    "grade_group": "primary-lower",
+    "sku": "SKU-20261201-2N9AE1",
+    "trim_size": {
+      "preset": "A4"
+    },
+    "copyright_notice": "© 2026 Polybees Learning Press. All rights reserved."
+  },
+  "table_of_contents": [
+    {
+      "toc_id": "toc-0001",
+      "level": 1,
+      "title": "What Is a Fraction?",
+      "chapter_id": "ch-001",
+      "section_id": null,
+      "display_page": null
+    },
+    {
+      "toc_id": "toc-0002",
+      "level": 2,
+      "title": "Equal Parts of a Whole",
+      "chapter_id": "ch-001",
+      "section_id": "sec-001-001",
+      "display_page": null
+    },
+    {
+      "toc_id": "toc-0003",
+      "level": 2,
+      "title": "Naming Fractions",
+      "chapter_id": "ch-001",
+      "section_id": "sec-001-002",
+      "display_page": null
+    },
+    {
+      "toc_id": "toc-0004",
+      "level": 1,
+      "title": "Comparing Fractions",
+      "chapter_id": "ch-002",
+      "section_id": null,
+      "display_page": null
+    },
+    {
+      "toc_id": "toc-0005",
+      "level": 2,
+      "title": "Same Denominator, Different Numerators",
+      "chapter_id": "ch-002",
+      "section_id": "sec-002-001",
+      "display_page": null
+    },
+    {
+      "toc_id": "toc-0006",
+      "level": 2,
+      "title": "Unit Fractions",
+      "chapter_id": "ch-002",
+      "section_id": "sec-002-002",
+      "display_page": null
+    },
+    {
+      "toc_id": "toc-0007",
+      "level": 1,
+      "title": "Fractions on a Number Line",
+      "chapter_id": "ch-003",
+      "section_id": null,
+      "display_page": null
+    },
+    {
+      "toc_id": "toc-0008",
+      "level": 2,
+      "title": "Marking Halves and Quarters",
+      "chapter_id": "ch-003",
+      "section_id": "sec-003-001",
+      "display_page": null
+    },
+    {
+      "toc_id": "toc-0009",
+      "level": 2,
+      "title": "Equivalent Fractions",
+      "chapter_id": "ch-003",
+      "section_id": "sec-003-002",
+      "display_page": null
+    },
+    {
+      "toc_id": "toc-0010",
+      "level": 1,
+      "title": "Fractions in Everyday Life",
+      "chapter_id": "ch-004",
+      "section_id": null,
+      "display_page": null
+    },
+    {
+      "toc_id": "toc-0011",
+      "level": 2,
+      "title": "Sharing Food Fairly",
+      "chapter_id": "ch-004",
+      "section_id": "sec-004-001",
+      "display_page": null
+    },
+    {
+      "toc_id": "toc-0012",
+      "level": 2,
+      "title": "Measuring and Cooking",
+      "chapter_id": "ch-004",
+      "section_id": "sec-004-002",
+      "display_page": null
+    },
+    {
+      "toc_id": "toc-0013",
+      "level": 1,
+      "title": "Review and Assessment",
+      "chapter_id": "ch-005",
+      "section_id": null,
+      "display_page": null
+    },
+    {
+      "toc_id": "toc-0014",
+      "level": 2,
+      "title": "Putting It All Together",
+      "chapter_id": "ch-005",
+      "section_id": "sec-005-001",
+      "display_page": null
+    }
+  ],
+  "chapters": [
+    {
+      "chapter_id": "ch-001",
+      "chapter_number": 1,
+      "title": "What Is a Fraction?",
+      "sections": [
+        {
+          "section_id": "sec-001-001",
+          "section_number": 1,
+          "title": "Equal Parts of a Whole",
+          "blocks": [
+            {
+              "block_id": "blk-Grade3_Fractions_Workbook_v2-000006",
+              "block_type": "paragraph",
+              "source_block_ids": [
+                "blk-Grade3_Fractions_Workbook_v2-000006"
+              ],
+              "text": "Imagine you have one chocolate bar and a friend asks to share it. If you snap the bar into two pieces that are exactly the same size, each of you gets one half. Mathematicians call each of those equal pieces a fraction of the whole bar. The most important word in that sentence is equal: if one piece is bigger than the other, the pieces are not halves at all."
+            },
+            {
+              "block_id": "blk-Grade3_Fractions_Workbook_v2-000007",
+              "block_type": "paragraph",
+              "source_block_ids": [
+                "blk-Grade3_Fractions_Workbook_v2-000007"
+              ],
+              "text": "A whole can be anything we choose to share: a pizza, a ribbon, a garden bed, a bag of marbles or even an hour of time. Before we name any fraction we must agree on what the whole is. A half of a small cookie and a half of a giant cookie are both one half, yet they are not the same amount of cookie. Always ask yourself, \"A fraction of what?\""
+            },
+            {
+              "block_id": "blk-Grade3_Fractions_Workbook_v2-000008",
+              "block_type": "callout",
+              "source_block_ids": [
+                "blk-Grade3_Fractions_Workbook_v2-000008"
+              ],
+              "variant": "tip",
+              "title": "Tip",
+              "body": "Fold a strip of paper in half, then in half again. Open it up and count the equal parts you made. Folding is a quick way to check that parts really are equal."
+            },
+            {
+              "block_id": "blk-Grade3_Fractions_Workbook_v2-000009",
+              "block_type": "paragraph",
+              "source_block_ids": [
+                "blk-Grade3_Fractions_Workbook_v2-000009"
+              ],
+              "text": "When we cut a shape into equal parts, the number of parts tells us the name of each part. Two equal parts are halves, three equal parts are thirds, four equal parts are quarters or fourths, six equal parts are sixths and eight equal parts are eighths. Notice that the more equal parts we make, the smaller each part becomes."
+            },
+            {
+              "block_id": "blk-Grade3_Fractions_Workbook_v2-000010",
+              "block_type": "figure",
+              "source_block_ids": [
+                "blk-Grade3_Fractions_Workbook_v2-000010",
+                "blk-Grade3_Fractions_Workbook_v2-000011"
+              ],
+              "asset_ref": "assets/Grade3_Fractions_Workbook_v2-fraction-bars.png",
+              "caption": "Figure 1.1 — Fraction bars: one whole split into halves, thirds, quarters, sixths and eighths",
+              "alt_text": "Figure 1.1 — Fraction bars: one whole split into halves, thirds, quarters, sixths and eighths"
+            },
+            {
+              "block_id": "blk-Grade3_Fractions_Workbook_v2-000012",
+              "block_type": "paragraph",
+              "source_block_ids": [
+                "blk-Grade3_Fractions_Workbook_v2-000012"
+              ],
+              "text": "Look carefully at the fraction bars above. Every row is exactly the same length because every row shows the same whole. The top row is not cut at all. The next row is cut into two equal parts, so each part is one half. Run your finger along the rows and say the name of one part out loud each time."
+            }
+          ]
+        },
+        {
+          "section_id": "sec-001-002",
+          "section_number": 2,
+          "title": "Naming Fractions",
+          "blocks": [
+            {
+              "block_id": "blk-Grade3_Fractions_Workbook_v2-000014",
+              "block_type": "paragraph",
+              "source_block_ids": [
+                "blk-Grade3_Fractions_Workbook_v2-000014"
+              ],
+              "text": "We write a fraction with two numbers, one above the other, separated by a short line. The bottom number is the denominator. It tells us how many equal parts the whole has been divided into. The top number is the numerator. It tells us how many of those equal parts we are talking about. In the fraction three quarters, the denominator is four and the numerator is three."
+            },
+            {
+              "block_id": "blk-Grade3_Fractions_Workbook_v2-000015",
+              "block_type": "paragraph",
+              "source_block_ids": [
+                "blk-Grade3_Fractions_Workbook_v2-000015"
+              ],
+              "text": "Here is a helpful way to remember which is which: the denominator is down below, and the numerator counts the number of parts we take. When you read a fraction aloud you say the numerator first, then the name of the parts, so 2/5 is read as \"two fifths\" and 5/8 is read as \"five eighths\"."
+            },
+            {
+              "block_id": "blk-Grade3_Fractions_Workbook_v2-000017",
+              "block_type": "table",
+              "source_block_ids": [
+                "blk-Grade3_Fractions_Workbook_v2-000017",
+                "blk-Grade3_Fractions_Workbook_v2-000016"
+              ],
+              "caption": "Table 1.1 — Reading and writing common fractions",
+              "headers": [
+                "Fraction",
+                "In words",
+                "Parts in the whole",
+                "Parts taken"
+              ],
+              "rows": [
+                [
+                  "1/2",
+                  "one half",
+                  "2",
+                  "1"
+                ],
+                [
+                  "1/3",
+                  "one third",
+                  "3",
+                  "1"
+                ],
+                [
+                  "3/4",
+                  "three quarters",
+                  "4",
+                  "3"
+                ],
+                [
+                  "2/6",
+                  "two sixths",
+                  "6",
+                  "2"
+                ],
+                [
+                  "5/8",
+                  "five eighths",
+                  "8",
+                  "5"
+                ]
+              ]
+            },
+            {
+              "block_id": "blk-Grade3_Fractions_Workbook_v2-000018",
+              "block_type": "paragraph",
+              "source_block_ids": [
+                "blk-Grade3_Fractions_Workbook_v2-000018"
+              ],
+              "text": "Fractions can also describe groups of objects. If a basket holds four apples and one of them is green, then one quarter of the apples are green. The whole is the group of four apples, each apple is one equal part, and the green apple is one of those parts. Thinking about groups this way helps us use fractions when sharing sweets, stickers or players on a team."
+            },
+            {
+              "block_id": "blk-Grade3_Fractions_Workbook_v2-000019",
+              "block_type": "paragraph",
+              "source_block_ids": [
+                "blk-Grade3_Fractions_Workbook_v2-000019"
+              ],
+              "text": "Teacher resource code for the printable answer sheet: FRACTIONSTRIPACTIVITYWORKSHEETFRACTIONSTRIPACTIVITYWORKSHEETFRACTIONSTRIPACTIVITY"
+            },
+            {
+              "block_id": "blk-Grade3_Fractions_Workbook_v2-000020",
+              "block_type": "exercise_grid",
+              "source_block_ids": [
+                "blk-Grade3_Fractions_Workbook_v2-000020",
+                "blk-Grade3_Fractions_Workbook_v2-000021",
+                "blk-Grade3_Fractions_Workbook_v2-000022",
+                "blk-Grade3_Fractions_Workbook_v2-000023",
+                "blk-Grade3_Fractions_Workbook_v2-000024",
+                "blk-Grade3_Fractions_Workbook_v2-000025",
+                "blk-Grade3_Fractions_Workbook_v2-000026",
+                "blk-Grade3_Fractions_Workbook_v2-000027"
+              ],
+              "exercise_id": "ex-0001",
+              "title": "Exercise 1: Name the Fraction",
+              "instructions": "Write the fraction for each description. Use a numerator and a denominator.",
+              "columns": 1,
+              "items": [
+                {
+                  "item_id": "exi-0001-001",
+                  "prompt": "A pizza is cut into 4 equal slices and you eat 1 slice. What fraction did you eat? ____",
+                  "response_type": "short"
+                },
+                {
+                  "item_id": "exi-0001-002",
+                  "prompt": "A ribbon is cut into 3 equal pieces. What fraction is 2 of the pieces? ____",
+                  "response_type": "short"
+                },
+                {
+                  "item_id": "exi-0001-003",
+                  "prompt": "A garden is split into 6 equal beds and 5 are planted. What fraction is planted? ____",
+                  "response_type": "short"
+                },
+                {
+                  "item_id": "exi-0001-004",
+                  "prompt": "A clock face is divided into 2 equal halves. What fraction is one half? ____",
+                  "response_type": "short"
+                },
+                {
+                  "item_id": "exi-0001-005",
+                  "prompt": "A bag has 8 marbles and 3 are blue. What fraction of the marbles are blue? ____",
+                  "response_type": "short"
+                },
+                {
+                  "item_id": "exi-0001-006",
+                  "prompt": "Shade 3 of the 4 equal parts of a square and write the fraction you shaded.",
+                  "response_type": "draw"
+                }
+              ]
+            },
+            {
+              "block_id": "blk-editorial-900001",
+              "block_type": "character_cue",
+              "source_block_ids": [],
+              "editorial_note": "AGENT_02 sanctioned trigger: exercise completion",
+              "cue": "celebrating",
+              "context": "Celebrates completing Exercise 1: Name the Fraction",
+              "alt_text": "Character cheering with arms raised",
+              "placement": "exercise_close"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-002",
+      "chapter_number": 2,
+      "title": "Comparing Fractions",
+      "sections": [
+        {
+          "section_id": "sec-002-001",
+          "section_number": 1,
+          "title": "Same Denominator, Different Numerators",
+          "blocks": [
+            {
+              "block_id": "blk-Grade3_Fractions_Workbook_v2-000030",
+              "block_type": "paragraph",
+              "source_block_ids": [
+                "blk-Grade3_Fractions_Workbook_v2-000030"
+              ],
+              "text": "When two fractions have the same denominator, their wholes are cut into the same number of equal parts. That makes comparing them simple: the fraction with more parts is the larger fraction. Three eighths is greater than two eighths because three pieces of the same size are more than two pieces of that size."
+            },
+            {
+              "block_id": "blk-Grade3_Fractions_Workbook_v2-000031",
+              "block_type": "paragraph",
+              "source_block_ids": [
+                "blk-Grade3_Fractions_Workbook_v2-000031"
+              ],
+              "text": "You can picture this with a chocolate bar that has eight squares. If Leila eats three squares and Tom eats two squares, Leila has eaten more chocolate. We write 3/8 > 2/8 and read it as \"three eighths is greater than two eighths\". The symbol always opens towards the bigger amount, just like a hungry crocodile."
+            },
+            {
+              "block_id": "blk-Grade3_Fractions_Workbook_v2-000032",
+              "block_type": "paragraph",
+              "source_block_ids": [
+                "blk-Grade3_Fractions_Workbook_v2-000032"
+              ],
+              "text": "The same idea works for any denominator. Five sixths is greater than one sixth, and four quarters makes a complete whole. When the numerator and denominator are equal, the fraction is the same as one whole, because we have taken every equal part."
+            }
+          ]
+        },
+        {
+          "section_id": "sec-002-002",
+          "section_number": 2,
+          "title": "Unit Fractions",
+          "blocks": [
+            {
+              "block_id": "blk-Grade3_Fractions_Workbook_v2-000034",
+              "block_type": "paragraph",
+              "source_block_ids": [
+                "blk-Grade3_Fractions_Workbook_v2-000034"
+              ],
+              "text": "A unit fraction has a numerator of one, such as 1/2, 1/3, 1/4 or 1/10. Each unit fraction is a single equal part of a whole. Comparing unit fractions surprises many learners at first, because the fraction with the bigger denominator is actually the smaller fraction. Sharing a cake between ten people gives each person a much smaller slice than sharing it between two."
+            },
+            {
+              "block_id": "blk-Grade3_Fractions_Workbook_v2-000035",
+              "block_type": "callout",
+              "source_block_ids": [
+                "blk-Grade3_Fractions_Workbook_v2-000035"
+              ],
+              "variant": "warning",
+              "title": "Warning",
+              "body": "A bigger denominator does not mean a bigger fraction. One tenth of a cake is far less than one half of the same cake, even though ten is a bigger number than two."
+            },
+            {
+              "block_id": "blk-Grade3_Fractions_Workbook_v2-000036",
+              "block_type": "paragraph",
+              "source_block_ids": [
+                "blk-Grade3_Fractions_Workbook_v2-000036"
+              ],
+              "text": "Line up the fraction bars again and find one half, one quarter and one eighth. One half is the longest piece, one quarter is half as long as one half, and one eighth is half as long again. Each time the denominator doubles, the size of a unit fraction is cut in half. Spotting this pattern is a powerful thinking tool."
+            },
+            {
+              "block_id": "blk-Grade3_Fractions_Workbook_v2-000037",
+              "block_type": "exercise_grid",
+              "source_block_ids": [
+                "blk-Grade3_Fractions_Workbook_v2-000037",
+                "blk-Grade3_Fractions_Workbook_v2-000038",
+                "blk-Grade3_Fractions_Workbook_v2-000039",
+                "blk-Grade3_Fractions_Workbook_v2-000040",
+                "blk-Grade3_Fractions_Workbook_v2-000041",
+                "blk-Grade3_Fractions_Workbook_v2-000042",
+                "blk-Grade3_Fractions_Workbook_v2-000043",
+                "blk-Grade3_Fractions_Workbook_v2-000044"
+              ],
+              "exercise_id": "ex-0002",
+              "title": "Exercise 2: Greater or Smaller?",
+              "instructions": "Write >, < or = in each space to compare the fractions.",
+              "columns": 1,
+              "items": [
+                {
+                  "item_id": "exi-0002-001",
+                  "prompt": "3/8 ____ 5/8",
+                  "response_type": "short"
+                },
+                {
+                  "item_id": "exi-0002-002",
+                  "prompt": "1/4 ____ 1/2",
+                  "response_type": "short"
+                },
+                {
+                  "item_id": "exi-0002-003",
+                  "prompt": "2/3 ____ 2/3",
+                  "response_type": "short"
+                },
+                {
+                  "item_id": "exi-0002-004",
+                  "prompt": "1/10 ____ 1/5",
+                  "response_type": "short"
+                },
+                {
+                  "item_id": "exi-0002-005",
+                  "prompt": "4/6 ____ 1/6",
+                  "response_type": "short"
+                },
+                {
+                  "item_id": "exi-0002-006",
+                  "prompt": "7/8 ____ 1/8",
+                  "response_type": "short"
+                }
+              ]
+            },
+            {
+              "block_id": "blk-Grade3_Fractions_Workbook_v2-000045",
+              "block_type": "exercise_grid",
+              "source_block_ids": [
+                "blk-Grade3_Fractions_Workbook_v2-000045",
+                "blk-Grade3_Fractions_Workbook_v2-000046",
+                "blk-Grade3_Fractions_Workbook_v2-000047",
+                "blk-Grade3_Fractions_Workbook_v2-000048",
+                "blk-Grade3_Fractions_Workbook_v2-000049",
+                "blk-Grade3_Fractions_Workbook_v2-000050"
+              ],
+              "exercise_id": "ex-0003",
+              "title": "Practice 3: Order the Fractions",
+              "instructions": "Write each set of fractions in order from smallest to largest.",
+              "columns": 1,
+              "items": [
+                {
+                  "item_id": "exi-0003-001",
+                  "prompt": "1/2, 1/8, 1/4 ____",
+                  "response_type": "short"
+                },
+                {
+                  "item_id": "exi-0003-002",
+                  "prompt": "3/5, 1/5, 4/5 ____",
+                  "response_type": "short"
+                },
+                {
+                  "item_id": "exi-0003-003",
+                  "prompt": "1/3, 1/6, 1/2 ____",
+                  "response_type": "short"
+                },
+                {
+                  "item_id": "exi-0003-004",
+                  "prompt": "2/8, 6/8, 4/8 ____",
+                  "response_type": "short"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-003",
+      "chapter_number": 3,
+      "title": "Fractions on a Number Line",
+      "sections": [
+        {
+          "section_id": "sec-003-001",
+          "section_number": 1,
+          "title": "Marking Halves and Quarters",
+          "blocks": [
+            {
+              "block_id": "blk-Grade3_Fractions_Workbook_v2-000053",
+              "block_type": "paragraph",
+              "source_block_ids": [
+                "blk-Grade3_Fractions_Workbook_v2-000053"
+              ],
+              "text": "A number line helps us see that fractions are numbers, just like 1, 2 and 3. Draw a line and mark 0 at one end and 1 at the other. The space between 0 and 1 is our whole. To show halves, split that space into two equal jumps and mark the middle point as 1/2. Every fraction now has its own exact place on the line."
+            },
+            {
+              "block_id": "blk-Grade3_Fractions_Workbook_v2-000054",
+              "block_type": "paragraph",
+              "source_block_ids": [
+                "blk-Grade3_Fractions_Workbook_v2-000054"
+              ],
+              "text": "To show quarters, split each half into two equal jumps. The marks now read 0, 1/4, 2/4, 3/4 and 4/4. Notice that 2/4 sits exactly where 1/2 was. Two quarters and one half are different names for the same point on the number line, and the same amount of any whole."
+            },
+            {
+              "block_id": "blk-Grade3_Fractions_Workbook_v2-000055",
+              "block_type": "paragraph",
+              "source_block_ids": [
+                "blk-Grade3_Fractions_Workbook_v2-000055"
+              ],
+              "text": "Number lines can keep going past one. After 4/4 we reach 1, and the next quarter mark is 5/4, which is one whole and one quarter. Builders, bakers and scientists use marks like these on rulers, measuring jugs and thermometers every day, so practising them now is practising real-world measuring."
+            }
+          ]
+        },
+        {
+          "section_id": "sec-003-002",
+          "section_number": 2,
+          "title": "Equivalent Fractions",
+          "blocks": [
+            {
+              "block_id": "blk-Grade3_Fractions_Workbook_v2-000057",
+              "block_type": "paragraph",
+              "source_block_ids": [
+                "blk-Grade3_Fractions_Workbook_v2-000057"
+              ],
+              "text": "Fractions that name the same amount are called equivalent fractions. We found that 1/2 and 2/4 are equivalent because they land on the same point of the number line. If we split every quarter into two equal parts we get eighths, and 4/8 lands on that same point too. Equivalent fractions look different but are worth exactly the same."
+            },
+            {
+              "block_id": "blk-Grade3_Fractions_Workbook_v2-000059",
+              "block_type": "table",
+              "source_block_ids": [
+                "blk-Grade3_Fractions_Workbook_v2-000059",
+                "blk-Grade3_Fractions_Workbook_v2-000058"
+              ],
+              "caption": "Table 3.1 — Families of equivalent fractions",
+              "headers": [
+                "One half",
+                "One third",
+                "One quarter"
+              ],
+              "rows": [
+                [
+                  "1/2",
+                  "1/3",
+                  "1/4"
+                ],
+                [
+                  "2/4",
+                  "2/6",
+                  "2/8"
+                ],
+                [
+                  "3/6",
+                  "3/9",
+                  "3/12"
+                ],
+                [
+                  "4/8",
+                  "4/12",
+                  "4/16"
+                ]
+              ]
+            },
+            {
+              "block_id": "blk-Grade3_Fractions_Workbook_v2-000060",
+              "block_type": "paragraph",
+              "source_block_ids": [
+                "blk-Grade3_Fractions_Workbook_v2-000060"
+              ],
+              "text": "A quick way to make an equivalent fraction is to multiply the numerator and the denominator by the same number. Multiplying both parts of 1/3 by two gives 2/6. The whole is cut into twice as many parts, and we take twice as many of them, so the amount does not change at all."
+            },
+            {
+              "block_id": "blk-Grade3_Fractions_Workbook_v2-000061",
+              "block_type": "exercise_grid",
+              "source_block_ids": [
+                "blk-Grade3_Fractions_Workbook_v2-000061",
+                "blk-Grade3_Fractions_Workbook_v2-000062",
+                "blk-Grade3_Fractions_Workbook_v2-000063",
+                "blk-Grade3_Fractions_Workbook_v2-000064",
+                "blk-Grade3_Fractions_Workbook_v2-000065",
+                "blk-Grade3_Fractions_Workbook_v2-000066",
+                "blk-Grade3_Fractions_Workbook_v2-000067"
+              ],
+              "exercise_id": "ex-0004",
+              "title": "Exercise 4: Number Line Detective",
+              "instructions": "Use a number line from 0 to 1 to answer each question.",
+              "columns": 1,
+              "items": [
+                {
+                  "item_id": "exi-0004-001",
+                  "prompt": "Which fraction is exactly halfway between 0 and 1? ____",
+                  "response_type": "short"
+                },
+                {
+                  "item_id": "exi-0004-002",
+                  "prompt": "Draw a number line and mark 1/4, 2/4 and 3/4 on it.",
+                  "response_type": "draw"
+                },
+                {
+                  "item_id": "exi-0004-003",
+                  "prompt": "Write an equivalent fraction for 1/2 with a denominator of 8. ____",
+                  "response_type": "short"
+                },
+                {
+                  "item_id": "exi-0004-004",
+                  "prompt": "Is 3/4 closer to 0 or to 1? ____",
+                  "response_type": "short"
+                },
+                {
+                  "item_id": "exi-0004-005",
+                  "prompt": "Write an equivalent fraction for 2/3 with a denominator of 6. ____",
+                  "response_type": "short"
+                }
+              ]
+            },
+            {
+              "block_id": "blk-editorial-900002",
+              "block_type": "character_cue",
+              "source_block_ids": [],
+              "editorial_note": "AGENT_02 sanctioned trigger: exercise completion",
+              "cue": "celebrating",
+              "context": "Celebrates completing Exercise 4: Number Line Detective",
+              "alt_text": "Character cheering with arms raised",
+              "placement": "exercise_close"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-004",
+      "chapter_number": 4,
+      "title": "Fractions in Everyday Life",
+      "sections": [
+        {
+          "section_id": "sec-004-001",
+          "section_number": 1,
+          "title": "Sharing Food Fairly",
+          "blocks": [
+            {
+              "block_id": "blk-Grade3_Fractions_Workbook_v2-000070",
+              "block_type": "paragraph",
+              "source_block_ids": [
+                "blk-Grade3_Fractions_Workbook_v2-000070"
+              ],
+              "text": "Fractions help us share fairly. When a family of four shares two pizzas, each person can have half of a pizza, which is the same as two quarters. When a class of twenty-four children shares out tasks for a garden project, a third of the class might water the plants, a third might dig and a third might plant new seeds. That is eight children in each group."
+            },
+            {
+              "block_id": "blk-Grade3_Fractions_Workbook_v2-000071",
+              "block_type": "paragraph",
+              "source_block_ids": [
+                "blk-Grade3_Fractions_Workbook_v2-000071"
+              ],
+              "text": "Fair sharing always starts with equal parts. Before you cut a cake, count the people who will share it, then cut the cake into that many equal slices. If more friends arrive, each slice must become smaller, because the same whole is now shared among more people. This is the same idea as the unit fractions you compared earlier."
+            },
+            {
+              "block_id": "blk-Grade3_Fractions_Workbook_v2-000072",
+              "block_type": "callout",
+              "source_block_ids": [
+                "blk-Grade3_Fractions_Workbook_v2-000072"
+              ],
+              "variant": "example",
+              "title": "Example",
+              "body": "Six friends share three sandwiches equally. Each sandwich is cut in half, giving six halves, so each friend gets one half of a sandwich."
+            }
+          ]
+        },
+        {
+          "section_id": "sec-004-002",
+          "section_number": 2,
+          "title": "Measuring and Cooking",
+          "blocks": [
+            {
+              "block_id": "blk-Grade3_Fractions_Workbook_v2-000074",
+              "block_type": "paragraph",
+              "source_block_ids": [
+                "blk-Grade3_Fractions_Workbook_v2-000074"
+              ],
+              "text": "Recipes are full of fractions. A recipe might ask for half a cup of milk, a quarter of a teaspoon of salt or three quarters of a cup of flour. Measuring cups and spoons are marked with these fractions so that cooks can measure accurately. If you double a recipe, you double every fraction too, so half a cup becomes a whole cup."
+            },
+            {
+              "block_id": "blk-Grade3_Fractions_Workbook_v2-000075",
+              "block_type": "paragraph",
+              "source_block_ids": [
+                "blk-Grade3_Fractions_Workbook_v2-000075"
+              ],
+              "text": "Time is measured in fractions as well. Half an hour is thirty minutes, and a quarter of an hour is fifteen minutes. When the minute hand moves from the twelve to the three, a quarter of an hour has passed. When it reaches the six, half an hour has passed. Reading a clock is a fraction skill you already use."
+            },
+            {
+              "block_id": "blk-Grade3_Fractions_Workbook_v2-000076",
+              "block_type": "callout",
+              "source_block_ids": [
+                "blk-Grade3_Fractions_Workbook_v2-000076"
+              ],
+              "variant": "key_concept",
+              "title": "Key concept",
+              "body": "A fraction is a number that describes equal parts of a whole. The denominator names the parts and the numerator counts them."
+            },
+            {
+              "block_id": "blk-Grade3_Fractions_Workbook_v2-000077",
+              "block_type": "exercise_grid",
+              "source_block_ids": [
+                "blk-Grade3_Fractions_Workbook_v2-000077",
+                "blk-Grade3_Fractions_Workbook_v2-000078",
+                "blk-Grade3_Fractions_Workbook_v2-000079",
+                "blk-Grade3_Fractions_Workbook_v2-000080",
+                "blk-Grade3_Fractions_Workbook_v2-000081",
+                "blk-Grade3_Fractions_Workbook_v2-000082"
+              ],
+              "exercise_id": "ex-0005",
+              "title": "Activity 5: Fractions Around Me",
+              "instructions": "Look around your home or classroom to complete these tasks.",
+              "columns": 1,
+              "items": [
+                {
+                  "item_id": "exi-0005-001",
+                  "prompt": "Draw a pizza cut into 8 equal slices and shade 3/8 of it.",
+                  "response_type": "draw"
+                },
+                {
+                  "item_id": "exi-0005-002",
+                  "prompt": "Draw a measuring cup filled to the 1/2 mark.",
+                  "response_type": "draw"
+                },
+                {
+                  "item_id": "exi-0005-003",
+                  "prompt": "Draw a clock showing a quarter past three.",
+                  "response_type": "draw"
+                },
+                {
+                  "item_id": "exi-0005-004",
+                  "prompt": "Write down one place you saw a fraction this week. ____",
+                  "response_type": "short"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapter_id": "ch-005",
+      "chapter_number": 5,
+      "title": "Review and Assessment",
+      "sections": [
+        {
+          "section_id": "sec-005-001",
+          "section_number": 1,
+          "title": "Putting It All Together",
+          "blocks": [
+            {
+              "block_id": "blk-Grade3_Fractions_Workbook_v2-000085",
+              "block_type": "paragraph",
+              "source_block_ids": [
+                "blk-Grade3_Fractions_Workbook_v2-000085"
+              ],
+              "text": "You have learned that a fraction describes equal parts of a whole, that the denominator names the parts and the numerator counts them, and that fractions have exact places on the number line. You can compare fractions that share a denominator, order unit fractions and find equivalent fractions by multiplying the top and bottom by the same number."
+            },
+            {
+              "block_id": "blk-Grade3_Fractions_Workbook_v2-000086",
+              "block_type": "paragraph",
+              "source_block_ids": [
+                "blk-Grade3_Fractions_Workbook_v2-000086"
+              ],
+              "text": "Before you start the final challenge, look back through the chapters and find one example you found tricky. Explain it to a friend or family member using a drawing. Teaching someone else is one of the best ways to make sure you really understand an idea, and it helps you notice anything you would like to practise again."
+            },
+            {
+              "block_id": "blk-Grade3_Fractions_Workbook_v2-000087",
+              "block_type": "exercise_grid",
+              "source_block_ids": [
+                "blk-Grade3_Fractions_Workbook_v2-000087",
+                "blk-Grade3_Fractions_Workbook_v2-000088",
+                "blk-Grade3_Fractions_Workbook_v2-000089",
+                "blk-Grade3_Fractions_Workbook_v2-000090",
+                "blk-Grade3_Fractions_Workbook_v2-000091",
+                "blk-Grade3_Fractions_Workbook_v2-000092",
+                "blk-Grade3_Fractions_Workbook_v2-000093",
+                "blk-Grade3_Fractions_Workbook_v2-000094"
+              ],
+              "exercise_id": "ex-0006",
+              "title": "Challenge 6: Fraction Check-Up",
+              "instructions": "Answer each question. Show your thinking with a drawing if it helps.",
+              "columns": 1,
+              "items": [
+                {
+                  "item_id": "exi-0006-001",
+                  "prompt": "What is the denominator in the fraction 5/6? ____",
+                  "response_type": "short"
+                },
+                {
+                  "item_id": "exi-0006-002",
+                  "prompt": "Which is greater, 1/3 or 1/8? ____",
+                  "response_type": "short"
+                },
+                {
+                  "item_id": "exi-0006-003",
+                  "prompt": "Write two fractions equivalent to 1/2. ____",
+                  "response_type": "short"
+                },
+                {
+                  "item_id": "exi-0006-004",
+                  "prompt": "A cake is cut into 8 equal slices and 6 are eaten. What fraction is left? ____",
+                  "response_type": "short"
+                },
+                {
+                  "item_id": "exi-0006-005",
+                  "prompt": "Draw a number line and mark 0, 1/2 and 1 on it.",
+                  "response_type": "draw"
+                },
+                {
+                  "item_id": "exi-0006-006",
+                  "prompt": "Four friends share 2 pizzas equally. How much pizza does each friend get? ____",
+                  "response_type": "short"
+                }
+              ]
+            },
+            {
+              "block_id": "blk-editorial-900003",
+              "block_type": "character_cue",
+              "source_block_ids": [],
+              "editorial_note": "AGENT_02 sanctioned trigger: exercise completion",
+              "cue": "celebrating",
+              "context": "Celebrates completing Challenge 6: Fraction Check-Up",
+              "alt_text": "Character cheering with arms raised",
+              "placement": "exercise_close"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "answer_keys": [
+    {
+      "answer_id": "ans-0001",
+      "exercise_ref": "ex-0001",
+      "resolution": "RESOLVED",
+      "answers": [
+        {
+          "item_id": "exi-0001-001",
+          "answer": "1/4"
+        },
+        {
+          "item_id": "exi-0001-002",
+          "answer": "2/3"
+        },
+        {
+          "item_id": "exi-0001-003",
+          "answer": "5/6"
+        },
+        {
+          "item_id": "exi-0001-004",
+          "answer": "1/2"
+        },
+        {
+          "item_id": "exi-0001-005",
+          "answer": "3/8"
+        },
+        {
+          "item_id": "exi-0001-006",
+          "answer": "3/4 shaded"
+        }
+      ]
+    },
+    {
+      "answer_id": "ans-0002",
+      "exercise_ref": "ex-0002",
+      "resolution": "RESOLVED",
+      "answers": [
+        {
+          "item_id": "exi-0002-001",
+          "answer": "<"
+        },
+        {
+          "item_id": "exi-0002-002",
+          "answer": "<"
+        },
+        {
+          "item_id": "exi-0002-003",
+          "answer": "="
+        },
+        {
+          "item_id": "exi-0002-004",
+          "answer": "<"
+        },
+        {
+          "item_id": "exi-0002-005",
+          "answer": ">"
+        },
+        {
+          "item_id": "exi-0002-006",
+          "answer": ">"
+        }
+      ]
+    },
+    {
+      "answer_id": "ans-0003",
+      "exercise_ref": "ex-0003",
+      "resolution": "RESOLVED",
+      "answers": [
+        {
+          "item_id": "exi-0003-001",
+          "answer": "1/8, 1/4, 1/2"
+        },
+        {
+          "item_id": "exi-0003-002",
+          "answer": "1/5, 3/5, 4/5"
+        },
+        {
+          "item_id": "exi-0003-003",
+          "answer": "1/6, 1/3, 1/2"
+        },
+        {
+          "item_id": "exi-0003-004",
+          "answer": "2/8, 4/8, 6/8"
+        }
+      ]
+    },
+    {
+      "answer_id": "ans-0004",
+      "exercise_ref": "ex-0004",
+      "resolution": "RESOLVED",
+      "answers": [
+        {
+          "item_id": "exi-0004-001",
+          "answer": "1/2"
+        },
+        {
+          "item_id": "exi-0004-002",
+          "answer": "Marks at 1/4, 2/4 and 3/4"
+        },
+        {
+          "item_id": "exi-0004-003",
+          "answer": "4/8"
+        },
+        {
+          "item_id": "exi-0004-004",
+          "answer": "1"
+        },
+        {
+          "item_id": "exi-0004-005",
+          "answer": "4/6"
+        }
+      ]
+    },
+    {
+      "answer_id": "ans-0005",
+      "exercise_ref": "ex-0005",
+      "resolution": "RESOLVED",
+      "answers": [
+        {
+          "item_id": "exi-0005-001",
+          "answer": "3 of 8 slices shaded"
+        },
+        {
+          "item_id": "exi-0005-002",
+          "answer": "Cup filled to the 1/2 mark"
+        },
+        {
+          "item_id": "exi-0005-003",
+          "answer": "Clock showing 3:15"
+        },
+        {
+          "item_id": "exi-0005-004",
+          "answer": "Answers will vary"
+        }
+      ]
+    },
+    {
+      "answer_id": "ans-0006",
+      "exercise_ref": "ex-0006",
+      "resolution": "RESOLVED",
+      "answers": [
+        {
+          "item_id": "exi-0006-001",
+          "answer": "6"
+        },
+        {
+          "item_id": "exi-0006-002",
+          "answer": "1/3"
+        },
+        {
+          "item_id": "exi-0006-003",
+          "answer": "2/4, 4/8"
+        },
+        {
+          "item_id": "exi-0006-004",
+          "answer": "2/8 (or 1/4)"
+        },
+        {
+          "item_id": "exi-0006-005",
+          "answer": "Marks at 0, 1/2 and 1"
+        },
+        {
+          "item_id": "exi-0006-006",
+          "answer": "1/2 of a pizza"
+        }
+      ]
+    }
+  ],
+  "editorial_summary": {
+    "language_policy": "en-GB single-language body; spelling variant enforced per en-GB",
+    "counts": {
+      "chapters": 5,
+      "sections": 9,
+      "blocks": 40,
+      "exercises": 6,
+      "footnotes": 0,
+      "character_cues": 3
+    },
+    "structural_warnings": [
+      {
+        "code": "W005",
+        "detail": "cue after ex-0002 dropped: density cap (1 per 400 words)",
+        "location": "ex-0002"
+      },
+      {
+        "code": "W005",
+        "detail": "cue after ex-0003 dropped: density cap (1 per 400 words)",
+        "location": "ex-0003"
+      },
+      {
+        "code": "W005",
+        "detail": "cue after ex-0005 dropped: density cap (1 per 400 words)",
+        "location": "ex-0005"
+      }
+    ],
+    "duplicate_sections_merged": 0,
+    "missing_sections_renumbered": 0
+  },
+  "lineage": {
+    "raw_extracted_file": "job-20261201-2pb2ej.raw-extracted.json",
+    "raw_extracted_sha256": "05506368183752b4d6eda7bc2e164f0e3ca83f3f12c7dcda71f6621548394d97",
+    "source_manifest_sha256": "457a8f1f6f6c4b47211c39343d67180f9383a8816b46287c7876b90b62babb11",
+    "dataset_hash": "9ae1f244902f4fa8a1119f17563d719c67ce5aa60f4fd67f659faa1c62e03ce4",
+    "theme_pack_id": "theme-e2e-specimen",
+    "theme_pack_version": "1.0.0"
+  }
+}

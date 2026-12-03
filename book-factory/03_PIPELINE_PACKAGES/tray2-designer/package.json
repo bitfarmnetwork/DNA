@@ -1,0 +1,25 @@
+{
+  "name": "@book-factory/tray2-designer",
+  "version": "1.0.0",
+  "description": "AGENT_03 - Book Designer & HTML/CSS Architect. Composes validated-book + Theme Pack into a self-contained Paged Media HTML/CSS bundle for full-colour and ink-saving editions across A4/A5/Letter/Custom trims.",
+  "type": "module",
+  "main": "src/index.mjs",
+  "bin": {
+    "tray2-designer": "bin/tray2-designer.mjs"
+  },
+  "exports": {
+    ".": "./src/index.mjs",
+    "./*": "./src/*"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test --test-concurrency=1 'test/*.test.mjs'"
+  },
+  "dependencies": {
+    "@book-factory/bus-protocol": "file:../tray3-orchestrator/lib/bus-protocol",
+    "css-tree": "3.1.0",
+    "pngjs": "7.0.0"
+  }
+}

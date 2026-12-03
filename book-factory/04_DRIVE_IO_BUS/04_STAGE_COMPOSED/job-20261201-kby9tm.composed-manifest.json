@@ -1,0 +1,131 @@
+{
+  "composed_manifest_version": "1.0.0",
+  "job_id": "job-20261201-kby9tm",
+  "produced_by": "AGENT_03",
+  "engine": {
+    "name": "bf-reference-designer (TEST DOUBLE)",
+    "version": "reference-workers@1.0.0"
+  },
+  "produced_at": "2026-12-01T22:22:00Z",
+  "theme": {
+    "theme_pack_id": "theme-e2e-specimen",
+    "version": "1.0.0",
+    "theme_hash": "67f010a664592338613c3f76462749b40acfef4752df4db796f14d066775781a",
+    "folder": "03_PIPELINE_PACKAGES/tray3-orchestrator/test/fixtures/theme-packs/theme-e2e-specimen"
+  },
+  "theme_hash": "67f010a664592338613c3f76462749b40acfef4752df4db796f14d066775781a",
+  "files": [
+    {
+      "path": "assets/characters/celebrating-outline.svg",
+      "sha256": "b1ecbfe054aa590e0104fd2ea1faad646f35b18e2184981c9e5c894ce85ffc56",
+      "bytes": 901
+    },
+    {
+      "path": "assets/characters/celebrating.svg",
+      "sha256": "16ef9c534171352b7e24d1ad5be46ab1074658676a74df5d72389383a0bb63b8",
+      "bytes": 838
+    },
+    {
+      "path": "assets/figures/Grade3_Fractions_Workbook-fraction-bars.png",
+      "sha256": "363d2a26791da79c73b4c76e69b25fc2ab0b2c471dc975a5137d49688c1d7983",
+      "bytes": 10423
+    },
+    {
+      "path": "assets/fonts/Inter-400.woff2",
+      "sha256": "8909904ab6c872eb994093482a88a28eca2cd95912d7b6fecd72103b0dc07edc",
+      "bytes": 23664
+    },
+    {
+      "path": "assets/fonts/Inter-700.woff2",
+      "sha256": "6f56409fd3d64bb85f7d070bce20749db2d66b6d63cec586cc22d1c761be2491",
+      "bytes": 24356
+    },
+    {
+      "path": "assets/fonts/JetBrainsMono-400.woff2",
+      "sha256": "14425ba9c695763c1547f48a206b7aa60350a33ae23de09f0407877f3fcd89eb",
+      "bytes": 21168
+    },
+    {
+      "path": "assets/fonts/SourceSerif4-400.woff2",
+      "sha256": "02194deb92d3975dd30e11a3824a1f1db32b48c93654e60560cb81ce8e7b5f95",
+      "bytes": 20088
+    },
+    {
+      "path": "assets/fonts/SourceSerif4-700.woff2",
+      "sha256": "7691c51bc286a9014db0048277d2c3f2ad0a90b533dc8adfb16cb22a95390d39",
+      "bytes": 21716
+    },
+    {
+      "path": "book.html",
+      "sha256": "5ad6c630b3f14b6b1f2ce61e1dab9f0b7312d04987491f59f68ca7826007fe40",
+      "bytes": 28421
+    },
+    {
+      "path": "editions/full-colour.css",
+      "sha256": "5be5f75e02d87459498d9e81c5af5913a469215e5e2a9f2fe76addf1add11737",
+      "bytes": 985
+    },
+    {
+      "path": "editions/ink-saving.css",
+      "sha256": "c7f63f8c3498beea41df359136977bcc4b6dc781ba47adfaef984ffae690ad59",
+      "bytes": 1961
+    },
+    {
+      "path": "paged.css",
+      "sha256": "2744e8aff91d3f657fd335b50e03bcb586e515d507c0e8b4d2b13aa77b3d146e",
+      "bytes": 5643
+    }
+  ],
+  "composed_hash": "fb70166e96b2f26fac8f08dfea0b8238545493bc40aec0523b649fc95d1d3b4b",
+  "composed_hash_formula": "sha256(\"\\n\".join(sorted(f\"{path}:{sha256}\")))",
+  "estimated_page_count": {
+    "full-colour": 16,
+    "ink-saving": 16
+  },
+  "geometry": {
+    "trim_mm": {
+      "width": 210,
+      "height": 297
+    },
+    "margins_mm": {
+      "inner": 20,
+      "outer": 15,
+      "top": 25.2,
+      "bottom": 25.2
+    },
+    "margin_profile": "generous",
+    "bleed_mm": 3,
+    "crop_marks": false,
+    "duplex": true
+  },
+  "typography": {
+    "base_font_size_pt": 12,
+    "line_height": 1.55,
+    "paragraph_spacing_em": 0.8,
+    "heading_scale": 1.6,
+    "font_scale": 1
+  },
+  "layout_overrides": {},
+  "remediation_attempt": null,
+  "template_patches": [
+    "T-01",
+    "T-02",
+    "T-03",
+    "T-04",
+    "T-06",
+    "T-07",
+    "T-08",
+    "T-09",
+    "T-10"
+  ],
+  "warnings": [],
+  "coverage": {
+    "validated_blocks": 39
+  },
+  "engine_hints": {
+    "renderer": "paged.js",
+    "edition_switch": "html[data-edition]",
+    "bleed_mm": 3,
+    "crop_marks": false
+  }
+}

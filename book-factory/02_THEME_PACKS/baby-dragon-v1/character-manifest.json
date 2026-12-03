@@ -1,0 +1,179 @@
+{
+  "manifest_version": "1.0.1",
+  "theme_id": "theme-baby-dragon-v1",
+  "synced_with": {
+    "schema": "https://book-factory.local/schemas/theme-pack.schema.json#/$defs/character_manifest_sheet"
+  },
+  "cue_definitions": [
+    {
+      "cue": "happy",
+      "meaning": "Friendly waving greeting expression.",
+      "usage": "Positive reinforcement, section openers, welcoming study prompts.",
+      "mandatory": true
+    },
+    {
+      "cue": "thinking",
+      "meaning": "Pondering pose with crystal thought bubble.",
+      "usage": "Concept introductions, reasoning challenges, reflection prompts.",
+      "mandatory": true
+    },
+    {
+      "cue": "celebrating",
+      "meaning": "Joyful leaping cheer with star sparkles.",
+      "usage": "Chapter completion, milestone celebrations, mastery checkpoints.",
+      "mandatory": true
+    },
+    {
+      "cue": "explaining",
+      "meaning": "Attentive open-book reading and guiding pose.",
+      "usage": "Worked examples, guided explanations, study tips.",
+      "mandatory": true
+    },
+    {
+      "cue": "warning",
+      "meaning": "Focused writing and careful study-note pose.",
+      "usage": "Common-mistake alerts, precision reminders, key exam cautions.",
+      "mandatory": true
+    },
+    {
+      "cue": "badge_star",
+      "meaning": "Crystal discovery and exploration emblem pose.",
+      "usage": "Achievement badges, bonus discovery challenges, answer-key closers.",
+      "mandatory": true
+    }
+  ],
+  "asset_requirements": {
+    "preferred_format": "png",
+    "svg_rules": {
+      "view_box_required": true,
+      "max_file_bytes": 150000,
+      "no_raster_embeds": true
+    },
+    "png_rules": {
+      "canvas_px": 512,
+      "background": "transparent"
+    },
+    "outline_rules": {
+      "suffix": "lineart/",
+      "required_for_ink_saving": true,
+      "stroke_pt": 0.75
+    },
+    "naming_convention": "characters/colour/{cue}.png | characters/lineart/{cue}.png"
+  },
+  "cue_assets": {
+    "happy": {
+      "primary": "characters/colour/happy.png",
+      "ink_saving_variant": "characters/lineart/happy.png",
+      "raster_fallback": "characters/colour/happy.png",
+      "width_px": 512,
+      "height_px": 512,
+      "bounding_box": {
+        "x": 40,
+        "y": 32,
+        "width": 432,
+        "height": 448
+      },
+      "sha256": "a3a36ef0670d07a238ac9fa812eacbfa2c59c007556b2f973ce2c1e1e92a59a5",
+      "ink_saving_sha256": "f997fe7bf0fb851f4c704ae6292a3138eab088e9fd6fd8db06e9b71b3a6120b5",
+      "status": "READY",
+      "license": "Book Factory Proprietary Mascot Pack (GOV-AMEND-002)",
+      "source": "Baby Dragon 6-pose mascot sheet (1152x864 RGB, GOV-AMEND-002 Phase 2 ingestion) — pose 'waving' -> cue 'happy'"
+    },
+    "thinking": {
+      "primary": "characters/colour/thinking.png",
+      "ink_saving_variant": "characters/lineart/thinking.png",
+      "raster_fallback": "characters/colour/thinking.png",
+      "width_px": 512,
+      "height_px": 512,
+      "bounding_box": {
+        "x": 56,
+        "y": 32,
+        "width": 400,
+        "height": 448
+      },
+      "sha256": "e0da93093e47f884c7735fce908aa274cacc7dc64ccbb7ab7832b9c092f42437",
+      "ink_saving_sha256": "74a5f7a0db1db2c97b89d529ba9ccd9ae5cd18657823641d8f8dbbea480dc2c2",
+      "status": "READY",
+      "license": "Book Factory Proprietary Mascot Pack (GOV-AMEND-002)",
+      "source": "Baby Dragon 6-pose mascot sheet (1152x864 RGB, GOV-AMEND-002 Phase 2 ingestion) — pose 'thinking' -> cue 'thinking'"
+    },
+    "celebrating": {
+      "primary": "characters/colour/celebrating.png",
+      "ink_saving_variant": "characters/lineart/celebrating.png",
+      "raster_fallback": "characters/colour/celebrating.png",
+      "width_px": 512,
+      "height_px": 512,
+      "bounding_box": {
+        "x": 51,
+        "y": 32,
+        "width": 409,
+        "height": 448
+      },
+      "sha256": "b55538ab8186e80087e8fe68f9af3a1b14057f67fc8af9834156dbd43e9b6afa",
+      "ink_saving_sha256": "2f702ca42448b0869880e3786a2b71784aca6cc308e17bfc41a2e62bc401e59f",
+      "status": "READY",
+      "license": "Book Factory Proprietary Mascot Pack (GOV-AMEND-002)",
+      "source": "Baby Dragon 6-pose mascot sheet (1152x864 RGB, GOV-AMEND-002 Phase 2 ingestion) — pose 'celebrating' -> cue 'celebrating'"
+    },
+    "explaining": {
+      "primary": "characters/colour/explaining.png",
+      "ink_saving_variant": "characters/lineart/explaining.png",
+      "raster_fallback": "characters/colour/explaining.png",
+      "width_px": 512,
+      "height_px": 512,
+      "bounding_box": {
+        "x": 32,
+        "y": 42,
+        "width": 448,
+        "height": 429
+      },
+      "sha256": "33501773363c9abc9eadba6cff538528985bbc269279c643cadda1bc8f7e1ef1",
+      "ink_saving_sha256": "8018e8d6396c2605ac7c4ea0537de9c0401fcef85a81766b77482bb5be96a4a4",
+      "status": "READY",
+      "license": "Book Factory Proprietary Mascot Pack (GOV-AMEND-002)",
+      "source": "Baby Dragon 6-pose mascot sheet (1152x864 RGB, GOV-AMEND-002 Phase 2 ingestion) — pose 'reading' -> cue 'explaining'"
+    },
+    "warning": {
+      "primary": "characters/colour/warning.png",
+      "ink_saving_variant": "characters/lineart/warning.png",
+      "raster_fallback": "characters/colour/warning.png",
+      "width_px": 512,
+      "height_px": 512,
+      "bounding_box": {
+        "x": 32,
+        "y": 52,
+        "width": 448,
+        "height": 409
+      },
+      "sha256": "8968e7c766a5351decc4956415f2f59b0d8c1a90a4c791c493f4c92195f04feb",
+      "ink_saving_sha256": "96b34f18d634056acbe8fc2cd160472003676c04d2a5fdf7f727f0482843a278",
+      "status": "READY",
+      "license": "Book Factory Proprietary Mascot Pack (GOV-AMEND-002)",
+      "source": "Baby Dragon 6-pose mascot sheet (1152x864 RGB, GOV-AMEND-002 Phase 2 ingestion) — pose 'writing' -> cue 'warning'"
+    },
+    "badge_star": {
+      "primary": "characters/colour/badge_star.png",
+      "ink_saving_variant": "characters/lineart/badge_star.png",
+      "raster_fallback": "characters/colour/badge_star.png",
+      "width_px": 512,
+      "height_px": 512,
+      "bounding_box": {
+        "x": 32,
+        "y": 63,
+        "width": 448,
+        "height": 385
+      },
+      "sha256": "3698321b94a43fca713eaa56ed6030693791ddedbb9f41c0dda197d062d728e6",
+      "ink_saving_sha256": "50ff80b2b91c5de27e187e3677acfb93650fe50b163f374bdfb593a2056d5e23",
+      "status": "READY",
+      "license": "Book Factory Proprietary Mascot Pack (GOV-AMEND-002)",
+      "source": "Baby Dragon 6-pose mascot sheet (1152x864 RGB, GOV-AMEND-002 Phase 2 ingestion) — pose 'exploring' -> cue 'badge_star'"
+    }
+  },
+  "integrity_rules": [
+    "Every cue MUST resolve to a READY 512x512 transparent PNG asset in characters/colour/{cue}.png and a pure-grayscale (R=G=B) 512x512 transparent line-art variant in characters/lineart/{cue}.png.",
+    "Both sha256 (primary colour PNG) and ink_saving_sha256 (lineart PNG) MUST match on-disk file bytes prior to composition.",
+    "Bounding box coordinates MUST match between theme.json character_library and character-manifest.json cue_assets so full-colour and ink-saving editions maintain identical pagination.",
+    "At <= 25 mm print width, 512x512 PNG assets exceed 500 effective DPI (>= 300 DPI QAC-003 print threshold)."
+  ]
+}
