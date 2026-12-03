@@ -150,11 +150,58 @@
   ],
   "pendingPlaceholders": {},
   "phase3": {
-    "directive": "SYSTEM DIRECTIVE: MASTER AGENT — PHASE 3 FULL INGESTION",
+    "directive": "SYSTEM DIRECTIVE: MASTER AGENT \u2014 PHASE 3 FULL INGESTION",
     "updated_at": "2026-12-03T12:23:27.737Z",
     "drive_root": "1Ck60KiBphFIUYijXvnI5SdvVycKxDXlK",
     "batch_size": 15,
-    "folders": {},
+    "folders": {
+      "02_THEME_PACKS/mechanical-bee-v1": "1Q0Eg5JhDn0z4Nt28oL5OZEuNEoqzTJaR",
+      "02_THEME_PACKS/windup-monkey-v1": "1P839LvZMQ5rCGJaly1UKnTzBQzVZATzK",
+      "02_THEME_PACKS/diving-otter-v1": "1dIblxRZo90dp3CMuW8hsb1NpjgUR0Ex2",
+      "02_THEME_PACKS/sheep-inventor-v1": "1FVApZ5ufLbIw9ZqwnoLfXsmC_KDnjGeF",
+      "02_THEME_PACKS/shroom-scholar-v1": "1cyEiZVMKj-D8l3qCC3md7gFlzaM1UrFa",
+      "02_THEME_PACKS/squirrel-aviator-v1": "1Dob4rRfiUXDbot46zYrJW-2XfwP8KX8_",
+      "02_ARTWORK_BANK": "1hQaxvoKJgNqVped5aRNIihW627VKGOGS",
+      "02_THEME_PACKS/mechanical-bee-v1/characters": "12PHHiyR1nxJ0xbcK0cFVzp-CSb3O87VX",
+      "02_THEME_PACKS/mechanical-bee-v1/editions": "12HJ6azCQnTJzDWpsgJGcGMhXmRRZv-0z",
+      "02_THEME_PACKS/mechanical-bee-v1/layouts": "1MJN73B_mevJ3y0RYEOV4z66OFggTVJUK",
+      "02_THEME_PACKS/mechanical-bee-v1/fonts": "1Sw_g-95LpCQPxAH1Eqb5w_E4EFt6vLyr",
+      "02_THEME_PACKS/windup-monkey-v1/characters": "13n0rMlbKV9O_kUVCwjGqDRcA4LVkUTQ4",
+      "02_THEME_PACKS/windup-monkey-v1/editions": "1ls0exnhUnqg9pQiAdrqe9wJXc7dy7kRo",
+      "02_THEME_PACKS/windup-monkey-v1/layouts": "1qZidsjscsGLyUDS7WZ2CmccdDYrc0k6i",
+      "02_THEME_PACKS/windup-monkey-v1/fonts": "10cYEwwLZnHCjqguxHF4ii1nvjChvm3Vg",
+      "02_THEME_PACKS/diving-otter-v1/editions": "1vTN8dWIGCA8sgHu9qOke4olU-lqGuQiG",
+      "02_THEME_PACKS/diving-otter-v1/layouts": "1pAXhYr-qhxli0PiFgVh9DObHgmwQ1t-S",
+      "02_THEME_PACKS/diving-otter-v1/fonts": "1p1XXWq6K7Kbarvpi50iFzBps9b13xy0n",
+      "02_ARTWORK_BANK/A_MASTER_ELEMENT_PACK": "1Zlpb9wWAMI4mfw76kxu8SgBX9oVZ73Au",
+      "02_ARTWORK_BANK/B_MASTER_COVER_SPECIMENS": "1DQgzG70pYrqwiwbuB2AXnSYhuTV88p9R",
+      "02_ARTWORK_BANK/C_MASCOT_MASTER_SHEETS": "1XMEsUlLq1KreVJLOT4Rktm9_qeybs33r",
+      "02_THEME_PACKS/sheep-inventor-v1/characters": "1bIwLsLJTlb5SyJZRRfqqEt9JcE2cxykq",
+      "02_THEME_PACKS/sheep-inventor-v1/editions": "1m0qYzXyAuDyJKMkNNHIK3CBTspXI1EHY",
+      "02_THEME_PACKS/sheep-inventor-v1/layouts": "1iRTYLdNN1r0mOmsvM-EkfQ2x3H3W6wtg",
+      "02_THEME_PACKS/sheep-inventor-v1/fonts": "1L9j4t7U47YjQiaawF_F_DCUGY8SVK2Tx",
+      "02_THEME_PACKS/shroom-scholar-v1/characters": "1rU6L1P8EkYFj2lKHGiwvLNZNTkOaAiLc",
+      "02_THEME_PACKS/shroom-scholar-v1/editions": "11OpgKJs3yXZqoQvKewNDNORMyoAxNTha",
+      "02_THEME_PACKS/shroom-scholar-v1/layouts": "1RGQy2D50fQxnutdVZ1PwWoKK2F1sEdPz",
+      "02_THEME_PACKS/shroom-scholar-v1/fonts": "1b9WQA8p6VUaI6I7_Jb7UwxW_jrbE_OnP",
+      "02_THEME_PACKS/squirrel-aviator-v1/characters": "1yiBQrut-9_evRmsJj4rGD_011C-Uj51j",
+      "02_THEME_PACKS/squirrel-aviator-v1/editions": "1JGXZV6kQM92wNtvKeF1j_gAHv54w7Ms-",
+      "02_THEME_PACKS/squirrel-aviator-v1/layouts": "19YXs2YzuCjR2_2FJPqT6aCq5chOJSVqb",
+      "02_THEME_PACKS/squirrel-aviator-v1/fonts": "1a4pnPOT4ZfOFnnby1UVPaLhIbhVzVjH1",
+      "02_THEME_PACKS/mechanical-bee-v1/characters/colour": "1iGjGoiUxZgo2cAbe6PeOlGs5WzpKvPMT",
+      "02_THEME_PACKS/mechanical-bee-v1/characters/lineart": "1_HaW-PRRUxpsBwI0yvMlFHBDBbjWiWk4",
+      "02_THEME_PACKS/windup-monkey-v1/characters/colour": "1esQVywS9oe1jsx7ukbRCxnkM2d7PYt9h",
+      "02_THEME_PACKS/windup-monkey-v1/characters/lineart": "1zAcEyE40q8Hx--k1EiybxVP0iu5l6YYA",
+      "02_ARTWORK_BANK/A_MASTER_ELEMENT_PACK/03_math_objects": "1_N4SZBFePBIAtaH-riUtj4p-ehywUlFs",
+      "02_ARTWORK_BANK/A_MASTER_ELEMENT_PACK/05_level_badges": "1Iir8DBObemfYI4GfZKe5HczFguY7Wriv",
+      "02_ARTWORK_BANK/A_MASTER_ELEMENT_PACK/06_decorative_frames": "1zpWrWEAcYB8uwAqKSVIrBzLhbycaT-GI",
+      "02_THEME_PACKS/sheep-inventor-v1/characters/colour": "1nHs8sI-7P1uPCxTX-kUZ91b5ahWpjoxT",
+      "02_THEME_PACKS/sheep-inventor-v1/characters/lineart": "1Z6IgpnrdfK91hOec0XX-3jNdpOdSsJ_s",
+      "02_THEME_PACKS/shroom-scholar-v1/characters/colour": "1rM-DwjtsL2RhlMH-dkafPOsvhGKPOAK-",
+      "02_THEME_PACKS/shroom-scholar-v1/characters/lineart": "1VHuFlq660XKPtYdb-XWwmLmhlw_opaei",
+      "02_THEME_PACKS/squirrel-aviator-v1/characters/colour": "1g4OsiYI0P8aK_m0S5fAP7VqExN1jkJYz",
+      "02_THEME_PACKS/squirrel-aviator-v1/characters/lineart": "1lKJSmKQSfZ8gN1ltDD52vjYOskul2khT"
+    },
     "packs": {
       "mechanical-bee-v1": {
         "theme_hash": "0dd02f07e5f404f567c4decbe20df112e3aca67dff2c3b6b27c9f19a542657f2",
@@ -299,7 +346,10 @@
         "bytes": 23664,
         "md5": "da03732a27e16543f09d6a6a62b0cdd4",
         "source_id": "1HOQAjCQr2JfNVM9dbAE0HP21X6i8IDsZ",
-        "status": "pending"
+        "status": "done",
+        "drive_id": "1OcIKGEtH7PePbr1afmfj8Chm_DCkgB_K",
+        "drive_md5": "da03732a27e16543f09d6a6a62b0cdd4",
+        "verified_at": "2026-12-03T12:28:18Z"
       },
       {
         "rel": "02_THEME_PACKS/mechanical-bee-v1/fonts/Inter-700.woff2",
@@ -307,7 +357,10 @@
         "bytes": 24356,
         "md5": "8ca0a51552960933d0fd52c19175cbe9",
         "source_id": "1VFCNltGr_0H8DGnKXsSay7JkFFmvJdwi",
-        "status": "pending"
+        "status": "done",
+        "drive_id": "1xn2JUM0sOMtf2eQy1m_KcwZXAE36E5IJ",
+        "drive_md5": "8ca0a51552960933d0fd52c19175cbe9",
+        "verified_at": "2026-12-03T12:28:18Z"
       },
       {
         "rel": "02_THEME_PACKS/mechanical-bee-v1/fonts/JetBrainsMono-400.woff2",
@@ -315,7 +368,10 @@
         "bytes": 21168,
         "md5": "caf0dfde4e448468f09b7bed230206a4",
         "source_id": "11ztpygwmbNzUQLfx9OSjfpL1LcySGoYg",
-        "status": "pending"
+        "status": "done",
+        "drive_id": "11fRr23BPtkmGDRLw8HSxSkkv-6W9Z9zT",
+        "drive_md5": "caf0dfde4e448468f09b7bed230206a4",
+        "verified_at": "2026-12-03T12:28:18Z"
       },
       {
         "rel": "02_THEME_PACKS/mechanical-bee-v1/fonts/SourceSerif4-400.woff2",
@@ -323,7 +379,10 @@
         "bytes": 20088,
         "md5": "95bbd98f2b3cca6506dc39a6d8ee6359",
         "source_id": "1eVM8HvIWsvzh4LRH5XgBGsyBGlMaJwNZ",
-        "status": "pending"
+        "status": "done",
+        "drive_id": "1Sdhqw3EwhCfwoRixN-K5FboRMdzszUzT",
+        "drive_md5": "95bbd98f2b3cca6506dc39a6d8ee6359",
+        "verified_at": "2026-12-03T12:28:18Z"
       },
       {
         "rel": "02_THEME_PACKS/mechanical-bee-v1/fonts/SourceSerif4-700.woff2",
@@ -331,7 +390,10 @@
         "bytes": 21716,
         "md5": "45959eeff97fa14268451db490d5d187",
         "source_id": "14KbgMA5KRPOVpNia3z2K2ij7q2UFJT0k",
-        "status": "pending"
+        "status": "done",
+        "drive_id": "1TkwqYK8LthOkrFgmDXgdm-B3DWDvUf-y",
+        "drive_md5": "45959eeff97fa14268451db490d5d187",
+        "verified_at": "2026-12-03T12:28:18Z"
       },
       {
         "rel": "02_THEME_PACKS/mechanical-bee-v1/layouts/cover.json",
@@ -339,7 +401,10 @@
         "bytes": 497,
         "md5": "c7e5e39cb27fdb42c07eb7eacb025b93",
         "source_id": "1EDBIgsK3uwPWNLBxYys1TRQEmcXBGJ5y",
-        "status": "pending"
+        "status": "done",
+        "drive_id": "1j7LCHS0t0gs_Xwk93W_AFs0BKtou2C-W",
+        "drive_md5": "c7e5e39cb27fdb42c07eb7eacb025b93",
+        "verified_at": "2026-12-03T12:28:18Z"
       },
       {
         "rel": "02_THEME_PACKS/mechanical-bee-v1/layouts/editorial-v1.1.css",
@@ -348,7 +413,10 @@
         "md5": "d708f9adb4633518140f80e25554a0ec",
         "source_id": "1jo74tcUrB2Aax7p1Tx5ktbX8CTr0MebM",
         "local": "drive-only",
-        "status": "pending"
+        "status": "done",
+        "drive_id": "1vOguRVY2xl98L7CgtKKaMXOH_3hiCVis",
+        "drive_md5": "d708f9adb4633518140f80e25554a0ec",
+        "verified_at": "2026-12-03T12:28:18Z"
       },
       {
         "rel": "02_THEME_PACKS/mechanical-bee-v1/layouts/inherited-from-template.json",
@@ -363,7 +431,10 @@
         "bytes": 3018,
         "md5": "53ae280f8a560d52f84f80436f68a8ba",
         "source_id": "1Kf7Sk8XjrNnlkELeGGNmLyFIV1k75Wsv",
-        "status": "pending"
+        "status": "done",
+        "drive_id": "1-yTB7ItJiKTazus6fs3fX1vzN6oQeYGp",
+        "drive_md5": "53ae280f8a560d52f84f80436f68a8ba",
+        "verified_at": "2026-12-03T12:28:18Z"
       },
       {
         "rel": "02_THEME_PACKS/mechanical-bee-v1/layouts/paged.css",
@@ -372,7 +443,10 @@
         "md5": "f8b4d922cb543b8a97ba4f4c20fbb457",
         "source_id": "16OGd6fQD4zewye_sxi7OaRRTo1LBiFAs",
         "local": "drive-only",
-        "status": "pending"
+        "status": "done",
+        "drive_id": "10FJfg8qcmiIQi7iZJ3Y6TIVc0ALqXfPP",
+        "drive_md5": "f8b4d922cb543b8a97ba4f4c20fbb457",
+        "verified_at": "2026-12-03T12:28:18Z"
       },
       {
         "rel": "02_THEME_PACKS/mechanical-bee-v1/layouts/README.md",
@@ -380,7 +454,10 @@
         "bytes": 6067,
         "md5": "4c739505c4d5b40fd61a65603625f928",
         "source_id": "1akihHH3Iu_KSys2FTys03ruZCY0e0Pj0",
-        "status": "pending"
+        "status": "done",
+        "drive_id": "1lQko9W20_J40V62M918U2Q3puzJWpYpY",
+        "drive_md5": "4c739505c4d5b40fd61a65603625f928",
+        "verified_at": "2026-12-03T12:28:18Z"
       },
       {
         "rel": "02_THEME_PACKS/mechanical-bee-v1/LICENSES.md",
@@ -521,7 +598,10 @@
         "bytes": 23664,
         "md5": "da03732a27e16543f09d6a6a62b0cdd4",
         "source_id": "1HOQAjCQr2JfNVM9dbAE0HP21X6i8IDsZ",
-        "status": "pending"
+        "status": "done",
+        "drive_id": "1nFpU-LDqsAt0i4XSk2juRJGOZ4IeuRBn",
+        "drive_md5": "da03732a27e16543f09d6a6a62b0cdd4",
+        "verified_at": "2026-12-03T12:29:28Z"
       },
       {
         "rel": "02_THEME_PACKS/windup-monkey-v1/fonts/Inter-700.woff2",
@@ -529,7 +609,10 @@
         "bytes": 24356,
         "md5": "8ca0a51552960933d0fd52c19175cbe9",
         "source_id": "1VFCNltGr_0H8DGnKXsSay7JkFFmvJdwi",
-        "status": "pending"
+        "status": "done",
+        "drive_id": "1qzODclNDbgYHeapqsUor6yXv96hqZ9FJ",
+        "drive_md5": "8ca0a51552960933d0fd52c19175cbe9",
+        "verified_at": "2026-12-03T12:29:28Z"
       },
       {
         "rel": "02_THEME_PACKS/windup-monkey-v1/fonts/JetBrainsMono-400.woff2",
@@ -537,7 +620,10 @@
         "bytes": 21168,
         "md5": "caf0dfde4e448468f09b7bed230206a4",
         "source_id": "11ztpygwmbNzUQLfx9OSjfpL1LcySGoYg",
-        "status": "pending"
+        "status": "done",
+        "drive_id": "1mmg3WnysMeD1vTccSNNBMWkBGa5U5Iaw",
+        "drive_md5": "caf0dfde4e448468f09b7bed230206a4",
+        "verified_at": "2026-12-03T12:29:28Z"
       },
       {
         "rel": "02_THEME_PACKS/windup-monkey-v1/fonts/SourceSerif4-400.woff2",
@@ -545,7 +631,10 @@
         "bytes": 20088,
         "md5": "95bbd98f2b3cca6506dc39a6d8ee6359",
         "source_id": "1eVM8HvIWsvzh4LRH5XgBGsyBGlMaJwNZ",
-        "status": "pending"
+        "status": "done",
+        "drive_id": "1-AB7CNbS73PbBh8T8STchLX-364eNt5U",
+        "drive_md5": "95bbd98f2b3cca6506dc39a6d8ee6359",
+        "verified_at": "2026-12-03T12:29:28Z"
       },
       {
         "rel": "02_THEME_PACKS/windup-monkey-v1/fonts/SourceSerif4-700.woff2",
@@ -553,7 +642,10 @@
         "bytes": 21716,
         "md5": "45959eeff97fa14268451db490d5d187",
         "source_id": "14KbgMA5KRPOVpNia3z2K2ij7q2UFJT0k",
-        "status": "pending"
+        "status": "done",
+        "drive_id": "1UBlzKPanTeWzm46KcwLwQS70yB2wqjEP",
+        "drive_md5": "45959eeff97fa14268451db490d5d187",
+        "verified_at": "2026-12-03T12:29:28Z"
       },
       {
         "rel": "02_THEME_PACKS/windup-monkey-v1/layouts/cover.json",
@@ -561,7 +653,10 @@
         "bytes": 497,
         "md5": "c7e5e39cb27fdb42c07eb7eacb025b93",
         "source_id": "1EDBIgsK3uwPWNLBxYys1TRQEmcXBGJ5y",
-        "status": "pending"
+        "status": "done",
+        "drive_id": "12Q_SN5IzEJjtzFox-bpDMRPsmHer4u_6",
+        "drive_md5": "c7e5e39cb27fdb42c07eb7eacb025b93",
+        "verified_at": "2026-12-03T12:29:28Z"
       },
       {
         "rel": "02_THEME_PACKS/windup-monkey-v1/layouts/editorial-v1.1.css",
@@ -570,7 +665,10 @@
         "md5": "d708f9adb4633518140f80e25554a0ec",
         "source_id": "1jo74tcUrB2Aax7p1Tx5ktbX8CTr0MebM",
         "local": "drive-only",
-        "status": "pending"
+        "status": "done",
+        "drive_id": "1Nr615inCtrqxRpA0bVXunIrerQCCdGez",
+        "drive_md5": "d708f9adb4633518140f80e25554a0ec",
+        "verified_at": "2026-12-03T12:29:28Z"
       },
       {
         "rel": "02_THEME_PACKS/windup-monkey-v1/layouts/inherited-from-template.json",
@@ -585,7 +683,10 @@
         "bytes": 3018,
         "md5": "53ae280f8a560d52f84f80436f68a8ba",
         "source_id": "1Kf7Sk8XjrNnlkELeGGNmLyFIV1k75Wsv",
-        "status": "pending"
+        "status": "done",
+        "drive_id": "1CM1jcd0KNHPja2ylLCc-QVtsnidCnRI0",
+        "drive_md5": "53ae280f8a560d52f84f80436f68a8ba",
+        "verified_at": "2026-12-03T12:29:28Z"
       },
       {
         "rel": "02_THEME_PACKS/windup-monkey-v1/layouts/paged.css",
@@ -594,7 +695,10 @@
         "md5": "f8b4d922cb543b8a97ba4f4c20fbb457",
         "source_id": "16OGd6fQD4zewye_sxi7OaRRTo1LBiFAs",
         "local": "drive-only",
-        "status": "pending"
+        "status": "done",
+        "drive_id": "1emSJGx1tBY6fVVU7uJsjMDSlIXpppQqF",
+        "drive_md5": "f8b4d922cb543b8a97ba4f4c20fbb457",
+        "verified_at": "2026-12-03T12:29:28Z"
       },
       {
         "rel": "02_THEME_PACKS/windup-monkey-v1/layouts/README.md",
@@ -602,7 +706,10 @@
         "bytes": 6067,
         "md5": "4c739505c4d5b40fd61a65603625f928",
         "source_id": "1akihHH3Iu_KSys2FTys03ruZCY0e0Pj0",
-        "status": "pending"
+        "status": "done",
+        "drive_id": "1Efl4n1v5AlWYqaQpYWWDpxmxxz4vgBe-",
+        "drive_md5": "4c739505c4d5b40fd61a65603625f928",
+        "verified_at": "2026-12-03T12:29:28Z"
       },
       {
         "rel": "02_THEME_PACKS/windup-monkey-v1/LICENSES.md",
@@ -659,7 +766,10 @@
         "bytes": 23664,
         "md5": "da03732a27e16543f09d6a6a62b0cdd4",
         "source_id": "1HOQAjCQr2JfNVM9dbAE0HP21X6i8IDsZ",
-        "status": "pending"
+        "status": "done",
+        "drive_id": "1utiTDwVVULYFLgG0h5YpVR7jYSZE1FQR",
+        "drive_md5": "da03732a27e16543f09d6a6a62b0cdd4",
+        "verified_at": "2026-12-03T12:29:28Z"
       },
       {
         "rel": "02_THEME_PACKS/diving-otter-v1/fonts/Inter-700.woff2",
@@ -667,7 +777,10 @@
         "bytes": 24356,
         "md5": "8ca0a51552960933d0fd52c19175cbe9",
         "source_id": "1VFCNltGr_0H8DGnKXsSay7JkFFmvJdwi",
-        "status": "pending"
+        "status": "done",
+        "drive_id": "1CMGteme_eluPnIPGB4rLaZuXIyVTXYMR",
+        "drive_md5": "8ca0a51552960933d0fd52c19175cbe9",
+        "verified_at": "2026-12-03T12:29:28Z"
       },
       {
         "rel": "02_THEME_PACKS/diving-otter-v1/fonts/JetBrainsMono-400.woff2",
@@ -675,7 +788,10 @@
         "bytes": 21168,
         "md5": "caf0dfde4e448468f09b7bed230206a4",
         "source_id": "11ztpygwmbNzUQLfx9OSjfpL1LcySGoYg",
-        "status": "pending"
+        "status": "done",
+        "drive_id": "197hE_qye94qJDBaO4Iu-_rkIszr5lmjF",
+        "drive_md5": "caf0dfde4e448468f09b7bed230206a4",
+        "verified_at": "2026-12-03T12:29:28Z"
       },
       {
         "rel": "02_THEME_PACKS/diving-otter-v1/fonts/SourceSerif4-400.woff2",
@@ -683,7 +799,10 @@
         "bytes": 20088,
         "md5": "95bbd98f2b3cca6506dc39a6d8ee6359",
         "source_id": "1eVM8HvIWsvzh4LRH5XgBGsyBGlMaJwNZ",
-        "status": "pending"
+        "status": "done",
+        "drive_id": "1NgE92TCnL5Oq3LE5VJRRNncjcT2lxS2f",
+        "drive_md5": "95bbd98f2b3cca6506dc39a6d8ee6359",
+        "verified_at": "2026-12-03T12:29:28Z"
       },
       {
         "rel": "02_THEME_PACKS/diving-otter-v1/fonts/SourceSerif4-700.woff2",
@@ -691,7 +810,10 @@
         "bytes": 21716,
         "md5": "45959eeff97fa14268451db490d5d187",
         "source_id": "14KbgMA5KRPOVpNia3z2K2ij7q2UFJT0k",
-        "status": "pending"
+        "status": "done",
+        "drive_id": "19nUU37Aa2Tm0FwsJNjaugL_zOrknt53C",
+        "drive_md5": "45959eeff97fa14268451db490d5d187",
+        "verified_at": "2026-12-03T12:29:28Z"
       },
       {
         "rel": "02_THEME_PACKS/diving-otter-v1/layouts/cover.json",
@@ -699,7 +821,10 @@
         "bytes": 497,
         "md5": "c7e5e39cb27fdb42c07eb7eacb025b93",
         "source_id": "1EDBIgsK3uwPWNLBxYys1TRQEmcXBGJ5y",
-        "status": "pending"
+        "status": "done",
+        "drive_id": "1zYAnAtBLvy9lxC69agVMzFuhEcPxZdXf",
+        "drive_md5": "c7e5e39cb27fdb42c07eb7eacb025b93",
+        "verified_at": "2026-12-03T12:29:28Z"
       },
       {
         "rel": "02_THEME_PACKS/diving-otter-v1/layouts/editorial-v1.1.css",
@@ -708,7 +833,10 @@
         "md5": "d708f9adb4633518140f80e25554a0ec",
         "source_id": "1jo74tcUrB2Aax7p1Tx5ktbX8CTr0MebM",
         "local": "drive-only",
-        "status": "pending"
+        "status": "done",
+        "drive_id": "1kyzIKCFz3kJMvsmKZv2BdCgdhwiNSv5_",
+        "drive_md5": "d708f9adb4633518140f80e25554a0ec",
+        "verified_at": "2026-12-03T12:29:28Z"
       },
       {
         "rel": "02_THEME_PACKS/diving-otter-v1/layouts/inherited-from-template.json",
@@ -723,7 +851,10 @@
         "bytes": 3018,
         "md5": "53ae280f8a560d52f84f80436f68a8ba",
         "source_id": "1Kf7Sk8XjrNnlkELeGGNmLyFIV1k75Wsv",
-        "status": "pending"
+        "status": "done",
+        "drive_id": "1QMFQ8OXXNZdVH8IU8hrJEMRPtU3arcpk",
+        "drive_md5": "53ae280f8a560d52f84f80436f68a8ba",
+        "verified_at": "2026-12-03T12:29:28Z"
       },
       {
         "rel": "02_THEME_PACKS/diving-otter-v1/layouts/paged.css",
@@ -732,7 +863,10 @@
         "md5": "f8b4d922cb543b8a97ba4f4c20fbb457",
         "source_id": "16OGd6fQD4zewye_sxi7OaRRTo1LBiFAs",
         "local": "drive-only",
-        "status": "pending"
+        "status": "done",
+        "drive_id": "1HLZ8Gvdm0cxWhPdSnAFAs44oPx5CFtEo",
+        "drive_md5": "f8b4d922cb543b8a97ba4f4c20fbb457",
+        "verified_at": "2026-12-03T12:29:28Z"
       },
       {
         "rel": "02_THEME_PACKS/diving-otter-v1/layouts/README.md",
@@ -740,7 +874,10 @@
         "bytes": 6067,
         "md5": "4c739505c4d5b40fd61a65603625f928",
         "source_id": "1akihHH3Iu_KSys2FTys03ruZCY0e0Pj0",
-        "status": "pending"
+        "status": "done",
+        "drive_id": "1JInPRS__S5p4daofJPImFGtuKaVnJOrz",
+        "drive_md5": "4c739505c4d5b40fd61a65603625f928",
+        "verified_at": "2026-12-03T12:29:28Z"
       },
       {
         "rel": "02_THEME_PACKS/diving-otter-v1/LICENSES.md",
@@ -881,7 +1018,10 @@
         "bytes": 23664,
         "md5": "da03732a27e16543f09d6a6a62b0cdd4",
         "source_id": "1HOQAjCQr2JfNVM9dbAE0HP21X6i8IDsZ",
-        "status": "pending"
+        "status": "done",
+        "drive_id": "1u5zUep6WtYI-B-VvGMtn0tJrPSFtqFAA",
+        "drive_md5": "da03732a27e16543f09d6a6a62b0cdd4",
+        "verified_at": "2026-12-03T12:31:08Z"
       },
       {
         "rel": "02_THEME_PACKS/sheep-inventor-v1/fonts/Inter-700.woff2",
@@ -889,7 +1029,10 @@
         "bytes": 24356,
         "md5": "8ca0a51552960933d0fd52c19175cbe9",
         "source_id": "1VFCNltGr_0H8DGnKXsSay7JkFFmvJdwi",
-        "status": "pending"
+        "status": "done",
+        "drive_id": "1onF4KeRDwH5pnzvuJzaS5ywdl6jHvPmh",
+        "drive_md5": "8ca0a51552960933d0fd52c19175cbe9",
+        "verified_at": "2026-12-03T12:31:08Z"
       },
       {
         "rel": "02_THEME_PACKS/sheep-inventor-v1/fonts/JetBrainsMono-400.woff2",
@@ -897,7 +1040,10 @@
         "bytes": 21168,
         "md5": "caf0dfde4e448468f09b7bed230206a4",
         "source_id": "11ztpygwmbNzUQLfx9OSjfpL1LcySGoYg",
-        "status": "pending"
+        "status": "done",
+        "drive_id": "1pUiUP9ei8q7hA0qptEMH8DP0_txSnwza",
+        "drive_md5": "caf0dfde4e448468f09b7bed230206a4",
+        "verified_at": "2026-12-03T12:31:08Z"
       },
       {
         "rel": "02_THEME_PACKS/sheep-inventor-v1/fonts/SourceSerif4-400.woff2",
@@ -905,7 +1051,10 @@
         "bytes": 20088,
         "md5": "95bbd98f2b3cca6506dc39a6d8ee6359",
         "source_id": "1eVM8HvIWsvzh4LRH5XgBGsyBGlMaJwNZ",
-        "status": "pending"
+        "status": "done",
+        "drive_id": "1gdVm7ePgwtnRHBX4YfBG7P-d_VyZ9oG-",
+        "drive_md5": "95bbd98f2b3cca6506dc39a6d8ee6359",
+        "verified_at": "2026-12-03T12:31:08Z"
       },
       {
         "rel": "02_THEME_PACKS/sheep-inventor-v1/fonts/SourceSerif4-700.woff2",
@@ -913,7 +1062,10 @@
         "bytes": 21716,
         "md5": "45959eeff97fa14268451db490d5d187",
         "source_id": "14KbgMA5KRPOVpNia3z2K2ij7q2UFJT0k",
-        "status": "pending"
+        "status": "done",
+        "drive_id": "1DiNcut6YgrdHhPUc0h1cL2M0ajvwGCqg",
+        "drive_md5": "45959eeff97fa14268451db490d5d187",
+        "verified_at": "2026-12-03T12:31:08Z"
       },
       {
         "rel": "02_THEME_PACKS/sheep-inventor-v1/layouts/cover.json",
@@ -921,7 +1073,10 @@
         "bytes": 497,
         "md5": "c7e5e39cb27fdb42c07eb7eacb025b93",
         "source_id": "1EDBIgsK3uwPWNLBxYys1TRQEmcXBGJ5y",
-        "status": "pending"
+        "status": "done",
+        "drive_id": "1JDbAvrMFj8tAljRRp5d5U4C_Mmk6PYwy",
+        "drive_md5": "c7e5e39cb27fdb42c07eb7eacb025b93",
+        "verified_at": "2026-12-03T12:31:08Z"
       },
       {
         "rel": "02_THEME_PACKS/sheep-inventor-v1/layouts/editorial-v1.1.css",
@@ -930,7 +1085,10 @@
         "md5": "d708f9adb4633518140f80e25554a0ec",
         "source_id": "1jo74tcUrB2Aax7p1Tx5ktbX8CTr0MebM",
         "local": "drive-only",
-        "status": "pending"
+        "status": "done",
+        "drive_id": "1Y0pQ38wXgGY3eKiNfuU3IOaVsTzWs0B8",
+        "drive_md5": "d708f9adb4633518140f80e25554a0ec",
+        "verified_at": "2026-12-03T12:31:08Z"
       },
       {
         "rel": "02_THEME_PACKS/sheep-inventor-v1/layouts/inherited-from-template.json",
@@ -945,7 +1103,10 @@
         "bytes": 3018,
         "md5": "53ae280f8a560d52f84f80436f68a8ba",
         "source_id": "1Kf7Sk8XjrNnlkELeGGNmLyFIV1k75Wsv",
-        "status": "pending"
+        "status": "done",
+        "drive_id": "1xc3XvWTXIAHXEWyUOp4Y128idfoS2_um",
+        "drive_md5": "53ae280f8a560d52f84f80436f68a8ba",
+        "verified_at": "2026-12-03T12:31:08Z"
       },
       {
         "rel": "02_THEME_PACKS/sheep-inventor-v1/layouts/paged.css",
@@ -954,7 +1115,10 @@
         "md5": "f8b4d922cb543b8a97ba4f4c20fbb457",
         "source_id": "16OGd6fQD4zewye_sxi7OaRRTo1LBiFAs",
         "local": "drive-only",
-        "status": "pending"
+        "status": "done",
+        "drive_id": "1xmMelI3bg-ywTOfuQDgCKv_aX7F46gJR",
+        "drive_md5": "f8b4d922cb543b8a97ba4f4c20fbb457",
+        "verified_at": "2026-12-03T12:31:08Z"
       },
       {
         "rel": "02_THEME_PACKS/sheep-inventor-v1/layouts/README.md",
@@ -962,7 +1126,10 @@
         "bytes": 6067,
         "md5": "4c739505c4d5b40fd61a65603625f928",
         "source_id": "1akihHH3Iu_KSys2FTys03ruZCY0e0Pj0",
-        "status": "pending"
+        "status": "done",
+        "drive_id": "16nM6zTMdEooTuMP6rusqWyLjK7XcURjv",
+        "drive_md5": "4c739505c4d5b40fd61a65603625f928",
+        "verified_at": "2026-12-03T12:31:08Z"
       },
       {
         "rel": "02_THEME_PACKS/sheep-inventor-v1/LICENSES.md",
@@ -1103,7 +1270,10 @@
         "bytes": 23664,
         "md5": "da03732a27e16543f09d6a6a62b0cdd4",
         "source_id": "1HOQAjCQr2JfNVM9dbAE0HP21X6i8IDsZ",
-        "status": "pending"
+        "status": "done",
+        "drive_id": "1zdNRX24UyIBtbFyIzLsNg3j0E_9AF-5k",
+        "drive_md5": "da03732a27e16543f09d6a6a62b0cdd4",
+        "verified_at": "2026-12-03T12:31:08Z"
       },
       {
         "rel": "02_THEME_PACKS/shroom-scholar-v1/fonts/Inter-700.woff2",
@@ -1111,7 +1281,10 @@
         "bytes": 24356,
         "md5": "8ca0a51552960933d0fd52c19175cbe9",
         "source_id": "1VFCNltGr_0H8DGnKXsSay7JkFFmvJdwi",
-        "status": "pending"
+        "status": "done",
+        "drive_id": "1XURG3Ap-2jOsignsjJkUduL2DueEWmZY",
+        "drive_md5": "8ca0a51552960933d0fd52c19175cbe9",
+        "verified_at": "2026-12-03T12:31:08Z"
       },
       {
         "rel": "02_THEME_PACKS/shroom-scholar-v1/fonts/JetBrainsMono-400.woff2",
@@ -1119,7 +1292,10 @@
         "bytes": 21168,
         "md5": "caf0dfde4e448468f09b7bed230206a4",
         "source_id": "11ztpygwmbNzUQLfx9OSjfpL1LcySGoYg",
-        "status": "pending"
+        "status": "done",
+        "drive_id": "1GAXS1_zeXO0GOvBnG-OgedO4NUzpRvxz",
+        "drive_md5": "caf0dfde4e448468f09b7bed230206a4",
+        "verified_at": "2026-12-03T12:31:08Z"
       },
       {
         "rel": "02_THEME_PACKS/shroom-scholar-v1/fonts/SourceSerif4-400.woff2",
@@ -1127,7 +1303,10 @@
         "bytes": 20088,
         "md5": "95bbd98f2b3cca6506dc39a6d8ee6359",
         "source_id": "1eVM8HvIWsvzh4LRH5XgBGsyBGlMaJwNZ",
-        "status": "pending"
+        "status": "done",
+        "drive_id": "1n7dl8VkvURdHD8P76nsAjYUKI9BryofJ",
+        "drive_md5": "95bbd98f2b3cca6506dc39a6d8ee6359",
+        "verified_at": "2026-12-03T12:31:08Z"
       },
       {
         "rel": "02_THEME_PACKS/shroom-scholar-v1/fonts/SourceSerif4-700.woff2",
@@ -1135,7 +1314,10 @@
         "bytes": 21716,
         "md5": "45959eeff97fa14268451db490d5d187",
         "source_id": "14KbgMA5KRPOVpNia3z2K2ij7q2UFJT0k",
-        "status": "pending"
+        "status": "done",
+        "drive_id": "1_oLfqGuXleJg5Kvr7OZ1b9Dt4T0SXN2U",
+        "drive_md5": "45959eeff97fa14268451db490d5d187",
+        "verified_at": "2026-12-03T12:31:08Z"
       },
       {
         "rel": "02_THEME_PACKS/shroom-scholar-v1/layouts/cover.json",
@@ -1143,7 +1325,10 @@
         "bytes": 497,
         "md5": "c7e5e39cb27fdb42c07eb7eacb025b93",
         "source_id": "1EDBIgsK3uwPWNLBxYys1TRQEmcXBGJ5y",
-        "status": "pending"
+        "status": "done",
+        "drive_id": "1o9NR5qUWZ2hr_Jbma6XIaWZ_copvRfJv",
+        "drive_md5": "c7e5e39cb27fdb42c07eb7eacb025b93",
+        "verified_at": "2026-12-03T12:31:08Z"
       },
       {
         "rel": "02_THEME_PACKS/shroom-scholar-v1/layouts/editorial-v1.1.css",
@@ -1152,7 +1337,10 @@
         "md5": "d708f9adb4633518140f80e25554a0ec",
         "source_id": "1jo74tcUrB2Aax7p1Tx5ktbX8CTr0MebM",
         "local": "drive-only",
-        "status": "pending"
+        "status": "done",
+        "drive_id": "1rUAApl2KVQ15orqKoeOcP9dTYFMmGMqB",
+        "drive_md5": "d708f9adb4633518140f80e25554a0ec",
+        "verified_at": "2026-12-03T12:31:08Z"
       },
       {
         "rel": "02_THEME_PACKS/shroom-scholar-v1/layouts/inherited-from-template.json",
@@ -1167,7 +1355,10 @@
         "bytes": 3018,
         "md5": "53ae280f8a560d52f84f80436f68a8ba",
         "source_id": "1Kf7Sk8XjrNnlkELeGGNmLyFIV1k75Wsv",
-        "status": "pending"
+        "status": "done",
+        "drive_id": "1fohJLHCefRhs5sXlzQsaCi8Ievwexn-G",
+        "drive_md5": "53ae280f8a560d52f84f80436f68a8ba",
+        "verified_at": "2026-12-03T12:31:08Z"
       },
       {
         "rel": "02_THEME_PACKS/shroom-scholar-v1/layouts/paged.css",
@@ -1176,7 +1367,10 @@
         "md5": "f8b4d922cb543b8a97ba4f4c20fbb457",
         "source_id": "16OGd6fQD4zewye_sxi7OaRRTo1LBiFAs",
         "local": "drive-only",
-        "status": "pending"
+        "status": "done",
+        "drive_id": "1n45EgLbftXuXTTHzKuKDEUWkappBbMec",
+        "drive_md5": "f8b4d922cb543b8a97ba4f4c20fbb457",
+        "verified_at": "2026-12-03T12:31:08Z"
       },
       {
         "rel": "02_THEME_PACKS/shroom-scholar-v1/layouts/README.md",
@@ -1184,7 +1378,10 @@
         "bytes": 6067,
         "md5": "4c739505c4d5b40fd61a65603625f928",
         "source_id": "1akihHH3Iu_KSys2FTys03ruZCY0e0Pj0",
-        "status": "pending"
+        "status": "done",
+        "drive_id": "1_KnpO7znIrltrpGQALGSryK_rnytsAMX",
+        "drive_md5": "4c739505c4d5b40fd61a65603625f928",
+        "verified_at": "2026-12-03T12:31:08Z"
       },
       {
         "rel": "02_THEME_PACKS/shroom-scholar-v1/LICENSES.md",
@@ -1325,7 +1522,10 @@
         "bytes": 23664,
         "md5": "da03732a27e16543f09d6a6a62b0cdd4",
         "source_id": "1HOQAjCQr2JfNVM9dbAE0HP21X6i8IDsZ",
-        "status": "pending"
+        "status": "done",
+        "drive_id": "1z94QqquL7SeOWqnGB9poUEnm5hd6t5AN",
+        "drive_md5": "da03732a27e16543f09d6a6a62b0cdd4",
+        "verified_at": "2026-12-03T12:31:08Z"
       },
       {
         "rel": "02_THEME_PACKS/squirrel-aviator-v1/fonts/Inter-700.woff2",
@@ -1333,7 +1533,10 @@
         "bytes": 24356,
         "md5": "8ca0a51552960933d0fd52c19175cbe9",
         "source_id": "1VFCNltGr_0H8DGnKXsSay7JkFFmvJdwi",
-        "status": "pending"
+        "status": "done",
+        "drive_id": "182MyxrsfWCM4IgpCZUGa4Q2eGQL13z_H",
+        "drive_md5": "8ca0a51552960933d0fd52c19175cbe9",
+        "verified_at": "2026-12-03T12:31:08Z"
       },
       {
         "rel": "02_THEME_PACKS/squirrel-aviator-v1/fonts/JetBrainsMono-400.woff2",
@@ -1341,7 +1544,10 @@
         "bytes": 21168,
         "md5": "caf0dfde4e448468f09b7bed230206a4",
         "source_id": "11ztpygwmbNzUQLfx9OSjfpL1LcySGoYg",
-        "status": "pending"
+        "status": "done",
+        "drive_id": "1Lzi6DL_lBbu09bMSEUdRIYa31QGRzITi",
+        "drive_md5": "caf0dfde4e448468f09b7bed230206a4",
+        "verified_at": "2026-12-03T12:31:08Z"
       },
       {
         "rel": "02_THEME_PACKS/squirrel-aviator-v1/fonts/SourceSerif4-400.woff2",
@@ -1349,7 +1555,10 @@
         "bytes": 20088,
         "md5": "95bbd98f2b3cca6506dc39a6d8ee6359",
         "source_id": "1eVM8HvIWsvzh4LRH5XgBGsyBGlMaJwNZ",
-        "status": "pending"
+        "status": "done",
+        "drive_id": "1Sgy_Vrf3Io4gzQ_we7FJeoeXhIAunO1G",
+        "drive_md5": "95bbd98f2b3cca6506dc39a6d8ee6359",
+        "verified_at": "2026-12-03T12:31:08Z"
       },
       {
         "rel": "02_THEME_PACKS/squirrel-aviator-v1/fonts/SourceSerif4-700.woff2",
@@ -1357,7 +1566,10 @@
         "bytes": 21716,
         "md5": "45959eeff97fa14268451db490d5d187",
         "source_id": "14KbgMA5KRPOVpNia3z2K2ij7q2UFJT0k",
-        "status": "pending"
+        "status": "done",
+        "drive_id": "1Roitvd0IYn-fAnJMU__pkmopnvFBfUxk",
+        "drive_md5": "45959eeff97fa14268451db490d5d187",
+        "verified_at": "2026-12-03T12:31:08Z"
       },
       {
         "rel": "02_THEME_PACKS/squirrel-aviator-v1/layouts/cover.json",
@@ -1365,7 +1577,10 @@
         "bytes": 497,
         "md5": "c7e5e39cb27fdb42c07eb7eacb025b93",
         "source_id": "1EDBIgsK3uwPWNLBxYys1TRQEmcXBGJ5y",
-        "status": "pending"
+        "status": "done",
+        "drive_id": "1sk2f87b5_pShfyAyAa2LjV-gVJi6_WVP",
+        "drive_md5": "c7e5e39cb27fdb42c07eb7eacb025b93",
+        "verified_at": "2026-12-03T12:31:08Z"
       },
       {
         "rel": "02_THEME_PACKS/squirrel-aviator-v1/layouts/editorial-v1.1.css",
@@ -1374,7 +1589,10 @@
         "md5": "d708f9adb4633518140f80e25554a0ec",
         "source_id": "1jo74tcUrB2Aax7p1Tx5ktbX8CTr0MebM",
         "local": "drive-only",
-        "status": "pending"
+        "status": "done",
+        "drive_id": "1wE6EdpfOoBHD739AOuZmNJZ1vOZKN8dl",
+        "drive_md5": "d708f9adb4633518140f80e25554a0ec",
+        "verified_at": "2026-12-03T12:31:08Z"
       },
       {
         "rel": "02_THEME_PACKS/squirrel-aviator-v1/layouts/inherited-from-template.json",
@@ -1389,7 +1607,10 @@
         "bytes": 3018,
         "md5": "53ae280f8a560d52f84f80436f68a8ba",
         "source_id": "1Kf7Sk8XjrNnlkELeGGNmLyFIV1k75Wsv",
-        "status": "pending"
+        "status": "done",
+        "drive_id": "1KVFkmIbdeBBJ7xtWkwRZDZKDmZmh5ED0",
+        "drive_md5": "53ae280f8a560d52f84f80436f68a8ba",
+        "verified_at": "2026-12-03T12:31:08Z"
       },
       {
         "rel": "02_THEME_PACKS/squirrel-aviator-v1/layouts/paged.css",
@@ -1398,7 +1619,10 @@
         "md5": "f8b4d922cb543b8a97ba4f4c20fbb457",
         "source_id": "16OGd6fQD4zewye_sxi7OaRRTo1LBiFAs",
         "local": "drive-only",
-        "status": "pending"
+        "status": "done",
+        "drive_id": "1pRTN8oE_NEZW_chfjseSCF_fzhvUXMZf",
+        "drive_md5": "f8b4d922cb543b8a97ba4f4c20fbb457",
+        "verified_at": "2026-12-03T12:31:08Z"
       },
       {
         "rel": "02_THEME_PACKS/squirrel-aviator-v1/layouts/README.md",
@@ -1406,7 +1630,10 @@
         "bytes": 6067,
         "md5": "4c739505c4d5b40fd61a65603625f928",
         "source_id": "1akihHH3Iu_KSys2FTys03ruZCY0e0Pj0",
-        "status": "pending"
+        "status": "done",
+        "drive_id": "1s6dDqzysQbgsVGA2VoBo73ISMvcTtN2U",
+        "drive_md5": "4c739505c4d5b40fd61a65603625f928",
+        "verified_at": "2026-12-03T12:31:08Z"
       },
       {
         "rel": "02_THEME_PACKS/squirrel-aviator-v1/LICENSES.md",
