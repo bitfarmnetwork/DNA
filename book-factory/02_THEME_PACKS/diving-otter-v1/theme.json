@@ -1,0 +1,231 @@
+{
+  "schema_version": "1.0.1",
+  "theme_id": "theme-diving-otter-v1",
+  "theme_name": "Diving Otter Ocean Quest Edition",
+  "version": "1.0.0",
+  "description": "Phase 3 Mascot Theme Pack featuring the Diving Otter theme palette (character library AWAITING_ASSET) (Primary #234C60, Secondary #339BB4, Accent #DBC593), 1800x1800 celebrating cover-hero master, transparent 512x512 interior cues with pure-monochrome lineart variants, SIL OFL 1.1 embedded WOFF2 fonts, AGENT_03 editorial v1.1 + cover layer v1.2.",
+  "target_group": "primary-lower",
+  "target_group_presets": {
+    "preschool": {
+      "base_font_size_pt": 14,
+      "line_height": 1.6,
+      "paragraph_spacing_em": 0.9,
+      "heading_scale": 1.7,
+      "margin_profile": "generous"
+    },
+    "primary-lower": {
+      "base_font_size_pt": 12,
+      "line_height": 1.55,
+      "paragraph_spacing_em": 0.8,
+      "heading_scale": 1.6,
+      "margin_profile": "generous"
+    },
+    "primary-upper": {
+      "base_font_size_pt": 11,
+      "line_height": 1.5,
+      "paragraph_spacing_em": 0.7,
+      "heading_scale": 1.5,
+      "margin_profile": "standard"
+    },
+    "general": {
+      "base_font_size_pt": 10.5,
+      "line_height": 1.45,
+      "paragraph_spacing_em": 0.6,
+      "heading_scale": 1.4,
+      "margin_profile": "compact"
+    }
+  },
+  "typography": {
+    "display_font": {
+      "family": "Source Serif 4",
+      "fallback_stack": "Georgia, 'Times New Roman', serif",
+      "weight": 700,
+      "style": "normal",
+      "embed": true,
+      "license": "SIL OFL 1.1",
+      "drive_file_id": null
+    },
+    "body_font": {
+      "family": "Inter",
+      "fallback_stack": "'Helvetica Neue', Arial, sans-serif",
+      "weight": 400,
+      "style": "normal",
+      "embed": true,
+      "license": "SIL OFL 1.1",
+      "drive_file_id": null
+    },
+    "mono_font": {
+      "family": "JetBrains Mono",
+      "fallback_stack": "'Courier New', monospace",
+      "weight": 400,
+      "style": "normal",
+      "embed": true,
+      "license": "SIL OFL 1.1",
+      "drive_file_id": null
+    },
+    "base_font_size_pt": 12,
+    "line_height": 1.55,
+    "heading_scale_ratio": 1.6,
+    "paragraph_spacing_em": 0.8
+  },
+  "colors": {
+    "primary": {
+      "hex": "#234C60",
+      "usage": "Deep Ocean Teal — chapter openers, display headings, structural rules, TOC leaders"
+    },
+    "secondary": {
+      "hex": "#339BB4",
+      "usage": "Lagoon Blue — callout frames, exercise headers"
+    },
+    "accent": {
+      "hex": "#DBC593",
+      "usage": "Sand Gold — achievement badges, highlights, character cue anchors"
+    },
+    "surface": {
+      "hex": "#F1F9F9",
+      "usage": "Sea-Foam tint (derived from #B9E9E8) — callout and exercise surface tint, table stripe fills"
+    },
+    "ink": {
+      "hex": "#12303D",
+      "usage": "Abyss Navy (derived from #234C60) body text ink"
+    },
+    "ink_saving_mapping": {
+      "primary": {
+        "strategy": "solid_black",
+        "target_hex": "#000000",
+        "line_weight_pt": null,
+        "notes": "Structure colour flattens to pure black to preserve hierarchy on mono printers."
+      },
+      "secondary": {
+        "strategy": "grayscale",
+        "target_hex": "#3D3D3D",
+        "line_weight_pt": null,
+        "notes": "Mid-grey keeps callout frames distinguishable without toner-heavy fills."
+      },
+      "accent": {
+        "strategy": "outline",
+        "target_hex": "#000000",
+        "line_weight_pt": 0.75,
+        "notes": "Accent elements render as 0.75pt outlines instead of solid fills."
+      },
+      "surface": {
+        "strategy": "drop",
+        "target_hex": "#FFFFFF",
+        "line_weight_pt": null,
+        "notes": "Background fills are removed entirely to save ink."
+      },
+      "ink": {
+        "strategy": "identity",
+        "target_hex": "#000000",
+        "line_weight_pt": null,
+        "notes": "Body ink is already near-black; normalise to pure black."
+      }
+    }
+  },
+  "print": {
+    "default_trim": "A4",
+    "trims": {
+      "A4": {
+        "width_mm": 210,
+        "height_mm": 297
+      },
+      "A5": {
+        "width_mm": 148,
+        "height_mm": 210
+      },
+      "Letter": {
+        "width_mm": 215.9,
+        "height_mm": 279.4
+      },
+      "Custom": null
+    },
+    "margins": {
+      "inner_mm": 20,
+      "outer_mm": 15,
+      "top_mm": 18,
+      "bottom_mm": 18
+    },
+    "bleed_mm": 3,
+    "crop_marks": false,
+    "duplex": true
+  },
+  "editions": {
+    "full_colour": {
+      "stylesheet": "editions/full-colour.css",
+      "color_mode": "rgb-full"
+    },
+    "ink_saving": {
+      "stylesheet": "editions/ink-saving.css",
+      "color_mode": "grayscale",
+      "character_rendering": "outline"
+    }
+  },
+  "character_library": {
+    "happy": {
+      "asset_path": "characters/colour/happy.png",
+      "ink_saving_asset_path": "characters/lineart/happy.png",
+      "format": "png",
+      "width_px": 512,
+      "height_px": 512,
+      "sha256": null,
+      "ink_saving_sha256": null,
+      "bounding_box": null,
+      "description": "Diving Otter Ocean Quest Edition (waving pose): Friendly waving greeting expression."
+    },
+    "thinking": {
+      "asset_path": "characters/colour/thinking.png",
+      "ink_saving_asset_path": "characters/lineart/thinking.png",
+      "format": "png",
+      "width_px": 512,
+      "height_px": 512,
+      "sha256": null,
+      "ink_saving_sha256": null,
+      "bounding_box": null,
+      "description": "Diving Otter Ocean Quest Edition (thinking pose): Pondering pose with thought bubble."
+    },
+    "celebrating": {
+      "asset_path": "characters/colour/celebrating.png",
+      "ink_saving_asset_path": "characters/lineart/celebrating.png",
+      "format": "png",
+      "width_px": 1800,
+      "height_px": 1800,
+      "sha256": null,
+      "ink_saving_sha256": null,
+      "bounding_box": null,
+      "description": "Diving Otter Ocean Quest Edition (celebrating pose): Joyful leaping cheer with sparkles."
+    },
+    "explaining": {
+      "asset_path": "characters/colour/explaining.png",
+      "ink_saving_asset_path": "characters/lineart/explaining.png",
+      "format": "png",
+      "width_px": 512,
+      "height_px": 512,
+      "sha256": null,
+      "ink_saving_sha256": null,
+      "bounding_box": null,
+      "description": "Diving Otter Ocean Quest Edition (reading pose): Attentive open-book reading and guiding pose."
+    },
+    "warning": {
+      "asset_path": "characters/colour/warning.png",
+      "ink_saving_asset_path": "characters/lineart/warning.png",
+      "format": "png",
+      "width_px": 512,
+      "height_px": 512,
+      "sha256": null,
+      "ink_saving_sha256": null,
+      "bounding_box": null,
+      "description": "Diving Otter Ocean Quest Edition (writing pose): Focused writing and careful study-note pose."
+    },
+    "badge_star": {
+      "asset_path": "characters/colour/badge_star.png",
+      "ink_saving_asset_path": "characters/lineart/badge_star.png",
+      "format": "png",
+      "width_px": 512,
+      "height_px": 512,
+      "sha256": null,
+      "ink_saving_sha256": null,
+      "bounding_box": null,
+      "description": "Diving Otter Ocean Quest Edition (exploring pose): Discovery and exploration emblem pose."
+    }
+  }
+}

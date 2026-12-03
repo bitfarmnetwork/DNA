@@ -1,0 +1,261 @@
+{
+  "schema_version": "1.0.1",
+  "theme_id": "theme-windup-monkey-v1",
+  "theme_name": "Wind-up Monkey Engineer Edition",
+  "version": "1.0.0",
+  "description": "Phase 3 Mascot Theme Pack featuring the Wind-up Monkey 6-pose raster library (Primary #9A5932, Secondary #D98D62, Accent #E5BC6C), 1800x1800 celebrating cover-hero master, transparent 512x512 interior cues with pure-monochrome lineart variants, SIL OFL 1.1 embedded WOFF2 fonts, AGENT_03 editorial v1.1 + cover layer v1.2.",
+  "target_group": "primary-lower",
+  "target_group_presets": {
+    "preschool": {
+      "base_font_size_pt": 14,
+      "line_height": 1.6,
+      "paragraph_spacing_em": 0.9,
+      "heading_scale": 1.7,
+      "margin_profile": "generous"
+    },
+    "primary-lower": {
+      "base_font_size_pt": 12,
+      "line_height": 1.55,
+      "paragraph_spacing_em": 0.8,
+      "heading_scale": 1.6,
+      "margin_profile": "generous"
+    },
+    "primary-upper": {
+      "base_font_size_pt": 11,
+      "line_height": 1.5,
+      "paragraph_spacing_em": 0.7,
+      "heading_scale": 1.5,
+      "margin_profile": "standard"
+    },
+    "general": {
+      "base_font_size_pt": 10.5,
+      "line_height": 1.45,
+      "paragraph_spacing_em": 0.6,
+      "heading_scale": 1.4,
+      "margin_profile": "compact"
+    }
+  },
+  "typography": {
+    "display_font": {
+      "family": "Source Serif 4",
+      "fallback_stack": "Georgia, 'Times New Roman', serif",
+      "weight": 700,
+      "style": "normal",
+      "embed": true,
+      "license": "SIL OFL 1.1",
+      "drive_file_id": null
+    },
+    "body_font": {
+      "family": "Inter",
+      "fallback_stack": "'Helvetica Neue', Arial, sans-serif",
+      "weight": 400,
+      "style": "normal",
+      "embed": true,
+      "license": "SIL OFL 1.1",
+      "drive_file_id": null
+    },
+    "mono_font": {
+      "family": "JetBrains Mono",
+      "fallback_stack": "'Courier New', monospace",
+      "weight": 400,
+      "style": "normal",
+      "embed": true,
+      "license": "SIL OFL 1.1",
+      "drive_file_id": null
+    },
+    "base_font_size_pt": 12,
+    "line_height": 1.55,
+    "heading_scale_ratio": 1.6,
+    "paragraph_spacing_em": 0.8
+  },
+  "colors": {
+    "primary": {
+      "hex": "#9A5932",
+      "usage": "Brown (Belt/Leather) — chapter openers, display headings, structural rules, TOC leaders"
+    },
+    "secondary": {
+      "hex": "#D98D62",
+      "usage": "Copper (Secondary) — callout frames, exercise headers"
+    },
+    "accent": {
+      "hex": "#E5BC6C",
+      "usage": "Brass (Accent) — achievement badges, highlights, character cue anchors"
+    },
+    "surface": {
+      "hex": "#FDF7EE",
+      "usage": "Light Gold tint (derived) — callout and exercise surface tint, table stripe fills"
+    },
+    "ink": {
+      "hex": "#2E1D14",
+      "usage": "Dark Brown shade (derived from #6D402B) body text ink"
+    },
+    "ink_saving_mapping": {
+      "primary": {
+        "strategy": "solid_black",
+        "target_hex": "#000000",
+        "line_weight_pt": null,
+        "notes": "Structure colour flattens to pure black to preserve hierarchy on mono printers."
+      },
+      "secondary": {
+        "strategy": "grayscale",
+        "target_hex": "#3D3D3D",
+        "line_weight_pt": null,
+        "notes": "Mid-grey keeps callout frames distinguishable without toner-heavy fills."
+      },
+      "accent": {
+        "strategy": "outline",
+        "target_hex": "#000000",
+        "line_weight_pt": 0.75,
+        "notes": "Accent elements render as 0.75pt outlines instead of solid fills."
+      },
+      "surface": {
+        "strategy": "drop",
+        "target_hex": "#FFFFFF",
+        "line_weight_pt": null,
+        "notes": "Background fills are removed entirely to save ink."
+      },
+      "ink": {
+        "strategy": "identity",
+        "target_hex": "#000000",
+        "line_weight_pt": null,
+        "notes": "Body ink is already near-black; normalise to pure black."
+      }
+    }
+  },
+  "print": {
+    "default_trim": "A4",
+    "trims": {
+      "A4": {
+        "width_mm": 210,
+        "height_mm": 297
+      },
+      "A5": {
+        "width_mm": 148,
+        "height_mm": 210
+      },
+      "Letter": {
+        "width_mm": 215.9,
+        "height_mm": 279.4
+      },
+      "Custom": null
+    },
+    "margins": {
+      "inner_mm": 20,
+      "outer_mm": 15,
+      "top_mm": 18,
+      "bottom_mm": 18
+    },
+    "bleed_mm": 3,
+    "crop_marks": false,
+    "duplex": true
+  },
+  "editions": {
+    "full_colour": {
+      "stylesheet": "editions/full-colour.css",
+      "color_mode": "rgb-full"
+    },
+    "ink_saving": {
+      "stylesheet": "editions/ink-saving.css",
+      "color_mode": "grayscale",
+      "character_rendering": "outline"
+    }
+  },
+  "character_library": {
+    "happy": {
+      "asset_path": "characters/colour/happy.png",
+      "ink_saving_asset_path": "characters/lineart/happy.png",
+      "format": "png",
+      "width_px": 512,
+      "height_px": 512,
+      "sha256": "c9d0033d4d5d03b01da2d84d10e3ef2c09b35e409f9d57ce3083fe3b29a57b7d",
+      "ink_saving_sha256": "50fe2d1a6a901f359fc16112f9982f8a642418fc8b3bca73668b52bc9e647e32",
+      "bounding_box": {
+        "x": 84,
+        "y": 32,
+        "width": 344,
+        "height": 448
+      },
+      "description": "Wind-up Monkey Engineer Edition (waving pose): Friendly waving greeting expression."
+    },
+    "thinking": {
+      "asset_path": "characters/colour/thinking.png",
+      "ink_saving_asset_path": "characters/lineart/thinking.png",
+      "format": "png",
+      "width_px": 512,
+      "height_px": 512,
+      "sha256": "7fc21e68e09d885acc51a0f9e5fa0581f50e2b45b177fcde3d8609a92e422700",
+      "ink_saving_sha256": "544fcb5987d08791e9e497a1aea3b984298dd10b0c1270ec29fec8638cf91a75",
+      "bounding_box": {
+        "x": 102,
+        "y": 32,
+        "width": 308,
+        "height": 448
+      },
+      "description": "Wind-up Monkey Engineer Edition (thinking pose): Pondering pose with thought bubble."
+    },
+    "celebrating": {
+      "asset_path": "characters/colour/celebrating.png",
+      "ink_saving_asset_path": "characters/lineart/celebrating.png",
+      "format": "png",
+      "width_px": 1800,
+      "height_px": 1800,
+      "sha256": "517680fafe1a3222c692356aa98449c76f788986ddc266db0b8343350897d7c0",
+      "ink_saving_sha256": "c134f889ed838a11046d40e7e3c6e69df1eb37f6e9528baaac12be10e7a6024e",
+      "bounding_box": {
+        "x": 372,
+        "y": 112,
+        "width": 1055,
+        "height": 1576
+      },
+      "description": "Wind-up Monkey Engineer Edition (celebrating pose): Joyful leaping cheer with sparkles."
+    },
+    "explaining": {
+      "asset_path": "characters/colour/explaining.png",
+      "ink_saving_asset_path": "characters/lineart/explaining.png",
+      "format": "png",
+      "width_px": 512,
+      "height_px": 512,
+      "sha256": "328293b6c704984acbcaf35baa1231c52a4f3eca71920b7313663836f9bce53d",
+      "ink_saving_sha256": "afed2c3c2b7a8a045e0c371ca5efe638970a988f06ad90432bca59fa98a60d36",
+      "bounding_box": {
+        "x": 67,
+        "y": 32,
+        "width": 377,
+        "height": 448
+      },
+      "description": "Wind-up Monkey Engineer Edition (reading pose): Attentive open-book reading and guiding pose."
+    },
+    "warning": {
+      "asset_path": "characters/colour/warning.png",
+      "ink_saving_asset_path": "characters/lineart/warning.png",
+      "format": "png",
+      "width_px": 512,
+      "height_px": 512,
+      "sha256": "f8e09edeeefa8a8cc59157cbcadd2461ccd8816ca4e7222974e1879172c67000",
+      "ink_saving_sha256": "13980031b85cd33223afd69c878ede623e447e442f8d1c38682b90ed5e3dbdac",
+      "bounding_box": {
+        "x": 54,
+        "y": 32,
+        "width": 404,
+        "height": 448
+      },
+      "description": "Wind-up Monkey Engineer Edition (writing pose): Focused writing and careful study-note pose."
+    },
+    "badge_star": {
+      "asset_path": "characters/colour/badge_star.png",
+      "ink_saving_asset_path": "characters/lineart/badge_star.png",
+      "format": "png",
+      "width_px": 512,
+      "height_px": 512,
+      "sha256": "a73f952633b49c77356f78ccb669d0b910aec0ed90bcecec35d431b2bae170f0",
+      "ink_saving_sha256": "3c3048b107ffd3fcc314051b4b3b5c448dc0dd5dc322b8d82cabf0e46b48bf99",
+      "bounding_box": {
+        "x": 63,
+        "y": 32,
+        "width": 386,
+        "height": 448
+      },
+      "description": "Wind-up Monkey Engineer Edition (exploring pose): Discovery and exploration emblem pose."
+    }
+  }
+}

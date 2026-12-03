@@ -1,0 +1,180 @@
+{
+  "manifest_version": "1.0.2",
+  "theme_id": "theme-windup-monkey-v1",
+  "synced_with": {
+    "schema": "https://book-factory.local/schemas/theme-pack.schema.json#/$defs/character_manifest_sheet"
+  },
+  "cue_definitions": [
+    {
+      "cue": "happy",
+      "meaning": "Friendly waving greeting expression.",
+      "usage": "Positive reinforcement, section openers, welcoming study prompts.",
+      "mandatory": true
+    },
+    {
+      "cue": "thinking",
+      "meaning": "Pondering pose with thought bubble.",
+      "usage": "Concept introductions, reasoning challenges, reflection prompts.",
+      "mandatory": true
+    },
+    {
+      "cue": "celebrating",
+      "meaning": "Joyful leaping cheer with sparkles.",
+      "usage": "Chapter completion, milestone celebrations, mastery checkpoints.",
+      "mandatory": true
+    },
+    {
+      "cue": "explaining",
+      "meaning": "Attentive open-book reading and guiding pose.",
+      "usage": "Worked examples, guided explanations, study tips.",
+      "mandatory": true
+    },
+    {
+      "cue": "warning",
+      "meaning": "Focused writing and careful study-note pose.",
+      "usage": "Common-mistake alerts, precision reminders, key exam cautions.",
+      "mandatory": true
+    },
+    {
+      "cue": "badge_star",
+      "meaning": "Discovery and exploration emblem pose.",
+      "usage": "Achievement badges, bonus discovery challenges, answer-key closers.",
+      "mandatory": true
+    }
+  ],
+  "asset_requirements": {
+    "preferred_format": "png",
+    "svg_rules": {
+      "view_box_required": true,
+      "max_file_bytes": 150000,
+      "no_raster_embeds": true
+    },
+    "png_rules": {
+      "canvas_px": 512,
+      "background": "transparent"
+    },
+    "outline_rules": {
+      "suffix": "lineart/",
+      "required_for_ink_saving": true,
+      "stroke_pt": 0.75
+    },
+    "naming_convention": "characters/colour/{cue}.png | characters/lineart/{cue}.png"
+  },
+  "cue_assets": {
+    "happy": {
+      "primary": "characters/colour/happy.png",
+      "ink_saving_variant": "characters/lineart/happy.png",
+      "raster_fallback": "characters/colour/happy.png",
+      "width_px": 512,
+      "height_px": 512,
+      "bounding_box": {
+        "x": 84,
+        "y": 32,
+        "width": 344,
+        "height": 448
+      },
+      "sha256": "c9d0033d4d5d03b01da2d84d10e3ef2c09b35e409f9d57ce3083fe3b29a57b7d",
+      "ink_saving_sha256": "50fe2d1a6a901f359fc16112f9982f8a642418fc8b3bca73668b52bc9e647e32",
+      "status": "READY",
+      "license": "Book Factory Proprietary Mascot Pack (GOV-AMEND-002)",
+      "source": "Mascot 4 Character Library Sheet — The Wind-up Monkey Engineer (1055x1491 RGBA) — pose 'waving' -> cue 'happy' (sheet box [20, 858, 189, 1092])"
+    },
+    "thinking": {
+      "primary": "characters/colour/thinking.png",
+      "ink_saving_variant": "characters/lineart/thinking.png",
+      "raster_fallback": "characters/colour/thinking.png",
+      "width_px": 512,
+      "height_px": 512,
+      "bounding_box": {
+        "x": 102,
+        "y": 32,
+        "width": 308,
+        "height": 448
+      },
+      "sha256": "7fc21e68e09d885acc51a0f9e5fa0581f50e2b45b177fcde3d8609a92e422700",
+      "ink_saving_sha256": "544fcb5987d08791e9e497a1aea3b984298dd10b0c1270ec29fec8638cf91a75",
+      "status": "READY",
+      "license": "Book Factory Proprietary Mascot Pack (GOV-AMEND-002)",
+      "source": "Mascot 4 Character Library Sheet — The Wind-up Monkey Engineer (1055x1491 RGBA) — pose 'thinking' -> cue 'thinking' (sheet box [345, 858, 500, 1092])"
+    },
+    "celebrating": {
+      "primary": "characters/colour/celebrating.png",
+      "ink_saving_variant": "characters/lineart/celebrating.png",
+      "raster_fallback": "characters/colour/celebrating.png",
+      "width_px": 1800,
+      "height_px": 1800,
+      "bounding_box": {
+        "x": 372,
+        "y": 112,
+        "width": 1055,
+        "height": 1576
+      },
+      "sha256": "517680fafe1a3222c692356aa98449c76f788986ddc266db0b8343350897d7c0",
+      "ink_saving_sha256": "c134f889ed838a11046d40e7e3c6e69df1eb37f6e9528baaac12be10e7a6024e",
+      "status": "READY",
+      "license": "Book Factory Proprietary Mascot Pack (GOV-AMEND-002)",
+      "source": "Mascot 4 Character Library Sheet — The Wind-up Monkey Engineer (1055x1491 RGBA) — pose 'celebrating' -> cue 'celebrating' (sheet box [680, 858, 866, 1092]) — hero master Lanczos 1800 px (premultiplied alpha, unsharp r1.6/55%) for the p1 cover medallion, Remediation 3 QAC-003"
+    },
+    "explaining": {
+      "primary": "characters/colour/explaining.png",
+      "ink_saving_variant": "characters/lineart/explaining.png",
+      "raster_fallback": "characters/colour/explaining.png",
+      "width_px": 512,
+      "height_px": 512,
+      "bounding_box": {
+        "x": 67,
+        "y": 32,
+        "width": 377,
+        "height": 448
+      },
+      "sha256": "328293b6c704984acbcaf35baa1231c52a4f3eca71920b7313663836f9bce53d",
+      "ink_saving_sha256": "afed2c3c2b7a8a045e0c371ca5efe638970a988f06ad90432bca59fa98a60d36",
+      "status": "READY",
+      "license": "Book Factory Proprietary Mascot Pack (GOV-AMEND-002)",
+      "source": "Mascot 4 Character Library Sheet — The Wind-up Monkey Engineer (1055x1491 RGBA) — pose 'reading' -> cue 'explaining' (sheet box [189, 858, 358, 1092])"
+    },
+    "warning": {
+      "primary": "characters/colour/warning.png",
+      "ink_saving_variant": "characters/lineart/warning.png",
+      "raster_fallback": "characters/colour/warning.png",
+      "width_px": 512,
+      "height_px": 512,
+      "bounding_box": {
+        "x": 54,
+        "y": 32,
+        "width": 404,
+        "height": 448
+      },
+      "sha256": "f8e09edeeefa8a8cc59157cbcadd2461ccd8816ca4e7222974e1879172c67000",
+      "ink_saving_sha256": "13980031b85cd33223afd69c878ede623e447e442f8d1c38682b90ed5e3dbdac",
+      "status": "READY",
+      "license": "Book Factory Proprietary Mascot Pack (GOV-AMEND-002)",
+      "source": "Mascot 4 Character Library Sheet — The Wind-up Monkey Engineer (1055x1491 RGBA) — pose 'writing' -> cue 'warning' (sheet box [500, 885, 680, 1092])"
+    },
+    "badge_star": {
+      "primary": "characters/colour/badge_star.png",
+      "ink_saving_variant": "characters/lineart/badge_star.png",
+      "raster_fallback": "characters/colour/badge_star.png",
+      "width_px": 512,
+      "height_px": 512,
+      "bounding_box": {
+        "x": 63,
+        "y": 32,
+        "width": 386,
+        "height": 448
+      },
+      "sha256": "a73f952633b49c77356f78ccb669d0b910aec0ed90bcecec35d431b2bae170f0",
+      "ink_saving_sha256": "3c3048b107ffd3fcc314051b4b3b5c448dc0dd5dc322b8d82cabf0e46b48bf99",
+      "status": "READY",
+      "license": "Book Factory Proprietary Mascot Pack (GOV-AMEND-002)",
+      "source": "Mascot 4 Character Library Sheet — The Wind-up Monkey Engineer (1055x1491 RGBA) — pose 'exploring' -> cue 'badge_star' (sheet box [866, 858, 1035, 1092])"
+    }
+  },
+  "integrity_rules": [
+    "Every cue MUST resolve to a READY 512x512 transparent PNG (exception: the celebrating cover-hero master is 1800x1800, Remediation 3) asset in characters/colour/{cue}.png and a pure-grayscale (R=G=B) 512x512 transparent line-art variant (same canvas as its colour master) in characters/lineart/{cue}.png.",
+    "Both sha256 (primary colour PNG) and ink_saving_sha256 (lineart PNG) MUST match on-disk file bytes prior to composition.",
+    "Bounding box coordinates MUST match between theme.json character_library and character-manifest.json cue_assets so full-colour and ink-saving editions maintain identical pagination.",
+    "At <= 25 mm print width, 512x512 PNG assets exceed 500 effective DPI (>= 300 DPI QAC-003 print threshold).",
+    "Print sizing (QAC-003): the 1800x1800 celebrating hero reaches >= 300 DPI up to 152.4 mm (cover medallion art 141.3 mm = 323 DPI); every 512x512 interior spot mascot is capped at 42 mm (>= 309 DPI)."
+  ]
+}

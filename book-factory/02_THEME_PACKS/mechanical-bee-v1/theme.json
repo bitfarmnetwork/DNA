@@ -1,0 +1,261 @@
+{
+  "schema_version": "1.0.1",
+  "theme_id": "theme-mechanical-bee-v1",
+  "theme_name": "Mechanical Bee Clockwork Edition",
+  "version": "1.0.0",
+  "description": "Phase 3 Mascot Theme Pack featuring the Mechanical Bee 6-pose raster library (Primary #8C5428, Secondary #28B5CC, Accent #D09749), 1800x1800 celebrating cover-hero master, transparent 512x512 interior cues with pure-monochrome lineart variants, SIL OFL 1.1 embedded WOFF2 fonts, AGENT_03 editorial v1.1 + cover layer v1.2.",
+  "target_group": "primary-lower",
+  "target_group_presets": {
+    "preschool": {
+      "base_font_size_pt": 14,
+      "line_height": 1.6,
+      "paragraph_spacing_em": 0.9,
+      "heading_scale": 1.7,
+      "margin_profile": "generous"
+    },
+    "primary-lower": {
+      "base_font_size_pt": 12,
+      "line_height": 1.55,
+      "paragraph_spacing_em": 0.8,
+      "heading_scale": 1.6,
+      "margin_profile": "generous"
+    },
+    "primary-upper": {
+      "base_font_size_pt": 11,
+      "line_height": 1.5,
+      "paragraph_spacing_em": 0.7,
+      "heading_scale": 1.5,
+      "margin_profile": "standard"
+    },
+    "general": {
+      "base_font_size_pt": 10.5,
+      "line_height": 1.45,
+      "paragraph_spacing_em": 0.6,
+      "heading_scale": 1.4,
+      "margin_profile": "compact"
+    }
+  },
+  "typography": {
+    "display_font": {
+      "family": "Source Serif 4",
+      "fallback_stack": "Georgia, 'Times New Roman', serif",
+      "weight": 700,
+      "style": "normal",
+      "embed": true,
+      "license": "SIL OFL 1.1",
+      "drive_file_id": null
+    },
+    "body_font": {
+      "family": "Inter",
+      "fallback_stack": "'Helvetica Neue', Arial, sans-serif",
+      "weight": 400,
+      "style": "normal",
+      "embed": true,
+      "license": "SIL OFL 1.1",
+      "drive_file_id": null
+    },
+    "mono_font": {
+      "family": "JetBrains Mono",
+      "fallback_stack": "'Courier New', monospace",
+      "weight": 400,
+      "style": "normal",
+      "embed": true,
+      "license": "SIL OFL 1.1",
+      "drive_file_id": null
+    },
+    "base_font_size_pt": 12,
+    "line_height": 1.55,
+    "heading_scale_ratio": 1.6,
+    "paragraph_spacing_em": 0.8
+  },
+  "colors": {
+    "primary": {
+      "hex": "#8C5428",
+      "usage": "Bronze (Secondary Metal) — chapter openers, display headings, structural rules, TOC leaders"
+    },
+    "secondary": {
+      "hex": "#28B5CC",
+      "usage": "Glowing Blue (Eye / Light) — callout frames, exercise headers"
+    },
+    "accent": {
+      "hex": "#D09749",
+      "usage": "Brass Gold (Primary Metal) — achievement badges, highlights, character cue anchors"
+    },
+    "surface": {
+      "hex": "#FBF6EE",
+      "usage": "Gear Ivory tint (derived) — callout and exercise surface tint, table stripe fills"
+    },
+    "ink": {
+      "hex": "#2B1C12",
+      "usage": "Copper Brown shade (derived from #5B3A22) body text ink"
+    },
+    "ink_saving_mapping": {
+      "primary": {
+        "strategy": "solid_black",
+        "target_hex": "#000000",
+        "line_weight_pt": null,
+        "notes": "Structure colour flattens to pure black to preserve hierarchy on mono printers."
+      },
+      "secondary": {
+        "strategy": "grayscale",
+        "target_hex": "#3D3D3D",
+        "line_weight_pt": null,
+        "notes": "Mid-grey keeps callout frames distinguishable without toner-heavy fills."
+      },
+      "accent": {
+        "strategy": "outline",
+        "target_hex": "#000000",
+        "line_weight_pt": 0.75,
+        "notes": "Accent elements render as 0.75pt outlines instead of solid fills."
+      },
+      "surface": {
+        "strategy": "drop",
+        "target_hex": "#FFFFFF",
+        "line_weight_pt": null,
+        "notes": "Background fills are removed entirely to save ink."
+      },
+      "ink": {
+        "strategy": "identity",
+        "target_hex": "#000000",
+        "line_weight_pt": null,
+        "notes": "Body ink is already near-black; normalise to pure black."
+      }
+    }
+  },
+  "print": {
+    "default_trim": "A4",
+    "trims": {
+      "A4": {
+        "width_mm": 210,
+        "height_mm": 297
+      },
+      "A5": {
+        "width_mm": 148,
+        "height_mm": 210
+      },
+      "Letter": {
+        "width_mm": 215.9,
+        "height_mm": 279.4
+      },
+      "Custom": null
+    },
+    "margins": {
+      "inner_mm": 20,
+      "outer_mm": 15,
+      "top_mm": 18,
+      "bottom_mm": 18
+    },
+    "bleed_mm": 3,
+    "crop_marks": false,
+    "duplex": true
+  },
+  "editions": {
+    "full_colour": {
+      "stylesheet": "editions/full-colour.css",
+      "color_mode": "rgb-full"
+    },
+    "ink_saving": {
+      "stylesheet": "editions/ink-saving.css",
+      "color_mode": "grayscale",
+      "character_rendering": "outline"
+    }
+  },
+  "character_library": {
+    "happy": {
+      "asset_path": "characters/colour/happy.png",
+      "ink_saving_asset_path": "characters/lineart/happy.png",
+      "format": "png",
+      "width_px": 512,
+      "height_px": 512,
+      "sha256": "9f562b6b1c3b80b797ce75e2b7ae6bc4b9136df64a026be29fdc81968154613a",
+      "ink_saving_sha256": "426cc47b51ae269df794b659c97e32f9cce349cfca4e8820a647b2db5d209b52",
+      "bounding_box": {
+        "x": 32,
+        "y": 40,
+        "width": 448,
+        "height": 431
+      },
+      "description": "Mechanical Bee Clockwork Edition (waving pose): Friendly waving greeting expression."
+    },
+    "thinking": {
+      "asset_path": "characters/colour/thinking.png",
+      "ink_saving_asset_path": "characters/lineart/thinking.png",
+      "format": "png",
+      "width_px": 512,
+      "height_px": 512,
+      "sha256": "53b05af3609c6d3fefa351fef49dd13b4132d7a0577ff009b2ccdc1e69eb54d3",
+      "ink_saving_sha256": "bcffa4054b48de70d49f0e9c01b3cf5c21c62a3cab88a722217701f6c80784fa",
+      "bounding_box": {
+        "x": 50,
+        "y": 32,
+        "width": 411,
+        "height": 448
+      },
+      "description": "Mechanical Bee Clockwork Edition (thinking pose): Pondering pose with thought bubble."
+    },
+    "celebrating": {
+      "asset_path": "characters/colour/celebrating.png",
+      "ink_saving_asset_path": "characters/lineart/celebrating.png",
+      "format": "png",
+      "width_px": 1800,
+      "height_px": 1800,
+      "sha256": "46d3c65055866125a348d71a88075dea6d0d841070f62c9d88b6fde8e9ee6444",
+      "ink_saving_sha256": "8972ba8e28b6c21b479713676c550636bd7d304904fd1689a8f2689535064023",
+      "bounding_box": {
+        "x": 165,
+        "y": 112,
+        "width": 1469,
+        "height": 1576
+      },
+      "description": "Mechanical Bee Clockwork Edition (celebrating pose): Joyful leaping cheer with sparkles."
+    },
+    "explaining": {
+      "asset_path": "characters/colour/explaining.png",
+      "ink_saving_asset_path": "characters/lineart/explaining.png",
+      "format": "png",
+      "width_px": 512,
+      "height_px": 512,
+      "sha256": "b229a06efd2292c4c192484fd7362f8c4bd2800335b39ae1b23350bdb71e5dea",
+      "ink_saving_sha256": "03c433d13ac0e16a9944c4264bf21cd8dfea41a16edeb09bedc66d3de1d38da2",
+      "bounding_box": {
+        "x": 88,
+        "y": 32,
+        "width": 336,
+        "height": 448
+      },
+      "description": "Mechanical Bee Clockwork Edition (reading pose): Attentive open-book reading and guiding pose."
+    },
+    "warning": {
+      "asset_path": "characters/colour/warning.png",
+      "ink_saving_asset_path": "characters/lineart/warning.png",
+      "format": "png",
+      "width_px": 512,
+      "height_px": 512,
+      "sha256": "a5f9e89f31a020b25cecbc1374e23a81807db44d4904897973b67e3c7d90a66c",
+      "ink_saving_sha256": "8942ddeb96adc7cf01687dfe14994b40dfbdf698479ddf6f126200c9494cf1cb",
+      "bounding_box": {
+        "x": 56,
+        "y": 32,
+        "width": 400,
+        "height": 448
+      },
+      "description": "Mechanical Bee Clockwork Edition (writing pose): Focused writing and careful study-note pose."
+    },
+    "badge_star": {
+      "asset_path": "characters/colour/badge_star.png",
+      "ink_saving_asset_path": "characters/lineart/badge_star.png",
+      "format": "png",
+      "width_px": 512,
+      "height_px": 512,
+      "sha256": "e545abb7f77ab40324e58db63ef5f24136fce4d4501b6c7621d3cb4bc254d7bc",
+      "ink_saving_sha256": "14c93f44247145cf61a6faa7d27f473887b03fbea383262399343b78b87c439e",
+      "bounding_box": {
+        "x": 32,
+        "y": 74,
+        "width": 448,
+        "height": 364
+      },
+      "description": "Mechanical Bee Clockwork Edition (exploring pose): Discovery and exploration emblem pose."
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "collection": "C_MASCOT_MASTER_SHEETS",
+  "purpose": "Source master character library sheets for the Phase 3 theme packs (input to tools/slice_mascot.py). crystal-fox and baby-dragon sheets are not duplicated here.",
+  "sheets": [
+    {
+      "file": "beemaster.png",
+      "theme_pack": "mechanical-bee-v1",
+      "original_upload_name": "beemaster.png",
+      "width_px": 1055,
+      "height_px": 1491,
+      "bytes": 2127806,
+      "sha256": "6727c3bdf50ebeb2d6b06c7345610103707a1cae055069200f46df709a940af4",
+      "md5": "a8611bed59ee3caa24e1f92186548786"
+    },
+    {
+      "file": "monkeymaster.png",
+      "theme_pack": "windup-monkey-v1",
+      "original_upload_name": "monkeymaster.png",
+      "width_px": 1055,
+      "height_px": 1491,
+      "bytes": 2513040,
+      "sha256": "9f81d93abbfba0ab1c173d44f5cc80246832a74d40a5e252a61ec318fe81f7b8",
+      "md5": "04c2e7f9de84258f1955b232983b3207"
+    },
+    {
+      "file": "sheepmaster.png",
+      "theme_pack": "sheep-inventor-v1",
+      "original_upload_name": "sheepmaster.png",
+      "width_px": 1055,
+      "height_px": 1491,
+      "bytes": 2417308,
+      "sha256": "598f4ecb65148b544ef63472aaaf9080abf28027bb691b5da4d3855101eec9fd",
+      "md5": "4fed03acdf599d78eba35ff59f08f10c"
+    },
+    {
+      "file": "shroommaster.png",
+      "theme_pack": "shroom-scholar-v1",
+      "original_upload_name": "shroommaster.png",
+      "width_px": 1448,
+      "height_px": 1086,
+      "bytes": 2014422,
+      "sha256": "0d20afe31cc77366b04e1e34756167b2cc92a6b3eb1f2063a96e05b1c8019d8c",
+      "md5": "b45dad4526228a4cdb3bcea7cd924c23"
+    },
+    {
+      "file": "squirrelmaster.png",
+      "theme_pack": "squirrel-aviator-v1",
+      "original_upload_name": "squirelmaster.png",
+      "width_px": 1055,
+      "height_px": 1491,
+      "bytes": 2357339,
+      "sha256": "f77cedc63e17c964b7533e778d00a2cae8675585af35369b8dd2ccaf9d8bc3f2",
+      "md5": "577cb568e8ad82509a91844850efe2b3"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "description": "Files inherited from 02_THEME_PACKS/_template-theme-pack/layouts that are larger than the Drive connector's text-transfer window. They are materialised on Drive with a server-side copy_file (byte-identical, MD5-verified after copy). Their local bytes are not in git yet; pull them with a Drive download that has no size cap before running a local composition.",
+  "source_template": "_template-theme-pack",
+  "files": [
+    {
+      "path": "layouts/paged.css",
+      "template_drive_id": "16OGd6fQD4zewye_sxi7OaRRTo1LBiFAs",
+      "md5": "f8b4d922cb543b8a97ba4f4c20fbb457",
+      "size": 65893,
+      "note": "Structural paged.css + verbatim editorial-v1.1 layer appended (bf-design marker)."
+    },
+    {
+      "path": "layouts/editorial-v1.1.css",
+      "template_drive_id": "1jo74tcUrB2Aax7p1Tx5ktbX8CTr0MebM",
+      "md5": "d708f9adb4633518140f80e25554a0ec",
+      "size": 50896,
+      "note": "Canonical AGENT_03 Design Standards v1.1 + cover layer v1.2 + Remediation 3 CSS."
+    }
+  ]
+}

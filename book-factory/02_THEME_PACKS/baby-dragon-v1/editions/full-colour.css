@@ -30,3 +30,17 @@ table tbody tr:nth-child(even) td { background: var(--table-stripe); }
 .character-figure svg {
   filter: none;
 }
+
+/* ===================== AGENT_03 DESIGN STANDARDS v1.1 — full-colour =====================
+   Tokens live in paged.css (editorial-v1.1 layer); this edition keeps them as authored:
+   #F3F6FF page tint, #CBD7FF double-border cards, linear-gradient(90deg, #1E3FB9, #2E7AFF) pills. */
+.pagedjs_page, .sheet, .chapter-banner, .activity-strip, .exercise-card, .exercise-cell, .speech-card,
+.star-tracker, .toc-chapter, .guide-feature, .quest-complete, .cover-medallion, .cover-eyebrow,
+.cover-ribbon, .cover-metabar, .title-portrait {
+  print-color-adjust: exact;
+  -webkit-print-color-adjust: exact;
+}
+
+/* Remediation 3 (QAC-004): body type is locked at 12pt in this edition too — no shrink-to-fit,
+   no 10.5pt fallback. Editions only remap colour; they never rescale type. */
+html body { font-size: 12pt !important; line-height: 1.45; }

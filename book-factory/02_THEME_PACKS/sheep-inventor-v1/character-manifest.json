@@ -1,0 +1,180 @@
+{
+  "manifest_version": "1.0.2",
+  "theme_id": "theme-sheep-inventor-v1",
+  "synced_with": {
+    "schema": "https://book-factory.local/schemas/theme-pack.schema.json#/$defs/character_manifest_sheet"
+  },
+  "cue_definitions": [
+    {
+      "cue": "happy",
+      "meaning": "Friendly waving greeting expression.",
+      "usage": "Positive reinforcement, section openers, welcoming study prompts.",
+      "mandatory": true
+    },
+    {
+      "cue": "thinking",
+      "meaning": "Pondering pose with thought bubble.",
+      "usage": "Concept introductions, reasoning challenges, reflection prompts.",
+      "mandatory": true
+    },
+    {
+      "cue": "celebrating",
+      "meaning": "Joyful leaping cheer with sparkles.",
+      "usage": "Chapter completion, milestone celebrations, mastery checkpoints.",
+      "mandatory": true
+    },
+    {
+      "cue": "explaining",
+      "meaning": "Attentive open-book reading and guiding pose.",
+      "usage": "Worked examples, guided explanations, study tips.",
+      "mandatory": true
+    },
+    {
+      "cue": "warning",
+      "meaning": "Focused writing and careful study-note pose.",
+      "usage": "Common-mistake alerts, precision reminders, key exam cautions.",
+      "mandatory": true
+    },
+    {
+      "cue": "badge_star",
+      "meaning": "Discovery and exploration emblem pose.",
+      "usage": "Achievement badges, bonus discovery challenges, answer-key closers.",
+      "mandatory": true
+    }
+  ],
+  "asset_requirements": {
+    "preferred_format": "png",
+    "svg_rules": {
+      "view_box_required": true,
+      "max_file_bytes": 150000,
+      "no_raster_embeds": true
+    },
+    "png_rules": {
+      "canvas_px": 512,
+      "background": "transparent"
+    },
+    "outline_rules": {
+      "suffix": "lineart/",
+      "required_for_ink_saving": true,
+      "stroke_pt": 0.75
+    },
+    "naming_convention": "characters/colour/{cue}.png | characters/lineart/{cue}.png"
+  },
+  "cue_assets": {
+    "happy": {
+      "primary": "characters/colour/happy.png",
+      "ink_saving_variant": "characters/lineart/happy.png",
+      "raster_fallback": "characters/colour/happy.png",
+      "width_px": 512,
+      "height_px": 512,
+      "bounding_box": {
+        "x": 32,
+        "y": 46,
+        "width": 448,
+        "height": 419
+      },
+      "sha256": "3f15eaebcb8975216b6832ca28efadad99073c4c9153589e6d83ccf5ccc9c25b",
+      "ink_saving_sha256": "3d31a1d5c5b62ab73cc5f63147bc396027479babacb5c957f20ce9a06d5daaa0",
+      "status": "READY",
+      "license": "Book Factory Proprietary Mascot Pack (GOV-AMEND-002)",
+      "source": "Mascot 2 Character Library — The Sheep Inventor (1055x1491 RGBA) — pose 'waving' -> cue 'happy' (sheet box [22, 688, 252, 896])"
+    },
+    "thinking": {
+      "primary": "characters/colour/thinking.png",
+      "ink_saving_variant": "characters/lineart/thinking.png",
+      "raster_fallback": "characters/colour/thinking.png",
+      "width_px": 512,
+      "height_px": 512,
+      "bounding_box": {
+        "x": 32,
+        "y": 48,
+        "width": 448,
+        "height": 416
+      },
+      "sha256": "ab01bd8d900fad6c60fecbd44d466f352d9961d9e86361c3d9fdd2c54dbf1b02",
+      "ink_saving_sha256": "e7aa75b534a8a0eb809fc343da3cbf2cba9680e81fc59e78af297f66914f3193",
+      "status": "READY",
+      "license": "Book Factory Proprietary Mascot Pack (GOV-AMEND-002)",
+      "source": "Mascot 2 Character Library — The Sheep Inventor (1055x1491 RGBA) — pose 'thinking' -> cue 'thinking' (sheet box [478, 688, 708, 896])"
+    },
+    "celebrating": {
+      "primary": "characters/colour/celebrating.png",
+      "ink_saving_variant": "characters/lineart/celebrating.png",
+      "raster_fallback": "characters/colour/celebrating.png",
+      "width_px": 1800,
+      "height_px": 1800,
+      "bounding_box": {
+        "x": 139,
+        "y": 112,
+        "width": 1522,
+        "height": 1576
+      },
+      "sha256": "a9ee188a71358ee20e20a9b59622056997027fe0f4742a2b2b3c91a34e7e9152",
+      "ink_saving_sha256": "442c30952cd1c234b2a56a6b9732c6121e42f477aac977889e0ee8f0b3390b05",
+      "status": "READY",
+      "license": "Book Factory Proprietary Mascot Pack (GOV-AMEND-002)",
+      "source": "Mascot 2 Character Library — The Sheep Inventor (1055x1491 RGBA) — pose 'celebrating' -> cue 'celebrating' (sheet box [252, 945, 478, 1160]) — hero master Lanczos 1800 px (premultiplied alpha, unsharp r1.6/55%) for the p1 cover medallion, Remediation 3 QAC-003"
+    },
+    "explaining": {
+      "primary": "characters/colour/explaining.png",
+      "ink_saving_variant": "characters/lineart/explaining.png",
+      "raster_fallback": "characters/colour/explaining.png",
+      "width_px": 512,
+      "height_px": 512,
+      "bounding_box": {
+        "x": 32,
+        "y": 63,
+        "width": 448,
+        "height": 385
+      },
+      "sha256": "27da28ed824f734f589a3055ab52658060ed1b17a5b27741b3857e6b71d2649a",
+      "ink_saving_sha256": "d0a50dc0fddee431d392f2472bc2179a2e5d59ab0fb197aba37a050835af9bf7",
+      "status": "READY",
+      "license": "Book Factory Proprietary Mascot Pack (GOV-AMEND-002)",
+      "source": "Mascot 2 Character Library — The Sheep Inventor (1055x1491 RGBA) — pose 'reading' -> cue 'explaining' (sheet box [252, 688, 478, 896])"
+    },
+    "warning": {
+      "primary": "characters/colour/warning.png",
+      "ink_saving_variant": "characters/lineart/warning.png",
+      "raster_fallback": "characters/colour/warning.png",
+      "width_px": 512,
+      "height_px": 512,
+      "bounding_box": {
+        "x": 32,
+        "y": 52,
+        "width": 448,
+        "height": 407
+      },
+      "sha256": "cc4412ba43c9d31c41fb25e603133ece10bc1f55173a71e35f9e7a56c22848db",
+      "ink_saving_sha256": "fab05c6257fcce79ce42258a5ad4fe692daddb50ab9cf30eed95ac048196fd99",
+      "status": "READY",
+      "license": "Book Factory Proprietary Mascot Pack (GOV-AMEND-002)",
+      "source": "Mascot 2 Character Library — The Sheep Inventor (1055x1491 RGBA) — pose 'writing' -> cue 'warning' (sheet box [22, 945, 252, 1160])"
+    },
+    "badge_star": {
+      "primary": "characters/colour/badge_star.png",
+      "ink_saving_variant": "characters/lineart/badge_star.png",
+      "raster_fallback": "characters/colour/badge_star.png",
+      "width_px": 512,
+      "height_px": 512,
+      "bounding_box": {
+        "x": 32,
+        "y": 50,
+        "width": 448,
+        "height": 411
+      },
+      "sha256": "2ffdbe8c49929ad5e3bb4f5398a1a475c5332cecb4849ba43487eff85e06a50f",
+      "ink_saving_sha256": "ea8ac15726baa221353930173d6e80d78e9fc095be68f726341071917b12ca8a",
+      "status": "READY",
+      "license": "Book Factory Proprietary Mascot Pack (GOV-AMEND-002)",
+      "source": "Mascot 2 Character Library — The Sheep Inventor (1055x1491 RGBA) — pose 'exploring' -> cue 'badge_star' (sheet box [478, 945, 708, 1160])"
+    }
+  },
+  "integrity_rules": [
+    "Every cue MUST resolve to a READY 512x512 transparent PNG (exception: the celebrating cover-hero master is 1800x1800, Remediation 3) asset in characters/colour/{cue}.png and a pure-grayscale (R=G=B) 512x512 transparent line-art variant (same canvas as its colour master) in characters/lineart/{cue}.png.",
+    "Both sha256 (primary colour PNG) and ink_saving_sha256 (lineart PNG) MUST match on-disk file bytes prior to composition.",
+    "Bounding box coordinates MUST match between theme.json character_library and character-manifest.json cue_assets so full-colour and ink-saving editions maintain identical pagination.",
+    "At <= 25 mm print width, 512x512 PNG assets exceed 500 effective DPI (>= 300 DPI QAC-003 print threshold).",
+    "Print sizing (QAC-003): the 1800x1800 celebrating hero reaches >= 300 DPI up to 152.4 mm (cover medallion art 141.3 mm = 323 DPI); every 512x512 interior spot mascot is capped at 42 mm (>= 309 DPI)."
+  ]
+}

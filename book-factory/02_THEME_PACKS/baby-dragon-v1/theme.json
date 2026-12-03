@@ -197,15 +197,15 @@
       "asset_path": "characters/colour/celebrating.png",
       "ink_saving_asset_path": "characters/lineart/celebrating.png",
       "format": "png",
-      "width_px": 512,
-      "height_px": 512,
-      "sha256": "b55538ab8186e80087e8fe68f9af3a1b14057f67fc8af9834156dbd43e9b6afa",
-      "ink_saving_sha256": "2f702ca42448b0869880e3786a2b71784aca6cc308e17bfc41a2e62bc401e59f",
+      "width_px": 1800,
+      "height_px": 1800,
+      "sha256": "b40741e3ec1e542a56267282edd91d049ebc9b65012188f9305d8f5a4bdf4fc3",
+      "ink_saving_sha256": "18d9c3f76ed22ca875f1998e8234771e30a5a2385b0012149a019d78ff5b316c",
       "bounding_box": {
-        "x": 51,
-        "y": 32,
-        "width": 409,
-        "height": 448
+        "x": 179,
+        "y": 112,
+        "width": 1438,
+        "height": 1575
       },
       "description": "Baby Dragon Crystal Edition (celebrating pose): Joyful leaping cheer with star sparkles."
     },

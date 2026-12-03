@@ -1,0 +1,91 @@
+/*
+  BOOK FACTORY — Edition override: FULL-COLOUR (theme-shroom-scholar-v1@1.0.0)
+  Palette: Primary #7A5DF9 | Secondary #66D97A | Accent #8FFFEC | Highlight #B88BFF
+  Source: printed: Mint Green #C8FFDB, Leaf Green #66D97A, Glowing Aqua #8FFFEC, Lavender Purple #B88BFF, Mushroom Purple #7A5DF9, Glow Highlight #FFF9E6, Blush Pink #FFB6D6
+*/
+
+:root {
+  --color-primary: #7A5DF9;
+  --color-secondary: #66D97A;
+  --color-accent: #8FFFEC;
+  --color-highlight: #B88BFF;
+  --color-surface: #FFF9E6;
+  --color-ink: #241A4A;
+
+  --paragraph-spacing: 0.8em;
+  --table-stripe: rgba(122, 93, 249, 0.06);
+  --character-render-mode: full;
+}
+
+.page.cover,
+.callout,
+.exercise-grid,
+table th {
+  print-color-adjust: exact;
+  -webkit-print-color-adjust: exact;
+}
+
+table tbody tr:nth-child(even) td { background: var(--table-stripe); }
+
+.character-figure img,
+.character-figure svg {
+  filter: none;
+}
+
+/* ===================== AGENT_03 DESIGN STANDARDS v1.1 — full-colour =====================
+   Tokens live in paged.css (editorial-v1.1 layer); per layouts/README.md this theme retunes
+   ONLY --dz-* tokens in the second :root block below (no component rules are edited). */
+.pagedjs_page, .sheet, .chapter-banner, .activity-strip, .exercise-card, .exercise-cell, .speech-card,
+.star-tracker, .toc-chapter, .guide-feature, .quest-complete, .cover-medallion, .cover-eyebrow,
+.cover-ribbon, .cover-metabar, .title-portrait {
+  print-color-adjust: exact;
+  -webkit-print-color-adjust: exact;
+}
+
+/* Mascot retune (Glowing Mushroom Sprite) — editorial v1.1 + cover layer v1.2 colour tokens. */
+:root {
+  --dz-tint: #FAF3E7;
+  --dz-card: #D1F4D7;
+  --dz-line: #C3B6FC;
+  --dz-pill: linear-gradient(90deg, #7A5DF9, #6FA1B3);
+  --dz-pill-ink: #FFFFFF;
+  --dz-pill-edge: #624AC7;
+  --dz-deep: #7A5DF9;
+  --dz-star-fill: #8FFFEC;
+  --dz-star-line: #5DA699;
+  --dz-dot: #66D97A;
+  --dz-disc: #8FFFEC;
+  --dz-disc-ink: #241A4A;
+  --dz-cover-base-color: #F7F0E7;
+  --dz-cover-ink: #241A4A;
+  --dz-cover-accent-ink: #7A5DF9;
+  --dz-eyebrow-bg: #7A5DF9;
+  --dz-eyebrow-ink: #FFFFFF;
+  --dz-ribbon-bg: #7A5DF9;
+  --dz-ribbon-ink: #FFFFFF;
+  --dz-ribbon-gem-a: #66D97A;
+  --dz-ribbon-gem-b: #8FFFEC;
+  --dz-ribbon-gem-edge: #5541AE;
+  --dz-bar-bg: #FFFCF2;
+  --dz-bar-ink: #241A4A;
+  --dz-bar-dot: #8FFFEC;
+  --dz-bezel-a: #8FFFEC;
+  --dz-bezel-b: #83A6F3;
+  --dz-bezel-edge: #5541AE;
+  --dz-rim: #B6FFF3;
+  --dz-disc-fill: #F0F6DB;
+  --dz-disc-ring: #66D97A;
+  --dz-gem-t1: #66D97A; --dz-gem-t2: #4CA35C;
+  --dz-gem-g1: #B88BFF; --dz-gem-g2: #8A68BF;
+  --dz-gem-y1: #8FFFEC; --dz-gem-y2: #6BBFB1;
+  --dz-gem-edge: #5541AE;
+  --dz-spark-w: #FFFFFF; --dz-spark-y: #8FFFEC; --dz-spark-g: #B88BFF;
+  --dz-spark-edge: #5541AE;
+  --dz-mini-a: #66D97A;
+  --dz-mini-b: #8FFFEC;
+  --dz-mini-edge: #5541AE;
+}
+
+/* Remediation 3 (QAC-004): body type is locked at 12pt in this edition too — no shrink-to-fit,
+   no 10.5pt fallback. Editions only remap colour; they never rescale type. */
+html body { font-size: 12pt !important; line-height: 1.45; }

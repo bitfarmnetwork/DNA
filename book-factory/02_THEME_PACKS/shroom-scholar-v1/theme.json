@@ -1,0 +1,261 @@
+{
+  "schema_version": "1.0.1",
+  "theme_id": "theme-shroom-scholar-v1",
+  "theme_name": "Glowing Mushroom Sprite Edition",
+  "version": "1.0.0",
+  "description": "Phase 3 Mascot Theme Pack featuring the Glowing Mushroom Sprite 6-pose raster library (Primary #7A5DF9, Secondary #66D97A, Accent #8FFFEC), 1800x1800 celebrating cover-hero master, transparent 512x512 interior cues with pure-monochrome lineart variants, SIL OFL 1.1 embedded WOFF2 fonts, AGENT_03 editorial v1.1 + cover layer v1.2.",
+  "target_group": "primary-lower",
+  "target_group_presets": {
+    "preschool": {
+      "base_font_size_pt": 14,
+      "line_height": 1.6,
+      "paragraph_spacing_em": 0.9,
+      "heading_scale": 1.7,
+      "margin_profile": "generous"
+    },
+    "primary-lower": {
+      "base_font_size_pt": 12,
+      "line_height": 1.55,
+      "paragraph_spacing_em": 0.8,
+      "heading_scale": 1.6,
+      "margin_profile": "generous"
+    },
+    "primary-upper": {
+      "base_font_size_pt": 11,
+      "line_height": 1.5,
+      "paragraph_spacing_em": 0.7,
+      "heading_scale": 1.5,
+      "margin_profile": "standard"
+    },
+    "general": {
+      "base_font_size_pt": 10.5,
+      "line_height": 1.45,
+      "paragraph_spacing_em": 0.6,
+      "heading_scale": 1.4,
+      "margin_profile": "compact"
+    }
+  },
+  "typography": {
+    "display_font": {
+      "family": "Source Serif 4",
+      "fallback_stack": "Georgia, 'Times New Roman', serif",
+      "weight": 700,
+      "style": "normal",
+      "embed": true,
+      "license": "SIL OFL 1.1",
+      "drive_file_id": null
+    },
+    "body_font": {
+      "family": "Inter",
+      "fallback_stack": "'Helvetica Neue', Arial, sans-serif",
+      "weight": 400,
+      "style": "normal",
+      "embed": true,
+      "license": "SIL OFL 1.1",
+      "drive_file_id": null
+    },
+    "mono_font": {
+      "family": "JetBrains Mono",
+      "fallback_stack": "'Courier New', monospace",
+      "weight": 400,
+      "style": "normal",
+      "embed": true,
+      "license": "SIL OFL 1.1",
+      "drive_file_id": null
+    },
+    "base_font_size_pt": 12,
+    "line_height": 1.55,
+    "heading_scale_ratio": 1.6,
+    "paragraph_spacing_em": 0.8
+  },
+  "colors": {
+    "primary": {
+      "hex": "#7A5DF9",
+      "usage": "Mushroom Purple — chapter openers, display headings, structural rules, TOC leaders"
+    },
+    "secondary": {
+      "hex": "#66D97A",
+      "usage": "Leaf Green — callout frames, exercise headers (paired with Mint #C8FFDB)"
+    },
+    "accent": {
+      "hex": "#8FFFEC",
+      "usage": "Glowing Aqua — achievement badges, highlights, character cue anchors"
+    },
+    "surface": {
+      "hex": "#FFF9E6",
+      "usage": "Glow Highlight — callout and exercise surface tint, table stripe fills"
+    },
+    "ink": {
+      "hex": "#241A4A",
+      "usage": "Night Violet (derived from #7A5DF9) body text ink"
+    },
+    "ink_saving_mapping": {
+      "primary": {
+        "strategy": "solid_black",
+        "target_hex": "#000000",
+        "line_weight_pt": null,
+        "notes": "Structure colour flattens to pure black to preserve hierarchy on mono printers."
+      },
+      "secondary": {
+        "strategy": "grayscale",
+        "target_hex": "#3D3D3D",
+        "line_weight_pt": null,
+        "notes": "Mid-grey keeps callout frames distinguishable without toner-heavy fills."
+      },
+      "accent": {
+        "strategy": "outline",
+        "target_hex": "#000000",
+        "line_weight_pt": 0.75,
+        "notes": "Accent elements render as 0.75pt outlines instead of solid fills."
+      },
+      "surface": {
+        "strategy": "drop",
+        "target_hex": "#FFFFFF",
+        "line_weight_pt": null,
+        "notes": "Background fills are removed entirely to save ink."
+      },
+      "ink": {
+        "strategy": "identity",
+        "target_hex": "#000000",
+        "line_weight_pt": null,
+        "notes": "Body ink is already near-black; normalise to pure black."
+      }
+    }
+  },
+  "print": {
+    "default_trim": "A4",
+    "trims": {
+      "A4": {
+        "width_mm": 210,
+        "height_mm": 297
+      },
+      "A5": {
+        "width_mm": 148,
+        "height_mm": 210
+      },
+      "Letter": {
+        "width_mm": 215.9,
+        "height_mm": 279.4
+      },
+      "Custom": null
+    },
+    "margins": {
+      "inner_mm": 20,
+      "outer_mm": 15,
+      "top_mm": 18,
+      "bottom_mm": 18
+    },
+    "bleed_mm": 3,
+    "crop_marks": false,
+    "duplex": true
+  },
+  "editions": {
+    "full_colour": {
+      "stylesheet": "editions/full-colour.css",
+      "color_mode": "rgb-full"
+    },
+    "ink_saving": {
+      "stylesheet": "editions/ink-saving.css",
+      "color_mode": "grayscale",
+      "character_rendering": "outline"
+    }
+  },
+  "character_library": {
+    "happy": {
+      "asset_path": "characters/colour/happy.png",
+      "ink_saving_asset_path": "characters/lineart/happy.png",
+      "format": "png",
+      "width_px": 512,
+      "height_px": 512,
+      "sha256": "7c98537e94ef7511705be90f8b9ce8149b06bb19121c387be1746a6c57ab2070",
+      "ink_saving_sha256": "399a4e6c31e6d2fe3aa5bdcc461a16ed854d3575f6288904c9e887ceb3225130",
+      "bounding_box": {
+        "x": 32,
+        "y": 64,
+        "width": 448,
+        "height": 384
+      },
+      "description": "Glowing Mushroom Sprite Edition (waving pose): Friendly waving greeting expression."
+    },
+    "thinking": {
+      "asset_path": "characters/colour/thinking.png",
+      "ink_saving_asset_path": "characters/lineart/thinking.png",
+      "format": "png",
+      "width_px": 512,
+      "height_px": 512,
+      "sha256": "d26da09b225514ef32188e28afa5a05e18665a31d362987e526e544990c8a66e",
+      "ink_saving_sha256": "9a1d20399a5a9a2ff801bbb8b3ff7eb01a25417a391a070d2e34721e9b8e3fdc",
+      "bounding_box": {
+        "x": 32,
+        "y": 59,
+        "width": 448,
+        "height": 394
+      },
+      "description": "Glowing Mushroom Sprite Edition (thinking pose): Pondering pose with thought bubble."
+    },
+    "celebrating": {
+      "asset_path": "characters/colour/celebrating.png",
+      "ink_saving_asset_path": "characters/lineart/celebrating.png",
+      "format": "png",
+      "width_px": 1800,
+      "height_px": 1800,
+      "sha256": "ab9986279e03f58cea82b3e47d8a7d0136bea3e2a1a9b95766b8f94b01cb7349",
+      "ink_saving_sha256": "062b686fbbbf3f6e644054261418e7ba902582bc173f6f86cf7949be9fc97818",
+      "bounding_box": {
+        "x": 125,
+        "y": 112,
+        "width": 1550,
+        "height": 1576
+      },
+      "description": "Glowing Mushroom Sprite Edition (celebrating pose): Joyful leaping cheer with sparkles."
+    },
+    "explaining": {
+      "asset_path": "characters/colour/explaining.png",
+      "ink_saving_asset_path": "characters/lineart/explaining.png",
+      "format": "png",
+      "width_px": 512,
+      "height_px": 512,
+      "sha256": "cac8d692384f181a0cdaaa7a5c9b83e32c6a89b5bc6c0e5531d8266d004cb846",
+      "ink_saving_sha256": "b48e1ab420021109d14dbaaf2d343ba0721f3f9af97315fb5be69d07c768efe0",
+      "bounding_box": {
+        "x": 63,
+        "y": 32,
+        "width": 386,
+        "height": 448
+      },
+      "description": "Glowing Mushroom Sprite Edition (reading pose): Attentive open-book reading and guiding pose."
+    },
+    "warning": {
+      "asset_path": "characters/colour/warning.png",
+      "ink_saving_asset_path": "characters/lineart/warning.png",
+      "format": "png",
+      "width_px": 512,
+      "height_px": 512,
+      "sha256": "d9ab10fdea8a401cc2f85dbd8ca4f841986e8ca2b507f6abc88ad8bf7e7443f9",
+      "ink_saving_sha256": "35e7432d3fa5dadf82e5dbaecad2b828fbab5def5c93aecc156d0c1d1d3e6451",
+      "bounding_box": {
+        "x": 32,
+        "y": 42,
+        "width": 448,
+        "height": 428
+      },
+      "description": "Glowing Mushroom Sprite Edition (writing pose): Focused writing and careful study-note pose."
+    },
+    "badge_star": {
+      "asset_path": "characters/colour/badge_star.png",
+      "ink_saving_asset_path": "characters/lineart/badge_star.png",
+      "format": "png",
+      "width_px": 512,
+      "height_px": 512,
+      "sha256": "62444bf37fc9b00a223de20aba3a72d2ae05f9a2dde7c3e6a02efc9c842e5d0e",
+      "ink_saving_sha256": "df1ce76da4a285b9970c442635a839001618035b70a7fa4eec46f29bb6ccd86d",
+      "bounding_box": {
+        "x": 32,
+        "y": 68,
+        "width": 448,
+        "height": 376
+      },
+      "description": "Glowing Mushroom Sprite Edition (exploring pose): Discovery and exploration emblem pose."
+    }
+  }
+}

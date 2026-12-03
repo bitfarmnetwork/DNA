@@ -1,0 +1,608 @@
+{
+  "pack": "A_MASTER_ELEMENT_PACK",
+  "format": "png (RGBA, transparent background, native sheet resolution)",
+  "license": "Book Factory Proprietary Artwork Bank (GOV-AMEND-002)",
+  "sheets": {
+    "objectelement.jpg": {
+      "size": [
+        864,
+        1152
+      ],
+      "sha256": "dfeec7edc5e684e13856e4b11c5a3148fcb35834d7492752dfad78b4d8d2c630"
+    },
+    "frameelement.jpg": {
+      "size": [
+        864,
+        1152
+      ],
+      "sha256": "751f95be212d983a35d415a8d83c2664884da83c2da3161e6dcad54d30ad1b86"
+    }
+  },
+  "elements": [
+    {
+      "file": "03_math_objects/solid-icosahedron.png",
+      "sheet_box": [
+        45,
+        230,
+        180,
+        385
+      ],
+      "width_px": 119,
+      "height_px": 137,
+      "sha256": "885753b43f8e490613c5107dd934be0bc62331d2a2fd9b27a8c804a1a049379c",
+      "source": "objectelement.jpg"
+    },
+    {
+      "file": "03_math_objects/solid-cube.png",
+      "sheet_box": [
+        205,
+        230,
+        340,
+        385
+      ],
+      "width_px": 120,
+      "height_px": 138,
+      "sha256": "4f46e446894f732729ae23374ec10606ffc4620a764eda56db43ef62982a7138",
+      "source": "objectelement.jpg"
+    },
+    {
+      "file": "03_math_objects/solid-tetrahedron.png",
+      "sheet_box": [
+        362,
+        230,
+        502,
+        385
+      ],
+      "width_px": 130,
+      "height_px": 134,
+      "sha256": "f936ce72bec1db1a77d920250488bf22f976db833677b42f55256b300ff95f4c",
+      "source": "objectelement.jpg"
+    },
+    {
+      "file": "03_math_objects/solid-dodecahedron.png",
+      "sheet_box": [
+        520,
+        230,
+        665,
+        385
+      ],
+      "width_px": 126,
+      "height_px": 135,
+      "sha256": "8582e843d8dfa63dd8dd05b805d7fdc884df758e997b24d89870478d872c5e49",
+      "source": "objectelement.jpg"
+    },
+    {
+      "file": "03_math_objects/solid-hexagonal-prism.png",
+      "sheet_box": [
+        685,
+        230,
+        818,
+        385
+      ],
+      "width_px": 116,
+      "height_px": 131,
+      "sha256": "f1edc9cc5b008af257eff4f2e3df287124b71e718a0508da594ba3085437d62c",
+      "source": "objectelement.jpg"
+    },
+    {
+      "file": "03_math_objects/fraction-circle-half.png",
+      "sheet_box": [
+        45,
+        415,
+        185,
+        565
+      ],
+      "width_px": 129,
+      "height_px": 124,
+      "sha256": "b5d24f161f044ec07572e2cdefab81787c0f5b65c083b1efc1b63add20a10343",
+      "source": "objectelement.jpg"
+    },
+    {
+      "file": "03_math_objects/fraction-circle-three-quarters.png",
+      "sheet_box": [
+        205,
+        415,
+        345,
+        565
+      ],
+      "width_px": 129,
+      "height_px": 134,
+      "sha256": "8ce899cc4ba730c2c7578dabc35b04384833f72c85d304fe9a2db53f538a85e6",
+      "source": "objectelement.jpg"
+    },
+    {
+      "file": "03_math_objects/fraction-blocks-two-thirds.png",
+      "sheet_box": [
+        368,
+        415,
+        498,
+        565
+      ],
+      "width_px": 114,
+      "height_px": 137,
+      "sha256": "30504326add0780d9268bd08a87973cd19d013337c8483cca6cbbf9e51dc74d3",
+      "source": "objectelement.jpg"
+    },
+    {
+      "file": "03_math_objects/fraction-bar-quarters.png",
+      "sheet_box": [
+        515,
+        415,
+        675,
+        565
+      ],
+      "width_px": 147,
+      "height_px": 125,
+      "sha256": "b7c33311a689d8bfdd8de5f83326b218a0fb2e37766362a4952a15a5043b2a03",
+      "source": "objectelement.jpg"
+    },
+    {
+      "file": "03_math_objects/fraction-tile-one-third.png",
+      "sheet_box": [
+        690,
+        415,
+        818,
+        565
+      ],
+      "width_px": 118,
+      "height_px": 102,
+      "sha256": "9e9e35c0dc941d61f8f24d0a5ab912a21019bb6be1cbb955d9674b2b7102711b",
+      "source": "objectelement.jpg"
+    },
+    {
+      "file": "03_math_objects/operator-plus.png",
+      "sheet_box": [
+        45,
+        605,
+        168,
+        730
+      ],
+      "width_px": 108,
+      "height_px": 110,
+      "sha256": "f0c298c96d6954145fe1a627290ad09280ed69275d85b1a7dbf1df89f1baebf3",
+      "source": "objectelement.jpg"
+    },
+    {
+      "file": "03_math_objects/operator-minus.png",
+      "sheet_box": [
+        180,
+        605,
+        292,
+        730
+      ],
+      "width_px": 97,
+      "height_px": 38,
+      "sha256": "ce6a8c896e412047e67e5efc3c45ceaa01e6eb0a4069485f1647d95b1c9962da",
+      "source": "objectelement.jpg"
+    },
+    {
+      "file": "03_math_objects/operator-multiply.png",
+      "sheet_box": [
+        308,
+        605,
+        418,
+        730
+      ],
+      "width_px": 93,
+      "height_px": 100,
+      "sha256": "4c0e13c4316f4a267c32e158580f675aaea7b76111ec3b7aa2dc95b8c613dd65",
+      "source": "objectelement.jpg"
+    },
+    {
+      "file": "03_math_objects/operator-divide.png",
+      "sheet_box": [
+        432,
+        605,
+        542,
+        730
+      ],
+      "width_px": 96,
+      "height_px": 111,
+      "sha256": "a4680afdcc10dcc4e33a0fd513394a64cf650d389835487f3cd78faa14fd4f12",
+      "source": "objectelement.jpg"
+    },
+    {
+      "file": "03_math_objects/operator-equals.png",
+      "sheet_box": [
+        558,
+        605,
+        668,
+        730
+      ],
+      "width_px": 93,
+      "height_px": 76,
+      "sha256": "3262b16eb39e62ee6c072fb808b78930baedf6688e518eaf67a51d2a81c2a13e",
+      "source": "objectelement.jpg"
+    },
+    {
+      "file": "03_math_objects/symbol-infinity.png",
+      "sheet_box": [
+        683,
+        605,
+        822,
+        730
+      ],
+      "width_px": 125,
+      "height_px": 68,
+      "sha256": "4a525100b50100ab51b95acdb84084e3e5d45ae80db40313e28d3ef72d308e90",
+      "source": "objectelement.jpg"
+    },
+    {
+      "file": "03_math_objects/tool-compass-divider.png",
+      "sheet_box": [
+        50,
+        762,
+        172,
+        965
+      ],
+      "width_px": 99,
+      "height_px": 188,
+      "sha256": "db62abaae2873291545b19ecb9d4fe78b23745f59116b0a7f4b4ba88d852784d",
+      "source": "objectelement.jpg"
+    },
+    {
+      "file": "03_math_objects/tool-math-globe.png",
+      "sheet_box": [
+        180,
+        762,
+        356,
+        965
+      ],
+      "width_px": 164,
+      "height_px": 175,
+      "sha256": "d1cbcf7ad36901d9a5bed9935dd6e93d69e1956a4cfb48e9e06392fc370aea65",
+      "source": "objectelement.jpg"
+    },
+    {
+      "file": "03_math_objects/tool-ruler.png",
+      "sheet_box": [
+        352,
+        762,
+        520,
+        965
+      ],
+      "width_px": 160,
+      "height_px": 164,
+      "sha256": "18725a6f67694d950d77fd968c80e1c6d921e768fdc950b76f1fd9dc89f45923",
+      "source": "objectelement.jpg"
+    },
+    {
+      "file": "03_math_objects/tool-protractor.png",
+      "sheet_box": [
+        500,
+        762,
+        674,
+        965
+      ],
+      "width_px": 165,
+      "height_px": 104,
+      "sha256": "065cb74402ecf67b5e574832655c230f74e84736505bdd63889a69f416daff76",
+      "source": "objectelement.jpg"
+    },
+    {
+      "file": "03_math_objects/tool-astrolabe.png",
+      "sheet_box": [
+        683,
+        762,
+        822,
+        965
+      ],
+      "width_px": 126,
+      "height_px": 168,
+      "sha256": "a02a1106ec7b7a8f372997eacdf2762d001ed8719090dc528811948e7893ed0c",
+      "source": "objectelement.jpg"
+    },
+    {
+      "file": "03_math_objects/tool-abacus-rod.png",
+      "sheet_box": [
+        40,
+        990,
+        182,
+        1105
+      ],
+      "width_px": 130,
+      "height_px": 96,
+      "sha256": "c378d0f85e67985030e431f390e99fb845b873ed0e2ca74845045785c3f3ee52",
+      "source": "objectelement.jpg"
+    },
+    {
+      "file": "03_math_objects/numbers-pi-root.png",
+      "sheet_box": [
+        203,
+        990,
+        327,
+        1105
+      ],
+      "width_px": 112,
+      "height_px": 112,
+      "sha256": "e90f34300ce316d0a26ce04c6c6c6c7db3c60365e6b6680e64f7a2d2d66c2197",
+      "source": "objectelement.jpg"
+    },
+    {
+      "file": "03_math_objects/gear-compass-rose.png",
+      "sheet_box": [
+        350,
+        990,
+        457,
+        1105
+      ],
+      "width_px": 97,
+      "height_px": 97,
+      "sha256": "9962efe7736daf934a06417f12d84aad93df078827392b495095a51f946d7f31",
+      "source": "objectelement.jpg"
+    },
+    {
+      "file": "03_math_objects/solid-cone.png",
+      "sheet_box": [
+        478,
+        990,
+        572,
+        1105
+      ],
+      "width_px": 84,
+      "height_px": 98,
+      "sha256": "462eb6b48aafcbf5e39f496a3c0ad2926f2331e5b77e2bba857d7066ad74c54a",
+      "source": "objectelement.jpg"
+    },
+    {
+      "file": "03_math_objects/solid-sphere.png",
+      "sheet_box": [
+        593,
+        990,
+        702,
+        1105
+      ],
+      "width_px": 94,
+      "height_px": 95,
+      "sha256": "2ebc364eb17eee75575e9a5d2bafe379c0e23be496e93b001148e59ae9c2c7b5",
+      "source": "objectelement.jpg"
+    },
+    {
+      "file": "03_math_objects/sparkles.png",
+      "sheet_box": [
+        723,
+        990,
+        817,
+        1105
+      ],
+      "width_px": 82,
+      "height_px": 90,
+      "sha256": "6a371a513572dcaf75203c2c2305cb4b13550209f9ec326e89b5ed09b55e54ee",
+      "source": "objectelement.jpg"
+    },
+    {
+      "file": "05_level_badges/badge-year-1-ages-6-7.png",
+      "sheet_box": [
+        30,
+        228,
+        160,
+        380
+      ],
+      "width_px": 122,
+      "height_px": 140,
+      "sha256": "1f0f5f86a915964e8b54e80534d37a62d80931d36d0914e11305200902122403",
+      "source": "frameelement.jpg"
+    },
+    {
+      "file": "05_level_badges/badge-year-2-ages-7-8.png",
+      "sheet_box": [
+        164,
+        228,
+        294,
+        380
+      ],
+      "width_px": 122,
+      "height_px": 139,
+      "sha256": "6fc64f4ef75c3b1884d404d77e51d1226486c497a4445bbbb7f7c30316e56ab8",
+      "source": "frameelement.jpg"
+    },
+    {
+      "file": "05_level_badges/badge-year-3-ages-8-9.png",
+      "sheet_box": [
+        298,
+        228,
+        430,
+        380
+      ],
+      "width_px": 122,
+      "height_px": 140,
+      "sha256": "624c0ad4b7bf298e8ba3b194557a1833c2ff68bae1e33aa114d891dbb9290cd1",
+      "source": "frameelement.jpg"
+    },
+    {
+      "file": "05_level_badges/badge-year-4-ages-9-10.png",
+      "sheet_box": [
+        435,
+        228,
+        564,
+        380
+      ],
+      "width_px": 121,
+      "height_px": 139,
+      "sha256": "4972c1027edb8cec35bd5ec27bc6519124cebb389e3895f729d7684878408efc",
+      "source": "frameelement.jpg"
+    },
+    {
+      "file": "05_level_badges/badge-year-5-ages-10-11.png",
+      "sheet_box": [
+        568,
+        228,
+        702,
+        380
+      ],
+      "width_px": 124,
+      "height_px": 138,
+      "sha256": "df78a31c7052ae9f622d00376359b3c0a7b65132b1975848fd0bb5e02dbad4e7",
+      "source": "frameelement.jpg"
+    },
+    {
+      "file": "05_level_badges/badge-year-6-ages-11-12.png",
+      "sheet_box": [
+        704,
+        228,
+        838,
+        380
+      ],
+      "width_px": 124,
+      "height_px": 139,
+      "sha256": "2be9ddc1cdadd8d8a926f835e8d6ac709574465f0eb5072d2b93de185943c4cf",
+      "source": "frameelement.jpg"
+    },
+    {
+      "file": "06_decorative_frames/ribbon-crystal.png",
+      "sheet_box": [
+        28,
+        412,
+        422,
+        566
+      ],
+      "width_px": 379,
+      "height_px": 141,
+      "sha256": "9a46fa0cf2007ba90d1045d45be72cfce32beec28478f97a65496132e57251c9",
+      "source": "frameelement.jpg"
+    },
+    {
+      "file": "06_decorative_frames/ribbon-parchment-scroll.png",
+      "sheet_box": [
+        446,
+        422,
+        834,
+        566
+      ],
+      "width_px": 377,
+      "height_px": 132,
+      "sha256": "35876500d2d621482591e4b6783621db43ed8b8099d4a5d7d582a8856b4f8326",
+      "source": "frameelement.jpg"
+    },
+    {
+      "file": "06_decorative_frames/ribbon-steampunk-gear.png",
+      "sheet_box": [
+        28,
+        602,
+        420,
+        752
+      ],
+      "width_px": 378,
+      "height_px": 137,
+      "sha256": "a2064af668674c3d8fe247f22c1899dcf4c776f31522c65b88dadb01eede601c",
+      "source": "frameelement.jpg"
+    },
+    {
+      "file": "06_decorative_frames/ribbon-neon-circuit.png",
+      "sheet_box": [
+        441,
+        616,
+        838,
+        752
+      ],
+      "width_px": 389,
+      "height_px": 129,
+      "sha256": "37e591ee6c8a556c0d4da3db405b5e9df45be82de7934cb243fd1044b3b4ba44",
+      "source": "frameelement.jpg"
+    },
+    {
+      "file": "06_decorative_frames/corners-crystal.png",
+      "sheet_box": [
+        28,
+        802,
+        224,
+        997
+      ],
+      "width_px": 178,
+      "height_px": 177,
+      "sha256": "1937b61afb11b419fee123ceb2252a29796d837b0b394fffd78aeaeed8e867e6",
+      "source": "frameelement.jpg"
+    },
+    {
+      "file": "06_decorative_frames/corners-steampunk.png",
+      "sheet_box": [
+        230,
+        802,
+        424,
+        997
+      ],
+      "width_px": 179,
+      "height_px": 180,
+      "sha256": "81ae100d3633e727dec1ed3486a3b11cf8d7beac84d5c3634b412a4af49fba48",
+      "source": "frameelement.jpg"
+    },
+    {
+      "file": "06_decorative_frames/corners-gold-filigree.png",
+      "sheet_box": [
+        438,
+        802,
+        634,
+        997
+      ],
+      "width_px": 180,
+      "height_px": 177,
+      "sha256": "807527a4e09f8eee46023456e39c45b97c418bee9bac8ce73a9691df73f1f61e",
+      "source": "frameelement.jpg"
+    },
+    {
+      "file": "06_decorative_frames/corners-ocean-shell.png",
+      "sheet_box": [
+        643,
+        802,
+        838,
+        997
+      ],
+      "width_px": 179,
+      "height_px": 179,
+      "sha256": "0489b93b6d4690defb117c9394d38249c528afb868a3c6123e1b64cd813e308f",
+      "source": "frameelement.jpg"
+    },
+    {
+      "file": "06_decorative_frames/pill-full-colour-edition.png",
+      "sheet_box": [
+        28,
+        1032,
+        228,
+        1110
+      ],
+      "width_px": 189,
+      "height_px": 67,
+      "sha256": "38a15ad1c690dbd37a30a3278307885064d21b8cdf28eb1636010347d437a055",
+      "source": "frameelement.jpg"
+    },
+    {
+      "file": "06_decorative_frames/pill-ink-saving-edition.png",
+      "sheet_box": [
+        236,
+        1032,
+        428,
+        1110
+      ],
+      "width_px": 182,
+      "height_px": 67,
+      "sha256": "d63d78b9083808e9ceb7b79637c418077f938818d0fac21ad5e39fdbad7b1d0a",
+      "source": "frameelement.jpg"
+    },
+    {
+      "file": "06_decorative_frames/pill-activity-workbook.png",
+      "sheet_box": [
+        436,
+        1032,
+        630,
+        1110
+      ],
+      "width_px": 182,
+      "height_px": 67,
+      "sha256": "24f72985a116826ad41079c95a502ec19208f132db6e6093d1ab89ae9617b81d",
+      "source": "frameelement.jpg"
+    },
+    {
+      "file": "06_decorative_frames/pill-answer-key-included.png",
+      "sheet_box": [
+        636,
+        1032,
+        834,
+        1110
+      ],
+      "width_px": 189,
+      "height_px": 67,
+      "sha256": "dd839b2f5f3a825ff9772ac295312164f6b9e1efc4310036eee3f3fbda1c75bc",
+      "source": "frameelement.jpg"
+    }
+  ]
+}

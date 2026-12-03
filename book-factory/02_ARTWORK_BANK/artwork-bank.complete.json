@@ -1,0 +1,10 @@
+{
+  "sentinel": "artwork-bank.complete",
+  "phase": "PHASE 3 FULL INGESTION",
+  "tree_hash": "985ef73b06d0dd6075fd96f360b076db7dc0d6adcbfc91671187580962aa5426",
+  "counts": {
+    "A_MASTER_ELEMENT_PACK": 48,
+    "B_MASTER_COVER_SPECIMENS": 13,
+    "C_MASCOT_MASTER_SHEETS": 6
+  }
+}

@@ -1,0 +1,180 @@
+{
+  "manifest_version": "1.0.2",
+  "theme_id": "theme-shroom-scholar-v1",
+  "synced_with": {
+    "schema": "https://book-factory.local/schemas/theme-pack.schema.json#/$defs/character_manifest_sheet"
+  },
+  "cue_definitions": [
+    {
+      "cue": "happy",
+      "meaning": "Friendly waving greeting expression.",
+      "usage": "Positive reinforcement, section openers, welcoming study prompts.",
+      "mandatory": true
+    },
+    {
+      "cue": "thinking",
+      "meaning": "Pondering pose with thought bubble.",
+      "usage": "Concept introductions, reasoning challenges, reflection prompts.",
+      "mandatory": true
+    },
+    {
+      "cue": "celebrating",
+      "meaning": "Joyful leaping cheer with sparkles.",
+      "usage": "Chapter completion, milestone celebrations, mastery checkpoints.",
+      "mandatory": true
+    },
+    {
+      "cue": "explaining",
+      "meaning": "Attentive open-book reading and guiding pose.",
+      "usage": "Worked examples, guided explanations, study tips.",
+      "mandatory": true
+    },
+    {
+      "cue": "warning",
+      "meaning": "Focused writing and careful study-note pose.",
+      "usage": "Common-mistake alerts, precision reminders, key exam cautions.",
+      "mandatory": true
+    },
+    {
+      "cue": "badge_star",
+      "meaning": "Discovery and exploration emblem pose.",
+      "usage": "Achievement badges, bonus discovery challenges, answer-key closers.",
+      "mandatory": true
+    }
+  ],
+  "asset_requirements": {
+    "preferred_format": "png",
+    "svg_rules": {
+      "view_box_required": true,
+      "max_file_bytes": 150000,
+      "no_raster_embeds": true
+    },
+    "png_rules": {
+      "canvas_px": 512,
+      "background": "transparent"
+    },
+    "outline_rules": {
+      "suffix": "lineart/",
+      "required_for_ink_saving": true,
+      "stroke_pt": 0.75
+    },
+    "naming_convention": "characters/colour/{cue}.png | characters/lineart/{cue}.png"
+  },
+  "cue_assets": {
+    "happy": {
+      "primary": "characters/colour/happy.png",
+      "ink_saving_variant": "characters/lineart/happy.png",
+      "raster_fallback": "characters/colour/happy.png",
+      "width_px": 512,
+      "height_px": 512,
+      "bounding_box": {
+        "x": 32,
+        "y": 64,
+        "width": 448,
+        "height": 384
+      },
+      "sha256": "7c98537e94ef7511705be90f8b9ce8149b06bb19121c387be1746a6c57ab2070",
+      "ink_saving_sha256": "399a4e6c31e6d2fe3aa5bdcc461a16ed854d3575f6288904c9e887ceb3225130",
+      "status": "READY",
+      "license": "Book Factory Proprietary Mascot Pack (GOV-AMEND-002)",
+      "source": "Mascot 4 Glowing Mushroom Sprite Master Character Library Sheet (1448x1086 RGBA) — pose 'waving' -> cue 'happy' (sheet box [30, 634, 262, 810])"
+    },
+    "thinking": {
+      "primary": "characters/colour/thinking.png",
+      "ink_saving_variant": "characters/lineart/thinking.png",
+      "raster_fallback": "characters/colour/thinking.png",
+      "width_px": 512,
+      "height_px": 512,
+      "bounding_box": {
+        "x": 32,
+        "y": 59,
+        "width": 448,
+        "height": 394
+      },
+      "sha256": "d26da09b225514ef32188e28afa5a05e18665a31d362987e526e544990c8a66e",
+      "ink_saving_sha256": "9a1d20399a5a9a2ff801bbb8b3ff7eb01a25417a391a070d2e34721e9b8e3fdc",
+      "status": "READY",
+      "license": "Book Factory Proprietary Mascot Pack (GOV-AMEND-002)",
+      "source": "Mascot 4 Glowing Mushroom Sprite Master Character Library Sheet (1448x1086 RGBA) — pose 'thinking' -> cue 'thinking' (sheet box [495, 622, 727, 810])"
+    },
+    "celebrating": {
+      "primary": "characters/colour/celebrating.png",
+      "ink_saving_variant": "characters/lineart/celebrating.png",
+      "raster_fallback": "characters/colour/celebrating.png",
+      "width_px": 1800,
+      "height_px": 1800,
+      "bounding_box": {
+        "x": 125,
+        "y": 112,
+        "width": 1550,
+        "height": 1576
+      },
+      "sha256": "ab9986279e03f58cea82b3e47d8a7d0136bea3e2a1a9b95766b8f94b01cb7349",
+      "ink_saving_sha256": "062b686fbbbf3f6e644054261418e7ba902582bc173f6f86cf7949be9fc97818",
+      "status": "READY",
+      "license": "Book Factory Proprietary Mascot Pack (GOV-AMEND-002)",
+      "source": "Mascot 4 Glowing Mushroom Sprite Master Character Library Sheet (1448x1086 RGBA) — pose 'celebrating' -> cue 'celebrating' (sheet box [960, 622, 1192, 810]) — hero master Lanczos 1800 px (premultiplied alpha, unsharp r1.6/55%) for the p1 cover medallion, Remediation 3 QAC-003"
+    },
+    "explaining": {
+      "primary": "characters/colour/explaining.png",
+      "ink_saving_variant": "characters/lineart/explaining.png",
+      "raster_fallback": "characters/colour/explaining.png",
+      "width_px": 512,
+      "height_px": 512,
+      "bounding_box": {
+        "x": 63,
+        "y": 32,
+        "width": 386,
+        "height": 448
+      },
+      "sha256": "cac8d692384f181a0cdaaa7a5c9b83e32c6a89b5bc6c0e5531d8266d004cb846",
+      "ink_saving_sha256": "b48e1ab420021109d14dbaaf2d343ba0721f3f9af97315fb5be69d07c768efe0",
+      "status": "READY",
+      "license": "Book Factory Proprietary Mascot Pack (GOV-AMEND-002)",
+      "source": "Mascot 4 Glowing Mushroom Sprite Master Character Library Sheet (1448x1086 RGBA) — pose 'reading' -> cue 'explaining' (sheet box [262, 622, 495, 810])"
+    },
+    "warning": {
+      "primary": "characters/colour/warning.png",
+      "ink_saving_variant": "characters/lineart/warning.png",
+      "raster_fallback": "characters/colour/warning.png",
+      "width_px": 512,
+      "height_px": 512,
+      "bounding_box": {
+        "x": 32,
+        "y": 42,
+        "width": 448,
+        "height": 428
+      },
+      "sha256": "d9ab10fdea8a401cc2f85dbd8ca4f841986e8ca2b507f6abc88ad8bf7e7443f9",
+      "ink_saving_sha256": "35e7432d3fa5dadf82e5dbaecad2b828fbab5def5c93aecc156d0c1d1d3e6451",
+      "status": "READY",
+      "license": "Book Factory Proprietary Mascot Pack (GOV-AMEND-002)",
+      "source": "Mascot 4 Glowing Mushroom Sprite Master Character Library Sheet (1448x1086 RGBA) — pose 'writing' -> cue 'warning' (sheet box [727, 622, 960, 810])"
+    },
+    "badge_star": {
+      "primary": "characters/colour/badge_star.png",
+      "ink_saving_variant": "characters/lineart/badge_star.png",
+      "raster_fallback": "characters/colour/badge_star.png",
+      "width_px": 512,
+      "height_px": 512,
+      "bounding_box": {
+        "x": 32,
+        "y": 68,
+        "width": 448,
+        "height": 376
+      },
+      "sha256": "62444bf37fc9b00a223de20aba3a72d2ae05f9a2dde7c3e6a02efc9c842e5d0e",
+      "ink_saving_sha256": "df1ce76da4a285b9970c442635a839001618035b70a7fa4eec46f29bb6ccd86d",
+      "status": "READY",
+      "license": "Book Factory Proprietary Mascot Pack (GOV-AMEND-002)",
+      "source": "Mascot 4 Glowing Mushroom Sprite Master Character Library Sheet (1448x1086 RGBA) — pose 'exploring' -> cue 'badge_star' (sheet box [1192, 622, 1425, 810])"
+    }
+  },
+  "integrity_rules": [
+    "Every cue MUST resolve to a READY 512x512 transparent PNG (exception: the celebrating cover-hero master is 1800x1800, Remediation 3) asset in characters/colour/{cue}.png and a pure-grayscale (R=G=B) 512x512 transparent line-art variant (same canvas as its colour master) in characters/lineart/{cue}.png.",
+    "Both sha256 (primary colour PNG) and ink_saving_sha256 (lineart PNG) MUST match on-disk file bytes prior to composition.",
+    "Bounding box coordinates MUST match between theme.json character_library and character-manifest.json cue_assets so full-colour and ink-saving editions maintain identical pagination.",
+    "At <= 25 mm print width, 512x512 PNG assets exceed 500 effective DPI (>= 300 DPI QAC-003 print threshold).",
+    "Print sizing (QAC-003): the 1800x1800 celebrating hero reaches >= 300 DPI up to 152.4 mm (cover medallion art 141.3 mm = 323 DPI); every 512x512 interior spot mascot is capped at 42 mm (>= 309 DPI)."
+  ]
+}

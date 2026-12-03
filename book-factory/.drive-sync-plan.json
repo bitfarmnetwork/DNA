@@ -148,5 +148,1777 @@
     "03_PIPELINE_PACKAGES/tray3-orchestrator/test/harness/reference-workers/agent03-designer.mjs",
     "01_SCHEMA_CONTRACTS/validated-book.schema.json"
   ],
-  "pendingPlaceholders": {}
+  "pendingPlaceholders": {},
+  "phase3": {
+    "directive": "SYSTEM DIRECTIVE: MASTER AGENT — PHASE 3 FULL INGESTION",
+    "updated_at": "2026-12-03T12:23:27.737Z",
+    "drive_root": "1Ck60KiBphFIUYijXvnI5SdvVycKxDXlK",
+    "batch_size": 15,
+    "folders": {},
+    "packs": {
+      "mechanical-bee-v1": {
+        "theme_hash": "0dd02f07e5f404f567c4decbe20df112e3aca67dff2c3b6b27c9f19a542657f2",
+        "character_status": "READY",
+        "files": 30
+      },
+      "windup-monkey-v1": {
+        "theme_hash": "a5eba059bd0345a54c09c1b0d720f36b9366bb75b9e503e58402d3c2be959ef6",
+        "character_status": "READY",
+        "files": 30
+      },
+      "diving-otter-v1": {
+        "theme_hash": "e45e46881d1b5210fbd21449190f5e46e5b32eb292278ee37b954aaa2d5f717a",
+        "character_status": "AWAITING_ASSET",
+        "files": 18
+      },
+      "sheep-inventor-v1": {
+        "theme_hash": "f333795abb3b29cbad893979cba5d099dbe466e1744c1e04f858de6606c8d417",
+        "character_status": "READY",
+        "files": 30
+      },
+      "shroom-scholar-v1": {
+        "theme_hash": "5129db13e62bbcb2a31f47e95bf96a4834b5156523da25b3f69b6ea90987730e",
+        "character_status": "READY",
+        "files": 30
+      },
+      "squirrel-aviator-v1": {
+        "theme_hash": "7ca71fea3e4c8ad7eeb627186529a42eca9599b476a59d5fd697407891446520",
+        "character_status": "READY",
+        "files": 30
+      }
+    },
+    "totals": {
+      "items": 236,
+      "uploads": 176,
+      "copies": 60,
+      "done": 0,
+      "pending": 236
+    },
+    "items": [
+      {
+        "rel": "02_THEME_PACKS/mechanical-bee-v1/characters/colour/badge_star.png",
+        "method": "upload",
+        "bytes": 186350,
+        "md5": "1f25ce9fb30b236d93b8195ae9da1438",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/mechanical-bee-v1/characters/colour/celebrating.png",
+        "method": "upload",
+        "bytes": 1613126,
+        "md5": "4ab0ca2fa4f224868dc81a2831371ecb",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/mechanical-bee-v1/characters/colour/explaining.png",
+        "method": "upload",
+        "bytes": 189101,
+        "md5": "2933facea8893c6793b6467c55589273",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/mechanical-bee-v1/characters/colour/happy.png",
+        "method": "upload",
+        "bytes": 245651,
+        "md5": "e57f70e2753459c6d15a1b3f5ad013c6",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/mechanical-bee-v1/characters/colour/thinking.png",
+        "method": "upload",
+        "bytes": 192599,
+        "md5": "7fb9851bfb824137926e78fe0064a1c6",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/mechanical-bee-v1/characters/colour/warning.png",
+        "method": "upload",
+        "bytes": 237266,
+        "md5": "701a6c5a404059609415b46a4c84e2ca",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/mechanical-bee-v1/characters/lineart/badge_star.png",
+        "method": "upload",
+        "bytes": 68742,
+        "md5": "e25be682f69e5d8d7c17cb182451ec30",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/mechanical-bee-v1/characters/lineart/celebrating.png",
+        "method": "upload",
+        "bytes": 648721,
+        "md5": "c6db5ef910d3f530ff042687e6e999d9",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/mechanical-bee-v1/characters/lineart/explaining.png",
+        "method": "upload",
+        "bytes": 70451,
+        "md5": "bdecf4e9639f1bdcd6343a8c4ec25a43",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/mechanical-bee-v1/characters/lineart/happy.png",
+        "method": "upload",
+        "bytes": 93692,
+        "md5": "df2a3f848f70ecfbe7fe6a5c0bb7ef6d",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/mechanical-bee-v1/characters/lineart/thinking.png",
+        "method": "upload",
+        "bytes": 63517,
+        "md5": "a8c60a8f8185171c7f0d5cfc04163a50",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/mechanical-bee-v1/characters/lineart/warning.png",
+        "method": "upload",
+        "bytes": 87892,
+        "md5": "e7a072bf651405af5f3c4f93c93c64aa",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/mechanical-bee-v1/editions/full-colour.css",
+        "method": "upload",
+        "bytes": 2996,
+        "md5": "72763c7f2dc00a2b09629b8ea6bcd1e2",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/mechanical-bee-v1/editions/ink-saving.css",
+        "method": "upload",
+        "bytes": 17447,
+        "md5": "1ca118e88c1f39a83e3273fcdfdce18e",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/mechanical-bee-v1/fonts/Inter-400.woff2",
+        "method": "copy",
+        "bytes": 23664,
+        "md5": "da03732a27e16543f09d6a6a62b0cdd4",
+        "source_id": "1HOQAjCQr2JfNVM9dbAE0HP21X6i8IDsZ",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/mechanical-bee-v1/fonts/Inter-700.woff2",
+        "method": "copy",
+        "bytes": 24356,
+        "md5": "8ca0a51552960933d0fd52c19175cbe9",
+        "source_id": "1VFCNltGr_0H8DGnKXsSay7JkFFmvJdwi",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/mechanical-bee-v1/fonts/JetBrainsMono-400.woff2",
+        "method": "copy",
+        "bytes": 21168,
+        "md5": "caf0dfde4e448468f09b7bed230206a4",
+        "source_id": "11ztpygwmbNzUQLfx9OSjfpL1LcySGoYg",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/mechanical-bee-v1/fonts/SourceSerif4-400.woff2",
+        "method": "copy",
+        "bytes": 20088,
+        "md5": "95bbd98f2b3cca6506dc39a6d8ee6359",
+        "source_id": "1eVM8HvIWsvzh4LRH5XgBGsyBGlMaJwNZ",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/mechanical-bee-v1/fonts/SourceSerif4-700.woff2",
+        "method": "copy",
+        "bytes": 21716,
+        "md5": "45959eeff97fa14268451db490d5d187",
+        "source_id": "14KbgMA5KRPOVpNia3z2K2ij7q2UFJT0k",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/mechanical-bee-v1/layouts/cover.json",
+        "method": "copy",
+        "bytes": 497,
+        "md5": "c7e5e39cb27fdb42c07eb7eacb025b93",
+        "source_id": "1EDBIgsK3uwPWNLBxYys1TRQEmcXBGJ5y",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/mechanical-bee-v1/layouts/editorial-v1.1.css",
+        "method": "copy",
+        "bytes": null,
+        "md5": "d708f9adb4633518140f80e25554a0ec",
+        "source_id": "1jo74tcUrB2Aax7p1Tx5ktbX8CTr0MebM",
+        "local": "drive-only",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/mechanical-bee-v1/layouts/inherited-from-template.json",
+        "method": "upload",
+        "bytes": 1013,
+        "md5": "70afab986a70c66aa4efa20e768864c2",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/mechanical-bee-v1/layouts/layout.html",
+        "method": "copy",
+        "bytes": 3018,
+        "md5": "53ae280f8a560d52f84f80436f68a8ba",
+        "source_id": "1Kf7Sk8XjrNnlkELeGGNmLyFIV1k75Wsv",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/mechanical-bee-v1/layouts/paged.css",
+        "method": "copy",
+        "bytes": null,
+        "md5": "f8b4d922cb543b8a97ba4f4c20fbb457",
+        "source_id": "16OGd6fQD4zewye_sxi7OaRRTo1LBiFAs",
+        "local": "drive-only",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/mechanical-bee-v1/layouts/README.md",
+        "method": "copy",
+        "bytes": 6067,
+        "md5": "4c739505c4d5b40fd61a65603625f928",
+        "source_id": "1akihHH3Iu_KSys2FTys03ruZCY0e0Pj0",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/mechanical-bee-v1/LICENSES.md",
+        "method": "upload",
+        "bytes": 709,
+        "md5": "262f45382efe6bc9e674741c3557637d",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/mechanical-bee-v1/README.md",
+        "method": "upload",
+        "bytes": 1783,
+        "md5": "113a8912a82671969136426ed632abdb",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/mechanical-bee-v1/character-manifest.json",
+        "method": "upload",
+        "bytes": 7745,
+        "md5": "5f66295e298e1817a1ffe505bb223150",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/mechanical-bee-v1/theme.json",
+        "method": "upload",
+        "bytes": 8473,
+        "md5": "749a3e0a71039551ea00aa2dc059bdef",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/mechanical-bee-v1/theme-pack.complete.json",
+        "method": "upload",
+        "bytes": 4534,
+        "md5": "e5b141eb432a99cf7de3d0b671ea597c",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/windup-monkey-v1/characters/colour/badge_star.png",
+        "method": "upload",
+        "bytes": 274570,
+        "md5": "b3a18f3133b1f441f7638dfccaed0ce6",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/windup-monkey-v1/characters/colour/celebrating.png",
+        "method": "upload",
+        "bytes": 1348613,
+        "md5": "d482389efaaf16cdfd1e779dd6014894",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/windup-monkey-v1/characters/colour/explaining.png",
+        "method": "upload",
+        "bytes": 237932,
+        "md5": "e5e95c5e1288dea52879a3e9995c2264",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/windup-monkey-v1/characters/colour/happy.png",
+        "method": "upload",
+        "bytes": 232735,
+        "md5": "ce719fdd15f9163ce59aa80bf92a3510",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/windup-monkey-v1/characters/colour/thinking.png",
+        "method": "upload",
+        "bytes": 179313,
+        "md5": "4a44fa662b664e9d102e448074e42dff",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/windup-monkey-v1/characters/colour/warning.png",
+        "method": "upload",
+        "bytes": 272013,
+        "md5": "bf7bf336faa4cc6d32aecbeb344de769",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/windup-monkey-v1/characters/lineart/badge_star.png",
+        "method": "upload",
+        "bytes": 82344,
+        "md5": "71a06316308cd4b07b4665d25ad3365c",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/windup-monkey-v1/characters/lineart/celebrating.png",
+        "method": "upload",
+        "bytes": 457903,
+        "md5": "44ab359e9526deec25cf858671d37133",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/windup-monkey-v1/characters/lineart/explaining.png",
+        "method": "upload",
+        "bytes": 74441,
+        "md5": "d0f934ff42a8377e560d363b71cc54e0",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/windup-monkey-v1/characters/lineart/happy.png",
+        "method": "upload",
+        "bytes": 71258,
+        "md5": "0a501e281f040632666b6f85c7cad6b4",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/windup-monkey-v1/characters/lineart/thinking.png",
+        "method": "upload",
+        "bytes": 51801,
+        "md5": "c020ff5d07b1b21c356274116f718627",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/windup-monkey-v1/characters/lineart/warning.png",
+        "method": "upload",
+        "bytes": 83459,
+        "md5": "a3a020afbf9d28dd80e74fa9fab89692",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/windup-monkey-v1/editions/full-colour.css",
+        "method": "upload",
+        "bytes": 2986,
+        "md5": "45dcfbd72fc488038f13d8c7a53ec4ff",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/windup-monkey-v1/editions/ink-saving.css",
+        "method": "upload",
+        "bytes": 17446,
+        "md5": "6a9dbdfbbf7c2e39cc8dcb6399edebdc",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/windup-monkey-v1/fonts/Inter-400.woff2",
+        "method": "copy",
+        "bytes": 23664,
+        "md5": "da03732a27e16543f09d6a6a62b0cdd4",
+        "source_id": "1HOQAjCQr2JfNVM9dbAE0HP21X6i8IDsZ",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/windup-monkey-v1/fonts/Inter-700.woff2",
+        "method": "copy",
+        "bytes": 24356,
+        "md5": "8ca0a51552960933d0fd52c19175cbe9",
+        "source_id": "1VFCNltGr_0H8DGnKXsSay7JkFFmvJdwi",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/windup-monkey-v1/fonts/JetBrainsMono-400.woff2",
+        "method": "copy",
+        "bytes": 21168,
+        "md5": "caf0dfde4e448468f09b7bed230206a4",
+        "source_id": "11ztpygwmbNzUQLfx9OSjfpL1LcySGoYg",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/windup-monkey-v1/fonts/SourceSerif4-400.woff2",
+        "method": "copy",
+        "bytes": 20088,
+        "md5": "95bbd98f2b3cca6506dc39a6d8ee6359",
+        "source_id": "1eVM8HvIWsvzh4LRH5XgBGsyBGlMaJwNZ",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/windup-monkey-v1/fonts/SourceSerif4-700.woff2",
+        "method": "copy",
+        "bytes": 21716,
+        "md5": "45959eeff97fa14268451db490d5d187",
+        "source_id": "14KbgMA5KRPOVpNia3z2K2ij7q2UFJT0k",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/windup-monkey-v1/layouts/cover.json",
+        "method": "copy",
+        "bytes": 497,
+        "md5": "c7e5e39cb27fdb42c07eb7eacb025b93",
+        "source_id": "1EDBIgsK3uwPWNLBxYys1TRQEmcXBGJ5y",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/windup-monkey-v1/layouts/editorial-v1.1.css",
+        "method": "copy",
+        "bytes": null,
+        "md5": "d708f9adb4633518140f80e25554a0ec",
+        "source_id": "1jo74tcUrB2Aax7p1Tx5ktbX8CTr0MebM",
+        "local": "drive-only",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/windup-monkey-v1/layouts/inherited-from-template.json",
+        "method": "upload",
+        "bytes": 1013,
+        "md5": "70afab986a70c66aa4efa20e768864c2",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/windup-monkey-v1/layouts/layout.html",
+        "method": "copy",
+        "bytes": 3018,
+        "md5": "53ae280f8a560d52f84f80436f68a8ba",
+        "source_id": "1Kf7Sk8XjrNnlkELeGGNmLyFIV1k75Wsv",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/windup-monkey-v1/layouts/paged.css",
+        "method": "copy",
+        "bytes": null,
+        "md5": "f8b4d922cb543b8a97ba4f4c20fbb457",
+        "source_id": "16OGd6fQD4zewye_sxi7OaRRTo1LBiFAs",
+        "local": "drive-only",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/windup-monkey-v1/layouts/README.md",
+        "method": "copy",
+        "bytes": 6067,
+        "md5": "4c739505c4d5b40fd61a65603625f928",
+        "source_id": "1akihHH3Iu_KSys2FTys03ruZCY0e0Pj0",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/windup-monkey-v1/LICENSES.md",
+        "method": "upload",
+        "bytes": 733,
+        "md5": "7c785dd579085a927963e798317e54e0",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/windup-monkey-v1/README.md",
+        "method": "upload",
+        "bytes": 1772,
+        "md5": "9a15a5eb7c86ce0699399c3a89e307cb",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/windup-monkey-v1/character-manifest.json",
+        "method": "upload",
+        "bytes": 7896,
+        "md5": "2897b35cc9a820742b52856163459764",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/windup-monkey-v1/theme.json",
+        "method": "upload",
+        "bytes": 8440,
+        "md5": "00e3b81368c1ae4d5ad0c2bdb305c592",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/windup-monkey-v1/theme-pack.complete.json",
+        "method": "upload",
+        "bytes": 4533,
+        "md5": "3b9c9f246246f02c451d9894b989d488",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/diving-otter-v1/editions/full-colour.css",
+        "method": "upload",
+        "bytes": 2947,
+        "md5": "410f2a22336116639e4d07361ccd43de",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/diving-otter-v1/editions/ink-saving.css",
+        "method": "upload",
+        "bytes": 17445,
+        "md5": "f7246032f972aad783382fb50a06e7e4",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/diving-otter-v1/fonts/Inter-400.woff2",
+        "method": "copy",
+        "bytes": 23664,
+        "md5": "da03732a27e16543f09d6a6a62b0cdd4",
+        "source_id": "1HOQAjCQr2JfNVM9dbAE0HP21X6i8IDsZ",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/diving-otter-v1/fonts/Inter-700.woff2",
+        "method": "copy",
+        "bytes": 24356,
+        "md5": "8ca0a51552960933d0fd52c19175cbe9",
+        "source_id": "1VFCNltGr_0H8DGnKXsSay7JkFFmvJdwi",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/diving-otter-v1/fonts/JetBrainsMono-400.woff2",
+        "method": "copy",
+        "bytes": 21168,
+        "md5": "caf0dfde4e448468f09b7bed230206a4",
+        "source_id": "11ztpygwmbNzUQLfx9OSjfpL1LcySGoYg",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/diving-otter-v1/fonts/SourceSerif4-400.woff2",
+        "method": "copy",
+        "bytes": 20088,
+        "md5": "95bbd98f2b3cca6506dc39a6d8ee6359",
+        "source_id": "1eVM8HvIWsvzh4LRH5XgBGsyBGlMaJwNZ",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/diving-otter-v1/fonts/SourceSerif4-700.woff2",
+        "method": "copy",
+        "bytes": 21716,
+        "md5": "45959eeff97fa14268451db490d5d187",
+        "source_id": "14KbgMA5KRPOVpNia3z2K2ij7q2UFJT0k",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/diving-otter-v1/layouts/cover.json",
+        "method": "copy",
+        "bytes": 497,
+        "md5": "c7e5e39cb27fdb42c07eb7eacb025b93",
+        "source_id": "1EDBIgsK3uwPWNLBxYys1TRQEmcXBGJ5y",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/diving-otter-v1/layouts/editorial-v1.1.css",
+        "method": "copy",
+        "bytes": null,
+        "md5": "d708f9adb4633518140f80e25554a0ec",
+        "source_id": "1jo74tcUrB2Aax7p1Tx5ktbX8CTr0MebM",
+        "local": "drive-only",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/diving-otter-v1/layouts/inherited-from-template.json",
+        "method": "upload",
+        "bytes": 1013,
+        "md5": "70afab986a70c66aa4efa20e768864c2",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/diving-otter-v1/layouts/layout.html",
+        "method": "copy",
+        "bytes": 3018,
+        "md5": "53ae280f8a560d52f84f80436f68a8ba",
+        "source_id": "1Kf7Sk8XjrNnlkELeGGNmLyFIV1k75Wsv",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/diving-otter-v1/layouts/paged.css",
+        "method": "copy",
+        "bytes": null,
+        "md5": "f8b4d922cb543b8a97ba4f4c20fbb457",
+        "source_id": "16OGd6fQD4zewye_sxi7OaRRTo1LBiFAs",
+        "local": "drive-only",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/diving-otter-v1/layouts/README.md",
+        "method": "copy",
+        "bytes": 6067,
+        "md5": "4c739505c4d5b40fd61a65603625f928",
+        "source_id": "1akihHH3Iu_KSys2FTys03ruZCY0e0Pj0",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/diving-otter-v1/LICENSES.md",
+        "method": "upload",
+        "bytes": 709,
+        "md5": "9d9c671324ea415a7be245ec32a54d79",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/diving-otter-v1/README.md",
+        "method": "upload",
+        "bytes": 2019,
+        "md5": "a0879f4a2b8369369f942620687b6ae4",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/diving-otter-v1/character-manifest.json",
+        "method": "upload",
+        "bytes": 5371,
+        "md5": "655c77137d44b309ed3193be620e6ede",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/diving-otter-v1/theme.json",
+        "method": "upload",
+        "bytes": 7212,
+        "md5": "3bfc8b504b45726349b532f78a3d68ef",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/diving-otter-v1/theme-pack.complete.json",
+        "method": "upload",
+        "bytes": 2801,
+        "md5": "aebd97a0a8a2c8296917b11d0f1ab6dc",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/sheep-inventor-v1/characters/colour/badge_star.png",
+        "method": "upload",
+        "bytes": 251468,
+        "md5": "9cbe68d80684d8879e9b491d37c919b6",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/sheep-inventor-v1/characters/colour/celebrating.png",
+        "method": "upload",
+        "bytes": 1438036,
+        "md5": "c0e97eb502dc0e6d6e2945742a8f2445",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/sheep-inventor-v1/characters/colour/explaining.png",
+        "method": "upload",
+        "bytes": 246587,
+        "md5": "bb40a459c85e550269a35f3424eee13e",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/sheep-inventor-v1/characters/colour/happy.png",
+        "method": "upload",
+        "bytes": 215218,
+        "md5": "d0d4afd938995eb7c095595d5f63bc0c",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/sheep-inventor-v1/characters/colour/thinking.png",
+        "method": "upload",
+        "bytes": 224751,
+        "md5": "ff89b24f62f7f6f489f1417e4a030736",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/sheep-inventor-v1/characters/colour/warning.png",
+        "method": "upload",
+        "bytes": 268205,
+        "md5": "01c142a2734c06d00fc054cee1e2a108",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/sheep-inventor-v1/characters/lineart/badge_star.png",
+        "method": "upload",
+        "bytes": 85484,
+        "md5": "e5154b40ff55b360fa0079e6b3384a7a",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/sheep-inventor-v1/characters/lineart/celebrating.png",
+        "method": "upload",
+        "bytes": 523519,
+        "md5": "b084d492d5325703b6bef977127b4b48",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/sheep-inventor-v1/characters/lineart/explaining.png",
+        "method": "upload",
+        "bytes": 78470,
+        "md5": "5643a54ce04f887255fffc7b2ec125ed",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/sheep-inventor-v1/characters/lineart/happy.png",
+        "method": "upload",
+        "bytes": 72221,
+        "md5": "95b4358dcd8c24a285e072702060314b",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/sheep-inventor-v1/characters/lineart/thinking.png",
+        "method": "upload",
+        "bytes": 77404,
+        "md5": "7751d87b9f3edb3ca3d125b6ed877e92",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/sheep-inventor-v1/characters/lineart/warning.png",
+        "method": "upload",
+        "bytes": 77327,
+        "md5": "b91f5ff5ce19fde1f2643fe559d1122e",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/sheep-inventor-v1/editions/full-colour.css",
+        "method": "upload",
+        "bytes": 3043,
+        "md5": "0aa6678495c6e42522c9ecf91b65b0c4",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/sheep-inventor-v1/editions/ink-saving.css",
+        "method": "upload",
+        "bytes": 17447,
+        "md5": "018acbbd752dcfedc97bf926afe2e5a7",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/sheep-inventor-v1/fonts/Inter-400.woff2",
+        "method": "copy",
+        "bytes": 23664,
+        "md5": "da03732a27e16543f09d6a6a62b0cdd4",
+        "source_id": "1HOQAjCQr2JfNVM9dbAE0HP21X6i8IDsZ",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/sheep-inventor-v1/fonts/Inter-700.woff2",
+        "method": "copy",
+        "bytes": 24356,
+        "md5": "8ca0a51552960933d0fd52c19175cbe9",
+        "source_id": "1VFCNltGr_0H8DGnKXsSay7JkFFmvJdwi",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/sheep-inventor-v1/fonts/JetBrainsMono-400.woff2",
+        "method": "copy",
+        "bytes": 21168,
+        "md5": "caf0dfde4e448468f09b7bed230206a4",
+        "source_id": "11ztpygwmbNzUQLfx9OSjfpL1LcySGoYg",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/sheep-inventor-v1/fonts/SourceSerif4-400.woff2",
+        "method": "copy",
+        "bytes": 20088,
+        "md5": "95bbd98f2b3cca6506dc39a6d8ee6359",
+        "source_id": "1eVM8HvIWsvzh4LRH5XgBGsyBGlMaJwNZ",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/sheep-inventor-v1/fonts/SourceSerif4-700.woff2",
+        "method": "copy",
+        "bytes": 21716,
+        "md5": "45959eeff97fa14268451db490d5d187",
+        "source_id": "14KbgMA5KRPOVpNia3z2K2ij7q2UFJT0k",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/sheep-inventor-v1/layouts/cover.json",
+        "method": "copy",
+        "bytes": 497,
+        "md5": "c7e5e39cb27fdb42c07eb7eacb025b93",
+        "source_id": "1EDBIgsK3uwPWNLBxYys1TRQEmcXBGJ5y",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/sheep-inventor-v1/layouts/editorial-v1.1.css",
+        "method": "copy",
+        "bytes": null,
+        "md5": "d708f9adb4633518140f80e25554a0ec",
+        "source_id": "1jo74tcUrB2Aax7p1Tx5ktbX8CTr0MebM",
+        "local": "drive-only",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/sheep-inventor-v1/layouts/inherited-from-template.json",
+        "method": "upload",
+        "bytes": 1013,
+        "md5": "70afab986a70c66aa4efa20e768864c2",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/sheep-inventor-v1/layouts/layout.html",
+        "method": "copy",
+        "bytes": 3018,
+        "md5": "53ae280f8a560d52f84f80436f68a8ba",
+        "source_id": "1Kf7Sk8XjrNnlkELeGGNmLyFIV1k75Wsv",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/sheep-inventor-v1/layouts/paged.css",
+        "method": "copy",
+        "bytes": null,
+        "md5": "f8b4d922cb543b8a97ba4f4c20fbb457",
+        "source_id": "16OGd6fQD4zewye_sxi7OaRRTo1LBiFAs",
+        "local": "drive-only",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/sheep-inventor-v1/layouts/README.md",
+        "method": "copy",
+        "bytes": 6067,
+        "md5": "4c739505c4d5b40fd61a65603625f928",
+        "source_id": "1akihHH3Iu_KSys2FTys03ruZCY0e0Pj0",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/sheep-inventor-v1/LICENSES.md",
+        "method": "upload",
+        "bytes": 719,
+        "md5": "ed09ba12b32b35557814e3cd36a8461b",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/sheep-inventor-v1/README.md",
+        "method": "upload",
+        "bytes": 1829,
+        "md5": "425db4d791c8829a953f42043b2df4ec",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/sheep-inventor-v1/character-manifest.json",
+        "method": "upload",
+        "bytes": 7801,
+        "md5": "52f8cb3f828c62ee7c637ce6a776fbbf",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/sheep-inventor-v1/theme.json",
+        "method": "upload",
+        "bytes": 8424,
+        "md5": "dcddfa84b798bc339167f096cc81595a",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/sheep-inventor-v1/theme-pack.complete.json",
+        "method": "upload",
+        "bytes": 4534,
+        "md5": "ff93fe645c6dcba48c15725b8c4e3bbc",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/shroom-scholar-v1/characters/colour/badge_star.png",
+        "method": "upload",
+        "bytes": 187372,
+        "md5": "e15094846948eb850edc821e807ad300",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/shroom-scholar-v1/characters/colour/celebrating.png",
+        "method": "upload",
+        "bytes": 1241949,
+        "md5": "5f3b833c8cb35db201eb6045808132f7",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/shroom-scholar-v1/characters/colour/explaining.png",
+        "method": "upload",
+        "bytes": 206727,
+        "md5": "82892492709866d0d76e5751b73e466b",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/shroom-scholar-v1/characters/colour/happy.png",
+        "method": "upload",
+        "bytes": 177569,
+        "md5": "b1b91cede29fb4875908473b2152871c",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/shroom-scholar-v1/characters/colour/thinking.png",
+        "method": "upload",
+        "bytes": 167127,
+        "md5": "938457fa8586b5d4344b394f0870a267",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/shroom-scholar-v1/characters/colour/warning.png",
+        "method": "upload",
+        "bytes": 190561,
+        "md5": "a38a81482a0e8f9ba472e9dd61d5b216",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/shroom-scholar-v1/characters/lineart/badge_star.png",
+        "method": "upload",
+        "bytes": 69977,
+        "md5": "84086bdc548f4794d1cabc9e29957733",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/shroom-scholar-v1/characters/lineart/celebrating.png",
+        "method": "upload",
+        "bytes": 512462,
+        "md5": "0ea9e322049510b87b81412c3e6add99",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/shroom-scholar-v1/characters/lineart/explaining.png",
+        "method": "upload",
+        "bytes": 82107,
+        "md5": "ec77e53499bb9d73552c58548d70732b",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/shroom-scholar-v1/characters/lineart/happy.png",
+        "method": "upload",
+        "bytes": 74062,
+        "md5": "38b1b32361d44a254361b6240cf6aed2",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/shroom-scholar-v1/characters/lineart/thinking.png",
+        "method": "upload",
+        "bytes": 64978,
+        "md5": "73af8d8e13dc0915e27d5a2445bbb392",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/shroom-scholar-v1/characters/lineart/warning.png",
+        "method": "upload",
+        "bytes": 69463,
+        "md5": "6afc3f6219caae41dc82f7642c854196",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/shroom-scholar-v1/editions/full-colour.css",
+        "method": "upload",
+        "bytes": 3015,
+        "md5": "7f4f73d25969368e93e7b628e37c6d7e",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/shroom-scholar-v1/editions/ink-saving.css",
+        "method": "upload",
+        "bytes": 17447,
+        "md5": "8e61f32f73556416abee10e62e97fc6d",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/shroom-scholar-v1/fonts/Inter-400.woff2",
+        "method": "copy",
+        "bytes": 23664,
+        "md5": "da03732a27e16543f09d6a6a62b0cdd4",
+        "source_id": "1HOQAjCQr2JfNVM9dbAE0HP21X6i8IDsZ",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/shroom-scholar-v1/fonts/Inter-700.woff2",
+        "method": "copy",
+        "bytes": 24356,
+        "md5": "8ca0a51552960933d0fd52c19175cbe9",
+        "source_id": "1VFCNltGr_0H8DGnKXsSay7JkFFmvJdwi",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/shroom-scholar-v1/fonts/JetBrainsMono-400.woff2",
+        "method": "copy",
+        "bytes": 21168,
+        "md5": "caf0dfde4e448468f09b7bed230206a4",
+        "source_id": "11ztpygwmbNzUQLfx9OSjfpL1LcySGoYg",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/shroom-scholar-v1/fonts/SourceSerif4-400.woff2",
+        "method": "copy",
+        "bytes": 20088,
+        "md5": "95bbd98f2b3cca6506dc39a6d8ee6359",
+        "source_id": "1eVM8HvIWsvzh4LRH5XgBGsyBGlMaJwNZ",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/shroom-scholar-v1/fonts/SourceSerif4-700.woff2",
+        "method": "copy",
+        "bytes": 21716,
+        "md5": "45959eeff97fa14268451db490d5d187",
+        "source_id": "14KbgMA5KRPOVpNia3z2K2ij7q2UFJT0k",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/shroom-scholar-v1/layouts/cover.json",
+        "method": "copy",
+        "bytes": 497,
+        "md5": "c7e5e39cb27fdb42c07eb7eacb025b93",
+        "source_id": "1EDBIgsK3uwPWNLBxYys1TRQEmcXBGJ5y",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/shroom-scholar-v1/layouts/editorial-v1.1.css",
+        "method": "copy",
+        "bytes": null,
+        "md5": "d708f9adb4633518140f80e25554a0ec",
+        "source_id": "1jo74tcUrB2Aax7p1Tx5ktbX8CTr0MebM",
+        "local": "drive-only",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/shroom-scholar-v1/layouts/inherited-from-template.json",
+        "method": "upload",
+        "bytes": 1013,
+        "md5": "70afab986a70c66aa4efa20e768864c2",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/shroom-scholar-v1/layouts/layout.html",
+        "method": "copy",
+        "bytes": 3018,
+        "md5": "53ae280f8a560d52f84f80436f68a8ba",
+        "source_id": "1Kf7Sk8XjrNnlkELeGGNmLyFIV1k75Wsv",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/shroom-scholar-v1/layouts/paged.css",
+        "method": "copy",
+        "bytes": null,
+        "md5": "f8b4d922cb543b8a97ba4f4c20fbb457",
+        "source_id": "16OGd6fQD4zewye_sxi7OaRRTo1LBiFAs",
+        "local": "drive-only",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/shroom-scholar-v1/layouts/README.md",
+        "method": "copy",
+        "bytes": 6067,
+        "md5": "4c739505c4d5b40fd61a65603625f928",
+        "source_id": "1akihHH3Iu_KSys2FTys03ruZCY0e0Pj0",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/shroom-scholar-v1/LICENSES.md",
+        "method": "upload",
+        "bytes": 733,
+        "md5": "25e1101922d01309ff14addcbed8209f",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/shroom-scholar-v1/README.md",
+        "method": "upload",
+        "bytes": 1800,
+        "md5": "6b2c43788787dc62b0b9e6da0d4a5030",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/shroom-scholar-v1/character-manifest.json",
+        "method": "upload",
+        "bytes": 7886,
+        "md5": "7c156beafa833bf9ef085488f72ba850",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/shroom-scholar-v1/theme.json",
+        "method": "upload",
+        "bytes": 8446,
+        "md5": "9a6296915ab25b66c6f16f7c0bd7ff61",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/shroom-scholar-v1/theme-pack.complete.json",
+        "method": "upload",
+        "bytes": 4534,
+        "md5": "0b7555b4ca61382ff4db7fd34b0cd96d",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/squirrel-aviator-v1/characters/colour/badge_star.png",
+        "method": "upload",
+        "bytes": 237971,
+        "md5": "cdb0ef05fb290d7e306c16e7566e40be",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/squirrel-aviator-v1/characters/colour/celebrating.png",
+        "method": "upload",
+        "bytes": 1225473,
+        "md5": "6f9159a3b5ee75e654edfacc1736017d",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/squirrel-aviator-v1/characters/colour/explaining.png",
+        "method": "upload",
+        "bytes": 236783,
+        "md5": "fe4f5e7c4cc17df94d569a3a3ec5945a",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/squirrel-aviator-v1/characters/colour/happy.png",
+        "method": "upload",
+        "bytes": 227299,
+        "md5": "394fdce6ded12adbb1973f72ddc1d671",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/squirrel-aviator-v1/characters/colour/thinking.png",
+        "method": "upload",
+        "bytes": 186800,
+        "md5": "d72a48d8ee3ed52531c2761eb5736051",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/squirrel-aviator-v1/characters/colour/warning.png",
+        "method": "upload",
+        "bytes": 254463,
+        "md5": "c06b0d024ddd2fb0c394fb1ac7a771dd",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/squirrel-aviator-v1/characters/lineart/badge_star.png",
+        "method": "upload",
+        "bytes": 87114,
+        "md5": "50d526a671107c64f782b1f022e018e3",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/squirrel-aviator-v1/characters/lineart/celebrating.png",
+        "method": "upload",
+        "bytes": 462318,
+        "md5": "fe878884341c8af75565074183b83a40",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/squirrel-aviator-v1/characters/lineart/explaining.png",
+        "method": "upload",
+        "bytes": 92965,
+        "md5": "abf28f1d10bfdf9c7852b224debd10c2",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/squirrel-aviator-v1/characters/lineart/happy.png",
+        "method": "upload",
+        "bytes": 79236,
+        "md5": "e60ea3164492031546b64229835e6147",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/squirrel-aviator-v1/characters/lineart/thinking.png",
+        "method": "upload",
+        "bytes": 66860,
+        "md5": "6075103002bf56a69f0867ea80b40a72",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/squirrel-aviator-v1/characters/lineart/warning.png",
+        "method": "upload",
+        "bytes": 96895,
+        "md5": "aa60a162d0722a7d2ef60c65551ebada",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/squirrel-aviator-v1/editions/full-colour.css",
+        "method": "upload",
+        "bytes": 3082,
+        "md5": "c09680ebe690a1209da86946a5b3961a",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/squirrel-aviator-v1/editions/ink-saving.css",
+        "method": "upload",
+        "bytes": 17449,
+        "md5": "ef555c3d32ce3151777a3bdd2c6ed422",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/squirrel-aviator-v1/fonts/Inter-400.woff2",
+        "method": "copy",
+        "bytes": 23664,
+        "md5": "da03732a27e16543f09d6a6a62b0cdd4",
+        "source_id": "1HOQAjCQr2JfNVM9dbAE0HP21X6i8IDsZ",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/squirrel-aviator-v1/fonts/Inter-700.woff2",
+        "method": "copy",
+        "bytes": 24356,
+        "md5": "8ca0a51552960933d0fd52c19175cbe9",
+        "source_id": "1VFCNltGr_0H8DGnKXsSay7JkFFmvJdwi",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/squirrel-aviator-v1/fonts/JetBrainsMono-400.woff2",
+        "method": "copy",
+        "bytes": 21168,
+        "md5": "caf0dfde4e448468f09b7bed230206a4",
+        "source_id": "11ztpygwmbNzUQLfx9OSjfpL1LcySGoYg",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/squirrel-aviator-v1/fonts/SourceSerif4-400.woff2",
+        "method": "copy",
+        "bytes": 20088,
+        "md5": "95bbd98f2b3cca6506dc39a6d8ee6359",
+        "source_id": "1eVM8HvIWsvzh4LRH5XgBGsyBGlMaJwNZ",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/squirrel-aviator-v1/fonts/SourceSerif4-700.woff2",
+        "method": "copy",
+        "bytes": 21716,
+        "md5": "45959eeff97fa14268451db490d5d187",
+        "source_id": "14KbgMA5KRPOVpNia3z2K2ij7q2UFJT0k",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/squirrel-aviator-v1/layouts/cover.json",
+        "method": "copy",
+        "bytes": 497,
+        "md5": "c7e5e39cb27fdb42c07eb7eacb025b93",
+        "source_id": "1EDBIgsK3uwPWNLBxYys1TRQEmcXBGJ5y",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/squirrel-aviator-v1/layouts/editorial-v1.1.css",
+        "method": "copy",
+        "bytes": null,
+        "md5": "d708f9adb4633518140f80e25554a0ec",
+        "source_id": "1jo74tcUrB2Aax7p1Tx5ktbX8CTr0MebM",
+        "local": "drive-only",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/squirrel-aviator-v1/layouts/inherited-from-template.json",
+        "method": "upload",
+        "bytes": 1013,
+        "md5": "70afab986a70c66aa4efa20e768864c2",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/squirrel-aviator-v1/layouts/layout.html",
+        "method": "copy",
+        "bytes": 3018,
+        "md5": "53ae280f8a560d52f84f80436f68a8ba",
+        "source_id": "1Kf7Sk8XjrNnlkELeGGNmLyFIV1k75Wsv",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/squirrel-aviator-v1/layouts/paged.css",
+        "method": "copy",
+        "bytes": null,
+        "md5": "f8b4d922cb543b8a97ba4f4c20fbb457",
+        "source_id": "16OGd6fQD4zewye_sxi7OaRRTo1LBiFAs",
+        "local": "drive-only",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/squirrel-aviator-v1/layouts/README.md",
+        "method": "copy",
+        "bytes": 6067,
+        "md5": "4c739505c4d5b40fd61a65603625f928",
+        "source_id": "1akihHH3Iu_KSys2FTys03ruZCY0e0Pj0",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/squirrel-aviator-v1/LICENSES.md",
+        "method": "upload",
+        "bytes": 752,
+        "md5": "e40961e522794d4a40d9de958e33b9d7",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/squirrel-aviator-v1/README.md",
+        "method": "upload",
+        "bytes": 1865,
+        "md5": "f625e2c915537123a33f2873d4f50163",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/squirrel-aviator-v1/character-manifest.json",
+        "method": "upload",
+        "bytes": 7995,
+        "md5": "1595806b6f5326ca5945ca809bbe1f6f",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/squirrel-aviator-v1/theme.json",
+        "method": "upload",
+        "bytes": 8412,
+        "md5": "dbf45891c30b6b0bb34d00c915e1b984",
+        "status": "pending"
+      },
+      {
+        "rel": "02_THEME_PACKS/squirrel-aviator-v1/theme-pack.complete.json",
+        "method": "upload",
+        "bytes": 4536,
+        "md5": "345d82a66231a93cc9497dc6b47e77e6",
+        "status": "pending"
+      },
+      {
+        "rel": "02_ARTWORK_BANK/A_MASTER_ELEMENT_PACK/03_math_objects/fraction-bar-quarters.png",
+        "method": "upload",
+        "bytes": 25615,
+        "md5": "1335c52cbc00172a9d2d92fa2c803995",
+        "status": "pending"
+      },
+      {
+        "rel": "02_ARTWORK_BANK/A_MASTER_ELEMENT_PACK/03_math_objects/fraction-blocks-two-thirds.png",
+        "method": "upload",
+        "bytes": 28083,
+        "md5": "4379b9bcafad8990cf22e0c2cf4d713d",
+        "status": "pending"
+      },
+      {
+        "rel": "02_ARTWORK_BANK/A_MASTER_ELEMENT_PACK/03_math_objects/fraction-circle-half.png",
+        "method": "upload",
+        "bytes": 24740,
+        "md5": "964f116d9f269e099fdf342dd7cd3b15",
+        "status": "pending"
+      },
+      {
+        "rel": "02_ARTWORK_BANK/A_MASTER_ELEMENT_PACK/03_math_objects/fraction-circle-three-quarters.png",
+        "method": "upload",
+        "bytes": 27041,
+        "md5": "9f8377c324144c77a870e4e7c72c43a3",
+        "status": "pending"
+      },
+      {
+        "rel": "02_ARTWORK_BANK/A_MASTER_ELEMENT_PACK/03_math_objects/fraction-tile-one-third.png",
+        "method": "upload",
+        "bytes": 22396,
+        "md5": "d9966c7971a75215dac9a6bf0f8badea",
+        "status": "pending"
+      },
+      {
+        "rel": "02_ARTWORK_BANK/A_MASTER_ELEMENT_PACK/03_math_objects/gear-compass-rose.png",
+        "method": "upload",
+        "bytes": 20862,
+        "md5": "369c45109c5d656e809390b968dd5699",
+        "status": "pending"
+      },
+      {
+        "rel": "02_ARTWORK_BANK/A_MASTER_ELEMENT_PACK/03_math_objects/numbers-pi-root.png",
+        "method": "upload",
+        "bytes": 19395,
+        "md5": "6f57783e35ebbce6e2d3794cb19784bf",
+        "status": "pending"
+      },
+      {
+        "rel": "02_ARTWORK_BANK/A_MASTER_ELEMENT_PACK/03_math_objects/operator-divide.png",
+        "method": "upload",
+        "bytes": 13825,
+        "md5": "2fd713b4a30d17d081fac3a0881a3085",
+        "status": "pending"
+      },
+      {
+        "rel": "02_ARTWORK_BANK/A_MASTER_ELEMENT_PACK/03_math_objects/operator-equals.png",
+        "method": "upload",
+        "bytes": 10717,
+        "md5": "6882f771739af1e9fc475f0699ce3a43",
+        "status": "pending"
+      },
+      {
+        "rel": "02_ARTWORK_BANK/A_MASTER_ELEMENT_PACK/03_math_objects/operator-minus.png",
+        "method": "upload",
+        "bytes": 5926,
+        "md5": "257fca3515348ba4aa7a2cce7b09b807",
+        "status": "pending"
+      },
+      {
+        "rel": "02_ARTWORK_BANK/A_MASTER_ELEMENT_PACK/03_math_objects/operator-multiply.png",
+        "method": "upload",
+        "bytes": 18850,
+        "md5": "dc78a19e116f88fb62806db6aae512bc",
+        "status": "pending"
+      },
+      {
+        "rel": "02_ARTWORK_BANK/A_MASTER_ELEMENT_PACK/03_math_objects/operator-plus.png",
+        "method": "upload",
+        "bytes": 13942,
+        "md5": "47cbdea0157b95222aec0377db4b6f96",
+        "status": "pending"
+      },
+      {
+        "rel": "02_ARTWORK_BANK/A_MASTER_ELEMENT_PACK/03_math_objects/solid-cone.png",
+        "method": "upload",
+        "bytes": 12362,
+        "md5": "20d7605b2c34a555ca3b6132f20dec09",
+        "status": "pending"
+      },
+      {
+        "rel": "02_ARTWORK_BANK/A_MASTER_ELEMENT_PACK/03_math_objects/solid-cube.png",
+        "method": "upload",
+        "bytes": 28349,
+        "md5": "870c1da995876a3bdc5e82b1efb7c93b",
+        "status": "pending"
+      },
+      {
+        "rel": "02_ARTWORK_BANK/A_MASTER_ELEMENT_PACK/03_math_objects/solid-dodecahedron.png",
+        "method": "upload",
+        "bytes": 31515,
+        "md5": "e5fe3428d577d8280fb8a6acc2a07333",
+        "status": "pending"
+      },
+      {
+        "rel": "02_ARTWORK_BANK/A_MASTER_ELEMENT_PACK/03_math_objects/solid-hexagonal-prism.png",
+        "method": "upload",
+        "bytes": 23752,
+        "md5": "9f06ea088cf2864b49804d32baf7a7cf",
+        "status": "pending"
+      },
+      {
+        "rel": "02_ARTWORK_BANK/A_MASTER_ELEMENT_PACK/03_math_objects/solid-icosahedron.png",
+        "method": "upload",
+        "bytes": 31588,
+        "md5": "676f28df6b5e51f89022e08792b7b314",
+        "status": "pending"
+      },
+      {
+        "rel": "02_ARTWORK_BANK/A_MASTER_ELEMENT_PACK/03_math_objects/solid-sphere.png",
+        "method": "upload",
+        "bytes": 16444,
+        "md5": "1231723ea686e4ae29d3550e5bece5d8",
+        "status": "pending"
+      },
+      {
+        "rel": "02_ARTWORK_BANK/A_MASTER_ELEMENT_PACK/03_math_objects/solid-tetrahedron.png",
+        "method": "upload",
+        "bytes": 23701,
+        "md5": "889966a09bda1af48de6b5167099d66b",
+        "status": "pending"
+      },
+      {
+        "rel": "02_ARTWORK_BANK/A_MASTER_ELEMENT_PACK/03_math_objects/sparkles.png",
+        "method": "upload",
+        "bytes": 10458,
+        "md5": "45edd4834092bdd131e6146dc9bdcb2c",
+        "status": "pending"
+      },
+      {
+        "rel": "02_ARTWORK_BANK/A_MASTER_ELEMENT_PACK/03_math_objects/symbol-infinity.png",
+        "method": "upload",
+        "bytes": 18854,
+        "md5": "727afe07a9f867c3a874c862a083538d",
+        "status": "pending"
+      },
+      {
+        "rel": "02_ARTWORK_BANK/A_MASTER_ELEMENT_PACK/03_math_objects/tool-abacus-rod.png",
+        "method": "upload",
+        "bytes": 14245,
+        "md5": "8eab8cc911d4bcc6990137cbd326afb0",
+        "status": "pending"
+      },
+      {
+        "rel": "02_ARTWORK_BANK/A_MASTER_ELEMENT_PACK/03_math_objects/tool-astrolabe.png",
+        "method": "upload",
+        "bytes": 42152,
+        "md5": "68c26b2333674b786b87fe646b78344e",
+        "status": "pending"
+      },
+      {
+        "rel": "02_ARTWORK_BANK/A_MASTER_ELEMENT_PACK/03_math_objects/tool-compass-divider.png",
+        "method": "upload",
+        "bytes": 24341,
+        "md5": "f20127ffbeb0523f9de02f45c61847de",
+        "status": "pending"
+      },
+      {
+        "rel": "02_ARTWORK_BANK/A_MASTER_ELEMENT_PACK/03_math_objects/tool-math-globe.png",
+        "method": "upload",
+        "bytes": 55460,
+        "md5": "9edb3592db12a5103aa5160f2ed158b8",
+        "status": "pending"
+      },
+      {
+        "rel": "02_ARTWORK_BANK/A_MASTER_ELEMENT_PACK/03_math_objects/tool-protractor.png",
+        "method": "upload",
+        "bytes": 29820,
+        "md5": "0878ce45ac37afe4c47a72a47e67c6d8",
+        "status": "pending"
+      },
+      {
+        "rel": "02_ARTWORK_BANK/A_MASTER_ELEMENT_PACK/03_math_objects/tool-ruler.png",
+        "method": "upload",
+        "bytes": 33897,
+        "md5": "864b2d99cd2b3b59a2f8e808af94ae9a",
+        "status": "pending"
+      },
+      {
+        "rel": "02_ARTWORK_BANK/A_MASTER_ELEMENT_PACK/05_level_badges/badge-year-1-ages-6-7.png",
+        "method": "upload",
+        "bytes": 35251,
+        "md5": "dd65c66c70f752bbc74aeaf0d17d6b55",
+        "status": "pending"
+      },
+      {
+        "rel": "02_ARTWORK_BANK/A_MASTER_ELEMENT_PACK/05_level_badges/badge-year-2-ages-7-8.png",
+        "method": "upload",
+        "bytes": 37332,
+        "md5": "0f3ee07b285a023644d564cec9086aab",
+        "status": "pending"
+      },
+      {
+        "rel": "02_ARTWORK_BANK/A_MASTER_ELEMENT_PACK/05_level_badges/badge-year-3-ages-8-9.png",
+        "method": "upload",
+        "bytes": 38051,
+        "md5": "3da787c3f481ea26e37cd9e89236d0cd",
+        "status": "pending"
+      },
+      {
+        "rel": "02_ARTWORK_BANK/A_MASTER_ELEMENT_PACK/05_level_badges/badge-year-4-ages-9-10.png",
+        "method": "upload",
+        "bytes": 38054,
+        "md5": "bd08b643a4278d2e14c791d793311431",
+        "status": "pending"
+      },
+      {
+        "rel": "02_ARTWORK_BANK/A_MASTER_ELEMENT_PACK/05_level_badges/badge-year-5-ages-10-11.png",
+        "method": "upload",
+        "bytes": 37222,
+        "md5": "96ef3c2b9582fdf7fd62ee534a6a8133",
+        "status": "pending"
+      },
+      {
+        "rel": "02_ARTWORK_BANK/A_MASTER_ELEMENT_PACK/05_level_badges/badge-year-6-ages-11-12.png",
+        "method": "upload",
+        "bytes": 38513,
+        "md5": "e95224be6e8dd03e1149a74f6af2e2b6",
+        "status": "pending"
+      },
+      {
+        "rel": "02_ARTWORK_BANK/A_MASTER_ELEMENT_PACK/06_decorative_frames/corners-crystal.png",
+        "method": "upload",
+        "bytes": 41256,
+        "md5": "872674cdded6809223b064ba7fe5535e",
+        "status": "pending"
+      },
+      {
+        "rel": "02_ARTWORK_BANK/A_MASTER_ELEMENT_PACK/06_decorative_frames/corners-gold-filigree.png",
+        "method": "upload",
+        "bytes": 44619,
+        "md5": "e2c43fa5864aa34ab3a05532a87e6d4c",
+        "status": "pending"
+      },
+      {
+        "rel": "02_ARTWORK_BANK/A_MASTER_ELEMENT_PACK/06_decorative_frames/corners-ocean-shell.png",
+        "method": "upload",
+        "bytes": 49712,
+        "md5": "d124010991b08447f237da0cbf8b4a6b",
+        "status": "pending"
+      },
+      {
+        "rel": "02_ARTWORK_BANK/A_MASTER_ELEMENT_PACK/06_decorative_frames/corners-steampunk.png",
+        "method": "upload",
+        "bytes": 45921,
+        "md5": "0cf7725ef426948bde77f6a524349e62",
+        "status": "pending"
+      },
+      {
+        "rel": "02_ARTWORK_BANK/A_MASTER_ELEMENT_PACK/06_decorative_frames/pill-activity-workbook.png",
+        "method": "upload",
+        "bytes": 25605,
+        "md5": "3b5c0d0549118cb749032b51eac30981",
+        "status": "pending"
+      },
+      {
+        "rel": "02_ARTWORK_BANK/A_MASTER_ELEMENT_PACK/06_decorative_frames/pill-answer-key-included.png",
+        "method": "upload",
+        "bytes": 26231,
+        "md5": "ecbb63a7fc15ec6c6d23927a8e7e00bc",
+        "status": "pending"
+      },
+      {
+        "rel": "02_ARTWORK_BANK/A_MASTER_ELEMENT_PACK/06_decorative_frames/pill-full-colour-edition.png",
+        "method": "upload",
+        "bytes": 25801,
+        "md5": "55347b0515c48ebe4d7358cc5e01cfd8",
+        "status": "pending"
+      },
+      {
+        "rel": "02_ARTWORK_BANK/A_MASTER_ELEMENT_PACK/06_decorative_frames/pill-ink-saving-edition.png",
+        "method": "upload",
+        "bytes": 24052,
+        "md5": "d1c4ed9bda1eaef63ea83d06dae49b88",
+        "status": "pending"
+      },
+      {
+        "rel": "02_ARTWORK_BANK/A_MASTER_ELEMENT_PACK/06_decorative_frames/ribbon-crystal.png",
+        "method": "upload",
+        "bytes": 80576,
+        "md5": "bd27ec0c6ac3522dc32b3e36f73d87aa",
+        "status": "pending"
+      },
+      {
+        "rel": "02_ARTWORK_BANK/A_MASTER_ELEMENT_PACK/06_decorative_frames/ribbon-neon-circuit.png",
+        "method": "upload",
+        "bytes": 78792,
+        "md5": "06d63e8bc4538a12c43c8c0e4146105a",
+        "status": "pending"
+      },
+      {
+        "rel": "02_ARTWORK_BANK/A_MASTER_ELEMENT_PACK/06_decorative_frames/ribbon-parchment-scroll.png",
+        "method": "upload",
+        "bytes": 81807,
+        "md5": "a69e52533006b191ccad46f0f3251369",
+        "status": "pending"
+      },
+      {
+        "rel": "02_ARTWORK_BANK/A_MASTER_ELEMENT_PACK/06_decorative_frames/ribbon-steampunk-gear.png",
+        "method": "upload",
+        "bytes": 86671,
+        "md5": "6bae6e0b34b753b9a7316a59f502cfb5",
+        "status": "pending"
+      },
+      {
+        "rel": "02_ARTWORK_BANK/A_MASTER_ELEMENT_PACK/frameelement.jpg",
+        "method": "upload",
+        "bytes": 647886,
+        "md5": "860d9c96320ba2e67c12f433da2b1e04",
+        "status": "pending"
+      },
+      {
+        "rel": "02_ARTWORK_BANK/A_MASTER_ELEMENT_PACK/objectelement.jpg",
+        "method": "upload",
+        "bytes": 542060,
+        "md5": "cd285517f36428ed8e9c907fc9b5a93d",
+        "status": "pending"
+      },
+      {
+        "rel": "02_ARTWORK_BANK/B_MASTER_COVER_SPECIMENS/clockwork-discovery.jpg",
+        "method": "upload",
+        "bytes": 1155150,
+        "md5": "d9b60ff3465c16f581e71dc3c863ca1b",
+        "status": "pending"
+      },
+      {
+        "rel": "02_ARTWORK_BANK/B_MASTER_COVER_SPECIMENS/crystal-cavern-explorer.jpg",
+        "method": "upload",
+        "bytes": 3388243,
+        "md5": "c0f8898618711f475466f6b2d6bb5bff",
+        "status": "pending"
+      },
+      {
+        "rel": "02_ARTWORK_BANK/B_MASTER_COVER_SPECIMENS/cyberpunk-foxy.jpg",
+        "method": "upload",
+        "bytes": 3336919,
+        "md5": "cd492fbb0b6f629f6124f6c8f8f9c914",
+        "status": "pending"
+      },
+      {
+        "rel": "02_ARTWORK_BANK/B_MASTER_COVER_SPECIMENS/magical-mathematics-academy-workbook.png",
+        "method": "upload",
+        "bytes": 2921962,
+        "md5": "1b249e9196eb1b1f4f4d9602360a3f48",
+        "status": "pending"
+      },
+      {
+        "rel": "02_ARTWORK_BANK/B_MASTER_COVER_SPECIMENS/math-adventure-academy.png",
+        "method": "upload",
+        "bytes": 2853757,
+        "md5": "3bef60b13cf8e3a82397c2d12257a1ae",
+        "status": "pending"
+      },
+      {
+        "rel": "02_ARTWORK_BANK/B_MASTER_COVER_SPECIMENS/math-adventure-five-neon-concepts.png",
+        "method": "upload",
+        "bytes": 2703488,
+        "md5": "fd6e8d947e79d2577b3b0d7070c543cf",
+        "status": "pending"
+      },
+      {
+        "rel": "02_ARTWORK_BANK/B_MASTER_COVER_SPECIMENS/ocean-explorer.jpg",
+        "method": "upload",
+        "bytes": 3245720,
+        "md5": "90cfdf5f7ad07ba6514739d1c3104fc8",
+        "status": "pending"
+      },
+      {
+        "rel": "02_ARTWORK_BANK/B_MASTER_COVER_SPECIMENS/ocean-quest-otter-y3.jpg",
+        "method": "upload",
+        "bytes": 931711,
+        "md5": "fbc062119108665ba5aa9be4abb6a7fb",
+        "status": "pending"
+      },
+      {
+        "rel": "02_ARTWORK_BANK/B_MASTER_COVER_SPECIMENS/small-steps-big-dreams.png",
+        "method": "upload",
+        "bytes": 2988785,
+        "md5": "faf098c75a1881badd46716523607954",
+        "status": "pending"
+      },
+      {
+        "rel": "02_ARTWORK_BANK/B_MASTER_COVER_SPECIMENS/space-explorer.jpg",
+        "method": "upload",
+        "bytes": 3591030,
+        "md5": "5b4fc7d4e69fb3a2af2471f2ec55bf89",
+        "status": "pending"
+      },
+      {
+        "rel": "02_ARTWORK_BANK/B_MASTER_COVER_SPECIMENS/steampunk-explorer.jpg",
+        "method": "upload",
+        "bytes": 3511932,
+        "md5": "765eab211f2afbabaea0cae4e941b6e3",
+        "status": "pending"
+      },
+      {
+        "rel": "02_ARTWORK_BANK/B_MASTER_COVER_SPECIMENS/strata-math-adventure.png",
+        "method": "upload",
+        "bytes": 2914456,
+        "md5": "4f9b0690ded2529edc9b84b80912b270",
+        "status": "pending"
+      },
+      {
+        "rel": "02_ARTWORK_BANK/C_MASCOT_MASTER_SHEETS/beemaster.png",
+        "method": "upload",
+        "bytes": 2127806,
+        "md5": "a8611bed59ee3caa24e1f92186548786",
+        "status": "pending"
+      },
+      {
+        "rel": "02_ARTWORK_BANK/C_MASCOT_MASTER_SHEETS/monkeymaster.png",
+        "method": "upload",
+        "bytes": 2513040,
+        "md5": "04c2e7f9de84258f1955b232983b3207",
+        "status": "pending"
+      },
+      {
+        "rel": "02_ARTWORK_BANK/C_MASCOT_MASTER_SHEETS/sheepmaster.png",
+        "method": "upload",
+        "bytes": 2417308,
+        "md5": "4fed03acdf599d78eba35ff59f08f10c",
+        "status": "pending"
+      },
+      {
+        "rel": "02_ARTWORK_BANK/C_MASCOT_MASTER_SHEETS/shroommaster.png",
+        "method": "upload",
+        "bytes": 2014422,
+        "md5": "b45dad4526228a4cdb3bcea7cd924c23",
+        "status": "pending"
+      },
+      {
+        "rel": "02_ARTWORK_BANK/C_MASCOT_MASTER_SHEETS/squirrelmaster.png",
+        "method": "upload",
+        "bytes": 2357339,
+        "md5": "577cb568e8ad82509a91844850efe2b3",
+        "status": "pending"
+      },
+      {
+        "rel": "02_ARTWORK_BANK/A_MASTER_ELEMENT_PACK/elements-index.json",
+        "method": "upload",
+        "bytes": 14852,
+        "md5": "8b304cdd448747bb9e8ce43450a8161d",
+        "status": "pending"
+      },
+      {
+        "rel": "02_ARTWORK_BANK/B_MASTER_COVER_SPECIMENS/specimens-index.json",
+        "method": "upload",
+        "bytes": 6599,
+        "md5": "5c8abebf03943abd4a8327bca3d9b0a7",
+        "status": "pending"
+      },
+      {
+        "rel": "02_ARTWORK_BANK/C_MASCOT_MASTER_SHEETS/sheets-index.json",
+        "method": "upload",
+        "bytes": 1951,
+        "md5": "53ad8dfab671e70732a05975f37bcefb",
+        "status": "pending"
+      },
+      {
+        "rel": "02_ARTWORK_BANK/artwork-bank.complete.json",
+        "method": "upload",
+        "bytes": 282,
+        "md5": "b2d5efe0d0c49306c6c191a882c6f795",
+        "status": "pending"
+      }
+    ]
+  }
 }

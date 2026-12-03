@@ -1,0 +1,11 @@
+{
+  "cover_layer": "1.2",
+  "description": "AGENT_03 commercial cover layer v1.2 (book-cover-design). Copy into every mascot theme's layouts/. Not part of theme_hash (theme.json + character-manifest.json). book_metadata.series / year_level override these values when present.",
+  "series_eyebrow": "COSMIC MATH EXPLORERS \u2022 SERIES",
+  "hero_cue": "celebrating",
+  "year_level": null,
+  "edition_labels": {
+    "full-colour": "Full-Colour Edition",
+    "ink-saving": "Ink-Saving Edition"
+  }
+}

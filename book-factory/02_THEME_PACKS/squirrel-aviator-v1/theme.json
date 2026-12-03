@@ -1,0 +1,261 @@
+{
+  "schema_version": "1.0.1",
+  "theme_id": "theme-squirrel-aviator-v1",
+  "theme_name": "Squirrel Aviator Sky Edition",
+  "version": "1.0.0",
+  "description": "Phase 3 Mascot Theme Pack featuring the Squirrel Aviator 6-pose raster library (Primary #7A4326, Secondary #5FC2A9, Accent #D4A443), 1800x1800 celebrating cover-hero master, transparent 512x512 interior cues with pure-monochrome lineart variants, SIL OFL 1.1 embedded WOFF2 fonts, AGENT_03 editorial v1.1 + cover layer v1.2.",
+  "target_group": "primary-lower",
+  "target_group_presets": {
+    "preschool": {
+      "base_font_size_pt": 14,
+      "line_height": 1.6,
+      "paragraph_spacing_em": 0.9,
+      "heading_scale": 1.7,
+      "margin_profile": "generous"
+    },
+    "primary-lower": {
+      "base_font_size_pt": 12,
+      "line_height": 1.55,
+      "paragraph_spacing_em": 0.8,
+      "heading_scale": 1.6,
+      "margin_profile": "generous"
+    },
+    "primary-upper": {
+      "base_font_size_pt": 11,
+      "line_height": 1.5,
+      "paragraph_spacing_em": 0.7,
+      "heading_scale": 1.5,
+      "margin_profile": "standard"
+    },
+    "general": {
+      "base_font_size_pt": 10.5,
+      "line_height": 1.45,
+      "paragraph_spacing_em": 0.6,
+      "heading_scale": 1.4,
+      "margin_profile": "compact"
+    }
+  },
+  "typography": {
+    "display_font": {
+      "family": "Source Serif 4",
+      "fallback_stack": "Georgia, 'Times New Roman', serif",
+      "weight": 700,
+      "style": "normal",
+      "embed": true,
+      "license": "SIL OFL 1.1",
+      "drive_file_id": null
+    },
+    "body_font": {
+      "family": "Inter",
+      "fallback_stack": "'Helvetica Neue', Arial, sans-serif",
+      "weight": 400,
+      "style": "normal",
+      "embed": true,
+      "license": "SIL OFL 1.1",
+      "drive_file_id": null
+    },
+    "mono_font": {
+      "family": "JetBrains Mono",
+      "fallback_stack": "'Courier New', monospace",
+      "weight": 400,
+      "style": "normal",
+      "embed": true,
+      "license": "SIL OFL 1.1",
+      "drive_file_id": null
+    },
+    "base_font_size_pt": 12,
+    "line_height": 1.55,
+    "heading_scale_ratio": 1.6,
+    "paragraph_spacing_em": 0.8
+  },
+  "colors": {
+    "primary": {
+      "hex": "#7A4326",
+      "usage": "Fur Dark Brown — chapter openers, display headings, structural rules, TOC leaders"
+    },
+    "secondary": {
+      "hex": "#5FC2A9",
+      "usage": "Accent Gem Teal — callout frames, exercise headers (paired with Lens #7CC8E6)"
+    },
+    "accent": {
+      "hex": "#D4A443",
+      "usage": "Metal Brass — achievement badges, highlights, character cue anchors"
+    },
+    "surface": {
+      "hex": "#F8F4EB",
+      "usage": "Shearling Off-White — callout and exercise surface tint, table stripe fills"
+    },
+    "ink": {
+      "hex": "#4B2C1D",
+      "usage": "Leather Dark Brown body text ink"
+    },
+    "ink_saving_mapping": {
+      "primary": {
+        "strategy": "solid_black",
+        "target_hex": "#000000",
+        "line_weight_pt": null,
+        "notes": "Structure colour flattens to pure black to preserve hierarchy on mono printers."
+      },
+      "secondary": {
+        "strategy": "grayscale",
+        "target_hex": "#3D3D3D",
+        "line_weight_pt": null,
+        "notes": "Mid-grey keeps callout frames distinguishable without toner-heavy fills."
+      },
+      "accent": {
+        "strategy": "outline",
+        "target_hex": "#000000",
+        "line_weight_pt": 0.75,
+        "notes": "Accent elements render as 0.75pt outlines instead of solid fills."
+      },
+      "surface": {
+        "strategy": "drop",
+        "target_hex": "#FFFFFF",
+        "line_weight_pt": null,
+        "notes": "Background fills are removed entirely to save ink."
+      },
+      "ink": {
+        "strategy": "identity",
+        "target_hex": "#000000",
+        "line_weight_pt": null,
+        "notes": "Body ink is already near-black; normalise to pure black."
+      }
+    }
+  },
+  "print": {
+    "default_trim": "A4",
+    "trims": {
+      "A4": {
+        "width_mm": 210,
+        "height_mm": 297
+      },
+      "A5": {
+        "width_mm": 148,
+        "height_mm": 210
+      },
+      "Letter": {
+        "width_mm": 215.9,
+        "height_mm": 279.4
+      },
+      "Custom": null
+    },
+    "margins": {
+      "inner_mm": 20,
+      "outer_mm": 15,
+      "top_mm": 18,
+      "bottom_mm": 18
+    },
+    "bleed_mm": 3,
+    "crop_marks": false,
+    "duplex": true
+  },
+  "editions": {
+    "full_colour": {
+      "stylesheet": "editions/full-colour.css",
+      "color_mode": "rgb-full"
+    },
+    "ink_saving": {
+      "stylesheet": "editions/ink-saving.css",
+      "color_mode": "grayscale",
+      "character_rendering": "outline"
+    }
+  },
+  "character_library": {
+    "happy": {
+      "asset_path": "characters/colour/happy.png",
+      "ink_saving_asset_path": "characters/lineart/happy.png",
+      "format": "png",
+      "width_px": 512,
+      "height_px": 512,
+      "sha256": "95f0ffe3162fe6f4c3da71eec9dc36f680e2ae2c993697bde9fd4a5fdad6c8c9",
+      "ink_saving_sha256": "2a93688e715e432ab2e194700e8aa9bfeb505a35ae3af624bc9924918744c793",
+      "bounding_box": {
+        "x": 85,
+        "y": 32,
+        "width": 342,
+        "height": 448
+      },
+      "description": "Squirrel Aviator Sky Edition (waving pose): Friendly waving greeting expression."
+    },
+    "thinking": {
+      "asset_path": "characters/colour/thinking.png",
+      "ink_saving_asset_path": "characters/lineart/thinking.png",
+      "format": "png",
+      "width_px": 512,
+      "height_px": 512,
+      "sha256": "462f7d58ec890456dac1bd89134871fddb2957c628163270e34f457bdf61a0ba",
+      "ink_saving_sha256": "7f6087fee502531ba88c007db87b7c0c096a50782615e93b2a2fa080a2d4ce0c",
+      "bounding_box": {
+        "x": 105,
+        "y": 32,
+        "width": 302,
+        "height": 448
+      },
+      "description": "Squirrel Aviator Sky Edition (thinking pose): Pondering pose with thought bubble."
+    },
+    "celebrating": {
+      "asset_path": "characters/colour/celebrating.png",
+      "ink_saving_asset_path": "characters/lineart/celebrating.png",
+      "format": "png",
+      "width_px": 1800,
+      "height_px": 1800,
+      "sha256": "8afedb88dca65ff8a72e48f7e313dee2b1f94052b95ec2e7cfd2b2379eb98f3d",
+      "ink_saving_sha256": "3c4de3052a65cd594ec2848fb612887380fbbf6031adf75a6c6eeff2c5381032",
+      "bounding_box": {
+        "x": 372,
+        "y": 112,
+        "width": 1055,
+        "height": 1576
+      },
+      "description": "Squirrel Aviator Sky Edition (celebrating pose): Joyful leaping cheer with sparkles."
+    },
+    "explaining": {
+      "asset_path": "characters/colour/explaining.png",
+      "ink_saving_asset_path": "characters/lineart/explaining.png",
+      "format": "png",
+      "width_px": 512,
+      "height_px": 512,
+      "sha256": "86113fb83119efbbd37dcee73355bde61a6649d8370a55eb6fe78afc7f045e22",
+      "ink_saving_sha256": "6db9a53fe8ff2d9d089beb3dd49d70b9360aaf3a43ecc5838f001071998f8a48",
+      "bounding_box": {
+        "x": 76,
+        "y": 32,
+        "width": 359,
+        "height": 448
+      },
+      "description": "Squirrel Aviator Sky Edition (reading pose): Attentive open-book reading and guiding pose."
+    },
+    "warning": {
+      "asset_path": "characters/colour/warning.png",
+      "ink_saving_asset_path": "characters/lineart/warning.png",
+      "format": "png",
+      "width_px": 512,
+      "height_px": 512,
+      "sha256": "9c4944b0a664d90ec5f583d268d44e67459ee16e8698eacdb60a0d1cfee51e1b",
+      "ink_saving_sha256": "be81c2406be75bbc27f8f06c78659bbecde9c8f93317e8153773d0c6b5efc5e1",
+      "bounding_box": {
+        "x": 48,
+        "y": 32,
+        "width": 416,
+        "height": 448
+      },
+      "description": "Squirrel Aviator Sky Edition (writing pose): Focused writing and careful study-note pose."
+    },
+    "badge_star": {
+      "asset_path": "characters/colour/badge_star.png",
+      "ink_saving_asset_path": "characters/lineart/badge_star.png",
+      "format": "png",
+      "width_px": 512,
+      "height_px": 512,
+      "sha256": "c1de60f3a694442aa6b2b5b0dd6703616e4e920d4635b258f2ec6523b3c558ea",
+      "ink_saving_sha256": "112486bea2daf1b73d02009c41cc90949aebc4ec703f854139de5859f387dd87",
+      "bounding_box": {
+        "x": 85,
+        "y": 32,
+        "width": 342,
+        "height": 448
+      },
+      "description": "Squirrel Aviator Sky Edition (exploring pose): Discovery and exploration emblem pose."
+    }
+  }
+}

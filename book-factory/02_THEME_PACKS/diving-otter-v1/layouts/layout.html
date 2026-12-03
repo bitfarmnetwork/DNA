@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<!--
+  BOOK FACTORY — Master Paged Media HTML skeleton (Theme Pack template v1.0.1)
+  Ratified under GOV-AMEND-001 (folds T-02 running-book-title inside .cover-inner;
+  composer strips HTML documentation comments per T-10).
+  Consumed by AGENT_03 (Book Designer): composition fills every {{token}} and
+  injects validated-book blocks at the marked slots. Consumed by AGENT_04
+  (PDF Print Engine): the Paged.js polyfill is injected at render time — do NOT
+  add a script tag here; AGENT_04 owns engine wiring.
+
+  Token contract (mustache-style, resolved by AGENT_03):
+    {{book.title}} {{book.subtitle}} {{book.author}} {{book.publisher}}
+    {{book.isbn}} {{book.sku}} {{book.copyright}} {{book.language}}
+    {{toc.html}}                  — generated TOC list
+    {{chapters.html}}             — all chapters, sections, blocks in order
+    {{answer_keys.html}}          — answer key back-matter
+    {{edition.stylesheet_path}}   — editions/full-colour.css OR editions/ink-saving.css
+    {{theme.paged_css_path}}      — paged.css path inside the composed bundle
+-->
+<html lang="{{book.language}}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{book.title}}</title>
+  <link rel="stylesheet" href="{{theme.paged_css_path}}">
+  <link rel="stylesheet" href="{{edition.stylesheet_path}}">
+</head>
+<body>
+
+  <!-- ============ COVER (named page: cover; running-book-title inside .cover-inner per T-02) ============ -->
+  <section class="page cover" id="cover">
+    <div class="cover-inner">
+      <div class="running-book-title" aria-hidden="true">{{book.title}}</div>
+      <p class="cover-series">{{book.series}}</p>
+      <h1 class="cover-title">{{book.title}}</h1>
+      <p class="cover-subtitle">{{book.subtitle}}</p>
+      <p class="cover-author">{{book.author}}</p>
+      <div class="cover-emblem" aria-hidden="true"></div>
+      <p class="cover-publisher">{{book.publisher}}</p>
+    </div>
+  </section>
+
+  <!-- ============ FRONT MATTER (named page: front-matter, roman numerals) ============ -->
+  <section class="front-matter title-page" id="title-page">
+    <h1 class="title-page-title">{{book.title}}</h1>
+    <p class="title-page-subtitle">{{book.subtitle}}</p>
+    <p class="title-page-author">{{book.author}}</p>
+  </section>
+
+  <section class="front-matter copyright-page" id="copyright-page">
+    <p>{{book.copyright}}</p>
+    <p>ISBN {{book.isbn}}</p>
+    <p>SKU {{book.sku}}</p>
+  </section>
+
+  <nav class="front-matter toc" id="toc" role="doc-toc" aria-label="Table of Contents">
+    <h1 class="toc-heading">Contents</h1>
+    {{toc.html}}
+  </nav>
+
+  <!-- ============ BODY (named page: chapter-start per chapter) ============ -->
+  <main id="book-body">
+    {{chapters.html}}
+  </main>
+
+  <!-- ============ BACK MATTER ============ -->
+  <section class="back-matter answer-keys" id="answer-keys">
+    <h1 class="answer-keys-heading">Answer Key</h1>
+    {{answer_keys.html}}
+  </section>
+
+</body>
+</html>

@@ -1,0 +1,91 @@
+/*
+  BOOK FACTORY — Edition override: FULL-COLOUR (theme-squirrel-aviator-v1@1.0.0)
+  Palette: Primary #7A4326 | Secondary #5FC2A9 | Accent #D4A443 | Highlight #7CC8E6
+  Source: printed: Fur Orange Brown #C7793D, Fur Dark Brown #7A4326, Fur Cream #F7E4CF, Ear Inner #F5A9A1, Leather Brown #7B4A32, Leather Dark Brown #4B2C1D, Metal Brass #D4A443, Shearling #F8F4EB, Lens Blue Glass #7CC8E6, Accent Gem Teal #5FC2A9
+*/
+
+:root {
+  --color-primary: #7A4326;
+  --color-secondary: #5FC2A9;
+  --color-accent: #D4A443;
+  --color-highlight: #7CC8E6;
+  --color-surface: #F8F4EB;
+  --color-ink: #4B2C1D;
+
+  --paragraph-spacing: 0.8em;
+  --table-stripe: rgba(122, 67, 38, 0.06);
+  --character-render-mode: full;
+}
+
+.page.cover,
+.callout,
+.exercise-grid,
+table th {
+  print-color-adjust: exact;
+  -webkit-print-color-adjust: exact;
+}
+
+table tbody tr:nth-child(even) td { background: var(--table-stripe); }
+
+.character-figure img,
+.character-figure svg {
+  filter: none;
+}
+
+/* ===================== AGENT_03 DESIGN STANDARDS v1.1 — full-colour =====================
+   Tokens live in paged.css (editorial-v1.1 layer); per layouts/README.md this theme retunes
+   ONLY --dz-* tokens in the second :root block below (no component rules are edited). */
+.pagedjs_page, .sheet, .chapter-banner, .activity-strip, .exercise-card, .exercise-cell, .speech-card,
+.star-tracker, .toc-chapter, .guide-feature, .quest-complete, .cover-medallion, .cover-eyebrow,
+.cover-ribbon, .cover-metabar, .title-portrait {
+  print-color-adjust: exact;
+  -webkit-print-color-adjust: exact;
+}
+
+/* Mascot retune (Squirrel Aviator) — editorial v1.1 + cover layer v1.2 colour tokens. */
+:root {
+  --dz-tint: #F3EDE3;
+  --dz-card: #CFEDE5;
+  --dz-line: #C3AA9D;
+  --dz-pill: linear-gradient(90deg, #7A4326, #6B896E);
+  --dz-pill-ink: #FFFFFF;
+  --dz-pill-edge: #62361E;
+  --dz-deep: #7A4326;
+  --dz-star-fill: #D4A443;
+  --dz-star-line: #8A6B2C;
+  --dz-dot: #5FC2A9;
+  --dz-disc: #D4A443;
+  --dz-disc-ink: #4B2C1D;
+  --dz-cover-base-color: #F0E9DF;
+  --dz-cover-ink: #4B2C1D;
+  --dz-cover-accent-ink: #7A4326;
+  --dz-eyebrow-bg: #7A4326;
+  --dz-eyebrow-ink: #FFFFFF;
+  --dz-ribbon-bg: #7A4326;
+  --dz-ribbon-ink: #FFFFFF;
+  --dz-ribbon-gem-a: #5FC2A9;
+  --dz-ribbon-gem-b: #D4A443;
+  --dz-ribbon-gem-edge: #552F1B;
+  --dz-bar-bg: #FCFAF5;
+  --dz-bar-ink: #4B2C1D;
+  --dz-bar-dot: #D4A443;
+  --dz-bezel-a: #D4A443;
+  --dz-bezel-b: #A26F33;
+  --dz-bezel-edge: #552F1B;
+  --dz-rim: #E3C485;
+  --dz-disc-fill: #E9EFE4;
+  --dz-disc-ring: #5FC2A9;
+  --dz-gem-t1: #5FC2A9; --dz-gem-t2: #47927F;
+  --dz-gem-g1: #7CC8E6; --dz-gem-g2: #5D96AC;
+  --dz-gem-y1: #D4A443; --dz-gem-y2: #9F7B32;
+  --dz-gem-edge: #552F1B;
+  --dz-spark-w: #FFFFFF; --dz-spark-y: #D4A443; --dz-spark-g: #7CC8E6;
+  --dz-spark-edge: #552F1B;
+  --dz-mini-a: #5FC2A9;
+  --dz-mini-b: #D4A443;
+  --dz-mini-edge: #552F1B;
+}
+
+/* Remediation 3 (QAC-004): body type is locked at 12pt in this edition too — no shrink-to-fit,
+   no 10.5pt fallback. Editions only remap colour; they never rescale type. */
+html body { font-size: 12pt !important; line-height: 1.45; }

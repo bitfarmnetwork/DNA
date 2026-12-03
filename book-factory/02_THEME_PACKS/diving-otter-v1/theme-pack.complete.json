@@ -1,0 +1,87 @@
+{
+  "sentinel": "theme-pack.complete",
+  "theme_id": "theme-diving-otter-v1",
+  "version": "1.0.0",
+  "schema_version": "1.0.1",
+  "manifest_version": "1.0.2",
+  "theme_hash": "e45e46881d1b5210fbd21449190f5e46e5b32eb292278ee37b954aaa2d5f717a",
+  "tree_hash": "e774593c10715cb824c673fa38f63e1ca7f604c2888f61ec725ce3bcd57858df",
+  "character_status": "AWAITING_ASSET",
+  "inherits": {
+    "template": "_template-theme-pack",
+    "drive_server_copies": [
+      {
+        "path": "layouts/paged.css",
+        "md5": "f8b4d922cb543b8a97ba4f4c20fbb457"
+      },
+      {
+        "path": "layouts/editorial-v1.1.css",
+        "md5": "d708f9adb4633518140f80e25554a0ec"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "LICENSES.md",
+      "sha256": "cb49cc44f20c3cc8300ec3698e81dd9237b85cecb6df17c839e745fa7fcf9531"
+    },
+    {
+      "path": "README.md",
+      "sha256": "741fd008be731f3dc5ee6c951ccfb4253f1da89fbee0a3e08c71e3b06fc38cca"
+    },
+    {
+      "path": "character-manifest.json",
+      "sha256": "f41bd9d5da8bfb93ce217843105f97d6b91c021215a8daf706e32133cbdced15"
+    },
+    {
+      "path": "editions/full-colour.css",
+      "sha256": "21b37d6dea336431f83c5edb9d5e1b8e7f542a202b02818cf2fb15dc46892c65"
+    },
+    {
+      "path": "editions/ink-saving.css",
+      "sha256": "dddc364373e9212bc32d0e4ad160e1d4a25a7ce27dc4c1bdd0fb49051058f9b2"
+    },
+    {
+      "path": "fonts/Inter-400.woff2",
+      "sha256": "8909904ab6c872eb994093482a88a28eca2cd95912d7b6fecd72103b0dc07edc"
+    },
+    {
+      "path": "fonts/Inter-700.woff2",
+      "sha256": "6f56409fd3d64bb85f7d070bce20749db2d66b6d63cec586cc22d1c761be2491"
+    },
+    {
+      "path": "fonts/JetBrainsMono-400.woff2",
+      "sha256": "14425ba9c695763c1547f48a206b7aa60350a33ae23de09f0407877f3fcd89eb"
+    },
+    {
+      "path": "fonts/SourceSerif4-400.woff2",
+      "sha256": "02194deb92d3975dd30e11a3824a1f1db32b48c93654e60560cb81ce8e7b5f95"
+    },
+    {
+      "path": "fonts/SourceSerif4-700.woff2",
+      "sha256": "7691c51bc286a9014db0048277d2c3f2ad0a90b533dc8adfb16cb22a95390d39"
+    },
+    {
+      "path": "layouts/README.md",
+      "sha256": "500510ef001cbffbcbe71fb2446d028e5949564d5f7dff44e1fa76f7a19b3b97"
+    },
+    {
+      "path": "layouts/cover.json",
+      "sha256": "0f322674294f7f5d5303d17232e76166aa49e8bf590f18346fda427ff8446599"
+    },
+    {
+      "path": "layouts/inherited-from-template.json",
+      "sha256": "ac981d2fec7fd8c5d9a7c90408f2de7adae8f5c0d248923dd4359deea4256cf9"
+    },
+    {
+      "path": "layouts/layout.html",
+      "sha256": "b3469d558078e2a5e718902fff4d0845061792efaf81ef4346792485049e31c2"
+    },
+    {
+      "path": "theme.json",
+      "sha256": "e1dfed4eae51588b9903d0121d5cc3d6ef3e45b635ef129e4227df9edd40de1b"
+    }
+  ],
+  "phase": "PHASE 3 FULL INGESTION",
+  "governance": "GOV-AMEND-002 v1.0.1"
+}

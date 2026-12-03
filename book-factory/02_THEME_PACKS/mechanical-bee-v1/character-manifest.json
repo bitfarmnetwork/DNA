@@ -1,0 +1,180 @@
+{
+  "manifest_version": "1.0.2",
+  "theme_id": "theme-mechanical-bee-v1",
+  "synced_with": {
+    "schema": "https://book-factory.local/schemas/theme-pack.schema.json#/$defs/character_manifest_sheet"
+  },
+  "cue_definitions": [
+    {
+      "cue": "happy",
+      "meaning": "Friendly waving greeting expression.",
+      "usage": "Positive reinforcement, section openers, welcoming study prompts.",
+      "mandatory": true
+    },
+    {
+      "cue": "thinking",
+      "meaning": "Pondering pose with thought bubble.",
+      "usage": "Concept introductions, reasoning challenges, reflection prompts.",
+      "mandatory": true
+    },
+    {
+      "cue": "celebrating",
+      "meaning": "Joyful leaping cheer with sparkles.",
+      "usage": "Chapter completion, milestone celebrations, mastery checkpoints.",
+      "mandatory": true
+    },
+    {
+      "cue": "explaining",
+      "meaning": "Attentive open-book reading and guiding pose.",
+      "usage": "Worked examples, guided explanations, study tips.",
+      "mandatory": true
+    },
+    {
+      "cue": "warning",
+      "meaning": "Focused writing and careful study-note pose.",
+      "usage": "Common-mistake alerts, precision reminders, key exam cautions.",
+      "mandatory": true
+    },
+    {
+      "cue": "badge_star",
+      "meaning": "Discovery and exploration emblem pose.",
+      "usage": "Achievement badges, bonus discovery challenges, answer-key closers.",
+      "mandatory": true
+    }
+  ],
+  "asset_requirements": {
+    "preferred_format": "png",
+    "svg_rules": {
+      "view_box_required": true,
+      "max_file_bytes": 150000,
+      "no_raster_embeds": true
+    },
+    "png_rules": {
+      "canvas_px": 512,
+      "background": "transparent"
+    },
+    "outline_rules": {
+      "suffix": "lineart/",
+      "required_for_ink_saving": true,
+      "stroke_pt": 0.75
+    },
+    "naming_convention": "characters/colour/{cue}.png | characters/lineart/{cue}.png"
+  },
+  "cue_assets": {
+    "happy": {
+      "primary": "characters/colour/happy.png",
+      "ink_saving_variant": "characters/lineart/happy.png",
+      "raster_fallback": "characters/colour/happy.png",
+      "width_px": 512,
+      "height_px": 512,
+      "bounding_box": {
+        "x": 32,
+        "y": 40,
+        "width": 448,
+        "height": 431
+      },
+      "sha256": "9f562b6b1c3b80b797ce75e2b7ae6bc4b9136df64a026be29fdc81968154613a",
+      "ink_saving_sha256": "426cc47b51ae269df794b659c97e32f9cce349cfca4e8820a647b2db5d209b52",
+      "status": "READY",
+      "license": "Book Factory Proprietary Mascot Pack (GOV-AMEND-002)",
+      "source": "Mascot 3 Master Character Library Sheet (1055x1491 RGBA) — pose 'waving' -> cue 'happy' (sheet box [0, 818, 175, 1038])"
+    },
+    "thinking": {
+      "primary": "characters/colour/thinking.png",
+      "ink_saving_variant": "characters/lineart/thinking.png",
+      "raster_fallback": "characters/colour/thinking.png",
+      "width_px": 512,
+      "height_px": 512,
+      "bounding_box": {
+        "x": 50,
+        "y": 32,
+        "width": 411,
+        "height": 448
+      },
+      "sha256": "53b05af3609c6d3fefa351fef49dd13b4132d7a0577ff009b2ccdc1e69eb54d3",
+      "ink_saving_sha256": "bcffa4054b48de70d49f0e9c01b3cf5c21c62a3cab88a722217701f6c80784fa",
+      "status": "READY",
+      "license": "Book Factory Proprietary Mascot Pack (GOV-AMEND-002)",
+      "source": "Mascot 3 Master Character Library Sheet (1055x1491 RGBA) — pose 'thinking' -> cue 'thinking' (sheet box [351, 818, 527, 1038])"
+    },
+    "celebrating": {
+      "primary": "characters/colour/celebrating.png",
+      "ink_saving_variant": "characters/lineart/celebrating.png",
+      "raster_fallback": "characters/colour/celebrating.png",
+      "width_px": 1800,
+      "height_px": 1800,
+      "bounding_box": {
+        "x": 165,
+        "y": 112,
+        "width": 1469,
+        "height": 1576
+      },
+      "sha256": "46d3c65055866125a348d71a88075dea6d0d841070f62c9d88b6fde8e9ee6444",
+      "ink_saving_sha256": "8972ba8e28b6c21b479713676c550636bd7d304904fd1689a8f2689535064023",
+      "status": "READY",
+      "license": "Book Factory Proprietary Mascot Pack (GOV-AMEND-002)",
+      "source": "Mascot 3 Master Character Library Sheet (1055x1491 RGBA) — pose 'celebrating' -> cue 'celebrating' (sheet box [703, 818, 879, 1038]) — hero master Lanczos 1800 px (premultiplied alpha, unsharp r1.6/55%) for the p1 cover medallion, Remediation 3 QAC-003"
+    },
+    "explaining": {
+      "primary": "characters/colour/explaining.png",
+      "ink_saving_variant": "characters/lineart/explaining.png",
+      "raster_fallback": "characters/colour/explaining.png",
+      "width_px": 512,
+      "height_px": 512,
+      "bounding_box": {
+        "x": 88,
+        "y": 32,
+        "width": 336,
+        "height": 448
+      },
+      "sha256": "b229a06efd2292c4c192484fd7362f8c4bd2800335b39ae1b23350bdb71e5dea",
+      "ink_saving_sha256": "03c433d13ac0e16a9944c4264bf21cd8dfea41a16edeb09bedc66d3de1d38da2",
+      "status": "READY",
+      "license": "Book Factory Proprietary Mascot Pack (GOV-AMEND-002)",
+      "source": "Mascot 3 Master Character Library Sheet (1055x1491 RGBA) — pose 'reading' -> cue 'explaining' (sheet box [175, 818, 351, 1038])"
+    },
+    "warning": {
+      "primary": "characters/colour/warning.png",
+      "ink_saving_variant": "characters/lineart/warning.png",
+      "raster_fallback": "characters/colour/warning.png",
+      "width_px": 512,
+      "height_px": 512,
+      "bounding_box": {
+        "x": 56,
+        "y": 32,
+        "width": 400,
+        "height": 448
+      },
+      "sha256": "a5f9e89f31a020b25cecbc1374e23a81807db44d4904897973b67e3c7d90a66c",
+      "ink_saving_sha256": "8942ddeb96adc7cf01687dfe14994b40dfbdf698479ddf6f126200c9494cf1cb",
+      "status": "READY",
+      "license": "Book Factory Proprietary Mascot Pack (GOV-AMEND-002)",
+      "source": "Mascot 3 Master Character Library Sheet (1055x1491 RGBA) — pose 'writing' -> cue 'warning' (sheet box [527, 818, 703, 1038])"
+    },
+    "badge_star": {
+      "primary": "characters/colour/badge_star.png",
+      "ink_saving_variant": "characters/lineart/badge_star.png",
+      "raster_fallback": "characters/colour/badge_star.png",
+      "width_px": 512,
+      "height_px": 512,
+      "bounding_box": {
+        "x": 32,
+        "y": 74,
+        "width": 448,
+        "height": 364
+      },
+      "sha256": "e545abb7f77ab40324e58db63ef5f24136fce4d4501b6c7621d3cb4bc254d7bc",
+      "ink_saving_sha256": "14c93f44247145cf61a6faa7d27f473887b03fbea383262399343b78b87c439e",
+      "status": "READY",
+      "license": "Book Factory Proprietary Mascot Pack (GOV-AMEND-002)",
+      "source": "Mascot 3 Master Character Library Sheet (1055x1491 RGBA) — pose 'exploring' -> cue 'badge_star' (sheet box [879, 818, 1055, 1038])"
+    }
+  },
+  "integrity_rules": [
+    "Every cue MUST resolve to a READY 512x512 transparent PNG (exception: the celebrating cover-hero master is 1800x1800, Remediation 3) asset in characters/colour/{cue}.png and a pure-grayscale (R=G=B) 512x512 transparent line-art variant (same canvas as its colour master) in characters/lineart/{cue}.png.",
+    "Both sha256 (primary colour PNG) and ink_saving_sha256 (lineart PNG) MUST match on-disk file bytes prior to composition.",
+    "Bounding box coordinates MUST match between theme.json character_library and character-manifest.json cue_assets so full-colour and ink-saving editions maintain identical pagination.",
+    "At <= 25 mm print width, 512x512 PNG assets exceed 500 effective DPI (>= 300 DPI QAC-003 print threshold).",
+    "Print sizing (QAC-003): the 1800x1800 celebrating hero reaches >= 300 DPI up to 152.4 mm (cover medallion art 141.3 mm = 323 DPI); every 512x512 interior spot mascot is capped at 42 mm (>= 309 DPI)."
+  ]
+}

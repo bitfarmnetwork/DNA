@@ -1,5 +1,5 @@
 {
-  "manifest_version": "1.0.1",
+  "manifest_version": "1.0.2",
   "theme_id": "theme-baby-dragon-v1",
   "synced_with": {
     "schema": "https://book-factory.local/schemas/theme-pack.schema.json#/$defs/character_manifest_sheet"
@@ -101,19 +101,19 @@
       "primary": "characters/colour/celebrating.png",
       "ink_saving_variant": "characters/lineart/celebrating.png",
       "raster_fallback": "characters/colour/celebrating.png",
-      "width_px": 512,
-      "height_px": 512,
+      "width_px": 1800,
+      "height_px": 1800,
       "bounding_box": {
-        "x": 51,
-        "y": 32,
-        "width": 409,
-        "height": 448
+        "x": 179,
+        "y": 112,
+        "width": 1438,
+        "height": 1575
       },
-      "sha256": "b55538ab8186e80087e8fe68f9af3a1b14057f67fc8af9834156dbd43e9b6afa",
-      "ink_saving_sha256": "2f702ca42448b0869880e3786a2b71784aca6cc308e17bfc41a2e62bc401e59f",
+      "sha256": "b40741e3ec1e542a56267282edd91d049ebc9b65012188f9305d8f5a4bdf4fc3",
+      "ink_saving_sha256": "18d9c3f76ed22ca875f1998e8234771e30a5a2385b0012149a019d78ff5b316c",
       "status": "READY",
       "license": "Book Factory Proprietary Mascot Pack (GOV-AMEND-002)",
-      "source": "Baby Dragon 6-pose mascot sheet (1152x864 RGB, GOV-AMEND-002 Phase 2 ingestion) — pose 'celebrating' -> cue 'celebrating'"
+      "source": "Baby Dragon 6-pose mascot sheet (1152x864 RGB, GOV-AMEND-002 Phase 2 ingestion) — pose 'celebrating' -> cue 'celebrating' — hero master Lanczos-upscaled 512→1800 px (premultiplied alpha, unsharp r1.6/55%) for the p1 cover medallion, Remediation 3 QAC-003"
     },
     "explaining": {
       "primary": "characters/colour/explaining.png",
@@ -171,9 +171,10 @@
     }
   },
   "integrity_rules": [
-    "Every cue MUST resolve to a READY 512x512 transparent PNG asset in characters/colour/{cue}.png and a pure-grayscale (R=G=B) 512x512 transparent line-art variant in characters/lineart/{cue}.png.",
+    "Every cue MUST resolve to a READY 512x512 transparent PNG (exception: the celebrating cover-hero master is 1800x1800, Remediation 3) asset in characters/colour/{cue}.png and a pure-grayscale (R=G=B) 512x512 transparent line-art variant (same canvas as its colour master) in characters/lineart/{cue}.png.",
     "Both sha256 (primary colour PNG) and ink_saving_sha256 (lineart PNG) MUST match on-disk file bytes prior to composition.",
     "Bounding box coordinates MUST match between theme.json character_library and character-manifest.json cue_assets so full-colour and ink-saving editions maintain identical pagination.",
-    "At <= 25 mm print width, 512x512 PNG assets exceed 500 effective DPI (>= 300 DPI QAC-003 print threshold)."
+    "At <= 25 mm print width, 512x512 PNG assets exceed 500 effective DPI (>= 300 DPI QAC-003 print threshold).",
+    "Print sizing (QAC-003): the 1800x1800 celebrating hero reaches >= 300 DPI up to 152.4 mm (cover medallion art 141.3 mm = 323 DPI); every 512x512 interior spot mascot is capped at 42 mm (>= 309 DPI)."
   ]
 }

@@ -1,0 +1,135 @@
+{
+  "sentinel": "theme-pack.complete",
+  "theme_id": "theme-shroom-scholar-v1",
+  "version": "1.0.0",
+  "schema_version": "1.0.1",
+  "manifest_version": "1.0.2",
+  "theme_hash": "5129db13e62bbcb2a31f47e95bf96a4834b5156523da25b3f69b6ea90987730e",
+  "tree_hash": "643fc944b382cbe9c5b169b0fd9681da80be7cd25aea51f60206d9b3caf2aaef",
+  "character_status": "READY",
+  "inherits": {
+    "template": "_template-theme-pack",
+    "drive_server_copies": [
+      {
+        "path": "layouts/paged.css",
+        "md5": "f8b4d922cb543b8a97ba4f4c20fbb457"
+      },
+      {
+        "path": "layouts/editorial-v1.1.css",
+        "md5": "d708f9adb4633518140f80e25554a0ec"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "LICENSES.md",
+      "sha256": "e3730a00e6165139d37fef282418f797b16ac900914faafb8db332ec3b9f2cd0"
+    },
+    {
+      "path": "README.md",
+      "sha256": "122a1957dd378cad022690ad02b781257a1b80715a948e26d926668c94dca3d8"
+    },
+    {
+      "path": "character-manifest.json",
+      "sha256": "b3f66c261a06da0c6fcaced8dbc8477d2e281556b5fbfe4d50e97a14bcafc8fa"
+    },
+    {
+      "path": "characters/colour/badge_star.png",
+      "sha256": "62444bf37fc9b00a223de20aba3a72d2ae05f9a2dde7c3e6a02efc9c842e5d0e"
+    },
+    {
+      "path": "characters/colour/celebrating.png",
+      "sha256": "ab9986279e03f58cea82b3e47d8a7d0136bea3e2a1a9b95766b8f94b01cb7349"
+    },
+    {
+      "path": "characters/colour/explaining.png",
+      "sha256": "cac8d692384f181a0cdaaa7a5c9b83e32c6a89b5bc6c0e5531d8266d004cb846"
+    },
+    {
+      "path": "characters/colour/happy.png",
+      "sha256": "7c98537e94ef7511705be90f8b9ce8149b06bb19121c387be1746a6c57ab2070"
+    },
+    {
+      "path": "characters/colour/thinking.png",
+      "sha256": "d26da09b225514ef32188e28afa5a05e18665a31d362987e526e544990c8a66e"
+    },
+    {
+      "path": "characters/colour/warning.png",
+      "sha256": "d9ab10fdea8a401cc2f85dbd8ca4f841986e8ca2b507f6abc88ad8bf7e7443f9"
+    },
+    {
+      "path": "characters/lineart/badge_star.png",
+      "sha256": "df1ce76da4a285b9970c442635a839001618035b70a7fa4eec46f29bb6ccd86d"
+    },
+    {
+      "path": "characters/lineart/celebrating.png",
+      "sha256": "062b686fbbbf3f6e644054261418e7ba902582bc173f6f86cf7949be9fc97818"
+    },
+    {
+      "path": "characters/lineart/explaining.png",
+      "sha256": "b48e1ab420021109d14dbaaf2d343ba0721f3f9af97315fb5be69d07c768efe0"
+    },
+    {
+      "path": "characters/lineart/happy.png",
+      "sha256": "399a4e6c31e6d2fe3aa5bdcc461a16ed854d3575f6288904c9e887ceb3225130"
+    },
+    {
+      "path": "characters/lineart/thinking.png",
+      "sha256": "9a1d20399a5a9a2ff801bbb8b3ff7eb01a25417a391a070d2e34721e9b8e3fdc"
+    },
+    {
+      "path": "characters/lineart/warning.png",
+      "sha256": "35e7432d3fa5dadf82e5dbaecad2b828fbab5def5c93aecc156d0c1d1d3e6451"
+    },
+    {
+      "path": "editions/full-colour.css",
+      "sha256": "e1d2a6728167176ed4d8f6350088ed1c8d6f0c24eb21cc6aa4a9a776ad984896"
+    },
+    {
+      "path": "editions/ink-saving.css",
+      "sha256": "46b160bcbc289cab1c21a2fff9a96be5321b496f1842fc69c9d75bb496de5017"
+    },
+    {
+      "path": "fonts/Inter-400.woff2",
+      "sha256": "8909904ab6c872eb994093482a88a28eca2cd95912d7b6fecd72103b0dc07edc"
+    },
+    {
+      "path": "fonts/Inter-700.woff2",
+      "sha256": "6f56409fd3d64bb85f7d070bce20749db2d66b6d63cec586cc22d1c761be2491"
+    },
+    {
+      "path": "fonts/JetBrainsMono-400.woff2",
+      "sha256": "14425ba9c695763c1547f48a206b7aa60350a33ae23de09f0407877f3fcd89eb"
+    },
+    {
+      "path": "fonts/SourceSerif4-400.woff2",
+      "sha256": "02194deb92d3975dd30e11a3824a1f1db32b48c93654e60560cb81ce8e7b5f95"
+    },
+    {
+      "path": "fonts/SourceSerif4-700.woff2",
+      "sha256": "7691c51bc286a9014db0048277d2c3f2ad0a90b533dc8adfb16cb22a95390d39"
+    },
+    {
+      "path": "layouts/README.md",
+      "sha256": "500510ef001cbffbcbe71fb2446d028e5949564d5f7dff44e1fa76f7a19b3b97"
+    },
+    {
+      "path": "layouts/cover.json",
+      "sha256": "0f322674294f7f5d5303d17232e76166aa49e8bf590f18346fda427ff8446599"
+    },
+    {
+      "path": "layouts/inherited-from-template.json",
+      "sha256": "ac981d2fec7fd8c5d9a7c90408f2de7adae8f5c0d248923dd4359deea4256cf9"
+    },
+    {
+      "path": "layouts/layout.html",
+      "sha256": "b3469d558078e2a5e718902fff4d0845061792efaf81ef4346792485049e31c2"
+    },
+    {
+      "path": "theme.json",
+      "sha256": "ff92f03eb6d6aa3b1e9f5fe9d5fc1dfeec57d2ace449714a6ddada256a196ebc"
+    }
+  ],
+  "phase": "PHASE 3 FULL INGESTION",
+  "governance": "GOV-AMEND-002 v1.0.1"
+}
