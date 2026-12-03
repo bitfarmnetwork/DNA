@@ -247,84 +247,120 @@
         "method": "upload",
         "bytes": 186350,
         "md5": "1f25ce9fb30b236d93b8195ae9da1438",
-        "status": "pending"
+        "status": "done",
+        "drive_id": "1nZmqtcFIxgdsJt7tkUOz1ZHvBHsmtm-d",
+        "drive_md5": "1f25ce9fb30b236d93b8195ae9da1438",
+        "verified_at": "2026-12-03T12:31:23Z"
       },
       {
         "rel": "02_THEME_PACKS/mechanical-bee-v1/characters/colour/celebrating.png",
         "method": "upload",
         "bytes": 1613126,
         "md5": "4ab0ca2fa4f224868dc81a2831371ecb",
-        "status": "pending"
+        "status": "done",
+        "drive_id": "1wZ9qY8JFaEF0q_9bjNloztesXHtEKNBP",
+        "drive_md5": "4ab0ca2fa4f224868dc81a2831371ecb",
+        "verified_at": "2026-12-03T12:31:40Z"
       },
       {
         "rel": "02_THEME_PACKS/mechanical-bee-v1/characters/colour/explaining.png",
         "method": "upload",
         "bytes": 189101,
         "md5": "2933facea8893c6793b6467c55589273",
-        "status": "pending"
+        "status": "done",
+        "drive_id": "1A_gQKFYY-dY58A8XMynvY2gEgoiP8tFK",
+        "drive_md5": "2933facea8893c6793b6467c55589273",
+        "verified_at": "2026-12-03T12:32:03Z"
       },
       {
         "rel": "02_THEME_PACKS/mechanical-bee-v1/characters/colour/happy.png",
         "method": "upload",
         "bytes": 245651,
         "md5": "e57f70e2753459c6d15a1b3f5ad013c6",
-        "status": "pending"
+        "status": "done",
+        "drive_id": "1oxSjwLBxCnf82Xp4Xksri4K2i2bCf7Tm",
+        "drive_md5": "e57f70e2753459c6d15a1b3f5ad013c6",
+        "verified_at": "2026-12-03T12:32:25Z"
       },
       {
         "rel": "02_THEME_PACKS/mechanical-bee-v1/characters/colour/thinking.png",
         "method": "upload",
         "bytes": 192599,
         "md5": "7fb9851bfb824137926e78fe0064a1c6",
-        "status": "pending"
+        "status": "done",
+        "drive_id": "1HFOTrx8C32Ra0a8BraBd0QCwiSK2uJhJ",
+        "drive_md5": "7fb9851bfb824137926e78fe0064a1c6",
+        "verified_at": "2026-12-03T12:32:48Z"
       },
       {
         "rel": "02_THEME_PACKS/mechanical-bee-v1/characters/colour/warning.png",
         "method": "upload",
         "bytes": 237266,
         "md5": "701a6c5a404059609415b46a4c84e2ca",
-        "status": "pending"
+        "status": "done",
+        "drive_id": "1pV93gBRRgoqqOOMnIeTmzki0LKJtxqeo",
+        "drive_md5": "701a6c5a404059609415b46a4c84e2ca",
+        "verified_at": "2026-12-03T12:33:12Z"
       },
       {
         "rel": "02_THEME_PACKS/mechanical-bee-v1/characters/lineart/badge_star.png",
         "method": "upload",
         "bytes": 68742,
         "md5": "e25be682f69e5d8d7c17cb182451ec30",
-        "status": "pending"
+        "status": "done",
+        "drive_id": "18t0fOeBhoGzo_b6jRaIdzXUy-89OT0JS",
+        "drive_md5": "e25be682f69e5d8d7c17cb182451ec30",
+        "verified_at": "2026-12-03T12:33:34Z"
       },
       {
         "rel": "02_THEME_PACKS/mechanical-bee-v1/characters/lineart/celebrating.png",
         "method": "upload",
         "bytes": 648721,
         "md5": "c6db5ef910d3f530ff042687e6e999d9",
-        "status": "pending"
+        "status": "done",
+        "drive_id": "1pwtga5RZ9964jT8Ml-xljdGxIjrbsmfR",
+        "drive_md5": "c6db5ef910d3f530ff042687e6e999d9",
+        "verified_at": "2026-12-03T12:33:57Z"
       },
       {
         "rel": "02_THEME_PACKS/mechanical-bee-v1/characters/lineart/explaining.png",
         "method": "upload",
         "bytes": 70451,
         "md5": "bdecf4e9639f1bdcd6343a8c4ec25a43",
-        "status": "pending"
+        "status": "done",
+        "drive_id": "1iecW90nCr7N1nSGRQCzO2fcmmIcTPhBk",
+        "drive_md5": "bdecf4e9639f1bdcd6343a8c4ec25a43",
+        "verified_at": "2026-12-03T12:34:20Z"
       },
       {
         "rel": "02_THEME_PACKS/mechanical-bee-v1/characters/lineart/happy.png",
         "method": "upload",
         "bytes": 93692,
         "md5": "df2a3f848f70ecfbe7fe6a5c0bb7ef6d",
-        "status": "pending"
+        "status": "done",
+        "drive_id": "1qvqhbgqDK-799HyXe5xRBRogxUp0dByk",
+        "drive_md5": "df2a3f848f70ecfbe7fe6a5c0bb7ef6d",
+        "verified_at": "2026-12-03T12:34:43Z"
       },
       {
         "rel": "02_THEME_PACKS/mechanical-bee-v1/characters/lineart/thinking.png",
         "method": "upload",
         "bytes": 63517,
         "md5": "a8c60a8f8185171c7f0d5cfc04163a50",
-        "status": "pending"
+        "status": "done",
+        "drive_id": "1tFKyAAHPzLpAMhDFstQbgk5wxDT6nrw1",
+        "drive_md5": "a8c60a8f8185171c7f0d5cfc04163a50",
+        "verified_at": "2026-12-03T12:35:07Z"
       },
       {
         "rel": "02_THEME_PACKS/mechanical-bee-v1/characters/lineart/warning.png",
         "method": "upload",
         "bytes": 87892,
         "md5": "e7a072bf651405af5f3c4f93c93c64aa",
-        "status": "pending"
+        "status": "done",
+        "drive_id": "1vWLOYY070RNozFcEV0fwAYLgr9JpbAp8",
+        "drive_md5": "e7a072bf651405af5f3c4f93c93c64aa",
+        "verified_at": "2026-12-03T12:35:30Z"
       },
       {
         "rel": "02_THEME_PACKS/mechanical-bee-v1/editions/full-colour.css",
